@@ -1,3 +1,10 @@
+## VAULT 12 REMOVED (founder, 29 November 2026; "remove all mention of Vault 12, shoes and hats, footwear")
+- Vault 12 link removed from header, mobile, and footer nav on every page (including _archive/music pages).
+- vault-12.html replaced with a redirect stub to index.html (noindex), per the house rule that old URLs stay as redirect stubs.
+- index.html HAWS teaser: "Apparel, headwear, and footwear under the HAWS mark." -> "Apparel under the HAWS mark, beginning with The Cipher."
+- styles.css: removed the Vault 12 V1 and V2 blocks (.vault-*).
+- README.md updated. Do not reintroduce footwear or headwear anywhere without the founder's direction.
+
 ## HAWS V3, The Cipher first release (founder-approved 29 November 2026; deployed to main)
 Founder: "put it on the website cleanly in the haws section". HAWS now carries its first live release, sold through Fourthwall (store haws-shop.fourthwall.com, LIVE).
 - haws.html: new section #the-cipher between the holding block and the concepts. Eyebrow "The first release", italic title, editorial intro, a lookbook of three rows (alternating sides; stacked on mobile), each with front + back MODEL photos (Fourthwall model mockups, permitted on our own site to promote the Fourthwall shop; assets/images/haws-the-cipher-{womens,unisex,hoodie}-model-{front,back}.webp; founder asked for models in the shirts, not flat print art) and a detail column with name, fabric line, price, and button reusing .concept-eyebrow + .concept-desc + .pp-price + .book-btn: Women's Oversized tee $40, Unisex Box tee $42, Box hoodie $58 (2XL and up priced higher on Fourthwall). CTAs "Order the tee" / "Order the hoodie" follow the Plug & Play "Order the device" precedent. Closing note names Fourthwall as checkout, shipping, and order-questions partner.
@@ -30,9 +37,9 @@ DOMAIN: casabrigante.com (owned by the company). CNAME file in repo. Served by G
 REPO (production): TheCommencement/Casa_Brigante_Website_v2_0_3, branch main, path /. Pages BUILT, HTTPS enforced; custom domain NOT yet attached in Pages settings (attaches when the CNAME-containing build is deployed + DNS is pointed).
 PAYMENTS: Stripe account "The Commencement" (acct_1Ugw4oJ2OEWJCjHV), LIVE mode, charges_enabled + payouts_enabled, bank verified, payout schedule = manual. 8 live Payment Links (public buy.stripe.com URLs; NO secret keys in site). Do NOT change the URLs or prices in HTML without changing Stripe to match.
 ACTIVE PUBLIC DIVISIONS: Books (signed copies sell direct; ebooks/paperbacks -> Amazon), Plug & Play (device $120 + service $225 holiday/$250 reg), Chronicle, The House, Inquiries, Privacy, Terms.
-COMING SOON (no live inventory): Vault 12, Audio Dramas, Bury Me in Tucson. HAWS first release (The Cipher) is LIVE via Fourthwall. The three HAWS concepts were removed from the page (founder, 29 November 2026). See the HAWS V3 entry.
+COMING SOON (no live inventory): Audio Dramas, Bury Me in Tucson. (Vault 12 removed from the site.) HAWS first release (The Cipher) is LIVE via Fourthwall. The three HAWS concepts were removed from the page (founder, 29 November 2026). See the HAWS V3 entry.
 DORMANT/ARCHIVED: The Commencement Music -> _archive/music/ + redirect stubs. Do NOT reactivate.
-NAV (header, all pages): Books / Audio Dramas / HAWS / Vault 12 / Plug & Play / The House / Inquiries. (Music removed.)
+NAV (header, all pages): Books / Original Productions / HAWS / Plug & Play / Inquiries, per the live pages. (Music and Vault 12 removed.)
 DEPLOY STATUS: NOT deployed. Site finalized + QA-passed locally. Go-live = deploy build (keep CNAME) + point DNS. Do nothing to DNS/hosting/GitHub without founder approval.
 
 ## FINAL PRE-LAUNCH CORRECTION PASS (founder-approved; local only, NOT deployed)
