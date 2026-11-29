@@ -1,3 +1,17 @@
+## ORIGINAL PRODUCTIONS revamp (Ascendant Soundworks) + A Pimp's Funeral (founder brief; local only, NOT deployed)
+Repositioned the former "Audio Dramas" section as a narrative PRODUCTION STUDIO (audio + visual), not audio-only.
+- NAV LABEL: "Audio Dramas" -> "Original Productions" on all pages. FILE RENAMED audio-dramas.html -> original-productions.html (founder-approved); all hrefs updated; audio-dramas.html left as a redirect stub -> original-productions.html (old links safe).
+- audio-dramas.html rebuilt: hero "Original stories. Immersive worlds. Distinctive productions." + studio lede; ASW logo + "The studio / A narrative production studio." intro; "The first property / In development."; featured A Pimp's Funeral block; closing slate line. Old audio-only copy ("Written for the ear...", "Precision in every frequency", Coming Soon badge) removed.
+- A PIMP'S FUNERAL: Original Crime Drama · In Development. Approved copy used (em dash swapped to comma per house rule). Subtitle "The Business of Sin" REMOVED (founder: hold until further along). Fine print states concept positioning, not in production/available. NOT labeled an official poster.
+- ART: assets/images/a-pimps-funeral-art.svg (new) — clean neo-noir fallen-crown motif, gold on transparent, NO embedded text (standalone reusable). Same crown inlined in the feature panel; title rendered in website typography (Cormorant Garamond). Avoided all banned imagery (no cartoonish/pimp/money/costume/sexualized/AI-collage).
+- CSS: appended scoped .apf-* (tokens only; neo-noir gradient panel + crown + poster typographic treatment).
+- homepage #audio teaser updated to Original Productions + A Pimp's Funeral mention; CTA "Enter the studio".
+VERIFIED: 8 Stripe URLs intact (untouched); no em dashes; no overflow 320/390/768/1440 on audio-dramas + index; no console errors. Domain/CNAME/DNS/Stripe untouched. NOT deployed.
+ART: founder supplied his own A Pimp's Funeral key art (2 versions). Primary = funeral collage -> assets/images/a-pimps-funeral.jpg (web-optimized ~487KB); alt = gold-title landscape -> assets/images/a-pimps-funeral-alt.jpg. Placeholder crown SVG + live-typography title removed (art has title baked in). Labeled 'Concept key art', not an official release poster. Crown SVG asset (a-pimps-funeral-art.svg) left in assets, unused.
+STILL QUEUED (founder's other briefs, not started): Vault 12 revision, HAWS apparel revision + Fourthwall research, Plug & Play polish, Institutional/"The House" consolidation, Books editorial polish.
+
+## INFRASTRUCTURE: thecasabrigante.com DNS + HTTPS (in progress)
+Domain is thecasabrigante.com (Cloudflare registrar/DNS, zone a4f8d5fd0901d806e80ad86dff16b49a). Was pointed to old Cloudflare Pages (casa-brigante.pages.dev). Repointed to GitHub Pages: first via CNAME->thecommencement.github.io (grey cloud), then switched to 4 A records (185.199.108-111.153, grey cloud) because GitHub's cert wouldn't issue for an apex CNAME. GitHub Pages custom domain = thecasabrigante.com, repo Casa_Brigante_Website_v2_0_3. As of this entry: cert still provisioning (https_enforced false). Next: once cert issues, enable Enforce HTTPS. Cloudflare DNS-records LIST via Composio fails (9106) so edits are done by founder in UI.
 # ===================================================================
 # CURRENT STATE — authoritative as of 2026-11-29 (supersedes any older log entry below that conflicts)
 # ===================================================================
