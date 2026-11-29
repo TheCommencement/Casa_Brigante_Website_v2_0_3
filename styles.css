@@ -667,6 +667,12 @@ body::before{
 
 /* ===== HAWS V2 - apparel concepts ===== */
 .haws-category{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.82rem;color:var(--gold);text-align:center;margin:0}
+.haws-meaning{display:block;margin:-1.2rem auto .5rem;padding:.2rem .6rem;background:none;border:0;cursor:pointer;font-family:var(--serif-display);font-style:italic;font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.25;color:var(--gold-soft);text-align:center;transition:opacity var(--fast)}
+.haws-meaning:hover{color:var(--gold)}
+.haws-meaning:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.haws-meaning.is-swapping{opacity:0}
+.haws-meaning-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:var(--smoke);text-align:center;margin:0 auto 2.2rem}
+@media (prefers-reduced-motion:reduce){.haws-meaning{transition:none}}
 .haws-intro{max-width:40rem;margin:1.4rem auto 0;text-align:center;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
 .concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
 .concept-card{border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#060606);padding:1.8rem 1.4rem 2rem;text-align:center}
