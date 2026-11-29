@@ -8,7 +8,8 @@ Publishing-first institution with direct commerce. Production domain: **casabrig
 ## Active divisions (public)
 - **Books** — the catalog. E-books and standard paperbacks link to Amazon; **signed copies sell directly** via Stripe.
 - **Plug & Play** — direct store: a configured streaming device and a setup & support service (Stripe).
-- **HAWS**, **Vault 12**, **Audio Dramas** — brand-holding pages, currently **Coming Soon** (no inventory live yet).
+- **HAWS** — apparel. First release *The Cipher* is live, sold and fulfilled through Fourthwall (haws-shop.fourthwall.com).
+- **Audio Dramas** — brand-holding page, currently **Coming Soon**.
 - **Chronicle** — institutional writing (one essay; homepage-surfaced).
 - **The House** (About), **Inquiries** (contact), Privacy, Terms.
 
