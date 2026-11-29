@@ -1,3 +1,9 @@
+## HAWS rotating meaning (founder, 29 November 2026)
+Founder: HAWS should "stand for something different every time it's used." Chosen approach: on haws.html, directly under the HAWS logo, a line shows one of 20 founder-written expansions at random on each visit (never the same one twice in a row; last index kept in localStorage, wrapped in try/catch). Selecting the line shows another. No-JS fallback: "Higher Awareness Worldwide". Small caption: "HAWS means something different every time." Logo alt text is now just "HAWS" (the old "Horns Ascendent War Society" is retired). The 20 meanings live in the data-meanings attribute on .haws-meaning; edit them there.
+LEXICON EXCEPTION: three founder meanings use "Hustle" (banned word). They are the founder's own brand lines, kept verbatim as a scoped exception for this rotating line only. Title case is used for the expansions because they are acronyms.
+Fourthwall product and collection descriptions no longer name an expansion (they say "the first piece from HAWS."), which also removed an em dash there.
+CSS: .haws-meaning / .haws-meaning-note (tokens only; reduced motion respected).
+
 ## VAULT 12 REMOVED (founder, 29 November 2026; "remove all mention of Vault 12, shoes and hats, footwear")
 - Vault 12 link removed from header, mobile, and footer nav on every page (including _archive/music pages).
 - vault-12.html replaced with a redirect stub to index.html (noindex), per the house rule that old URLs stay as redirect stubs.

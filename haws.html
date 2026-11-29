@@ -51,7 +51,9 @@
   </section>
   <section class="section section-muted">
     <div class="container haws-holding">
-      <img class="reveal haws-mark" src="assets/brand/HAWS_Logo_Primary_v1.png" alt="HAWS, Horns Ascendent War Society">
+      <img class="reveal haws-mark" src="assets/brand/HAWS_Logo_Primary_v1.png" alt="HAWS">
+      <button type="button" class="haws-meaning reveal" data-meanings='["Higher Awareness Worldwide", "Hustle Above Whatever Stops You", "Honor Above Wealth and Status", "Heaven Awaits Within Souls", "Hope Against Whatever Happens", "History Always Writes Stories", "Hustle And Wealth Strategically", "Humanity Above Wealth and Status", "Heart And Wisdom Speak", "Heroes Are Written Somewhere", "Hidden Ambitions Will Surface", "Hardship Always Weakens the Strong?", "Have A Wonderful Story", "Higher Aspirations, Wider Skies", "Honor All Who Struggle", "Happiness Ain’t Worth Sacrificing", "Hustle Always With Substance", "Hope Awakens Within Strangers", "History And Wisdom Survive", "How Ambitious We Stand"]' title="Show another meaning" aria-label="HAWS: Higher Awareness Worldwide. Select for another meaning."><span class="haws-meaning-text">Higher Awareness Worldwide</span></button>
+      <p class="haws-meaning-note reveal">HAWS means something different every time.</p>
       <p class="haws-category reveal">Apparel</p>
       <p class="haws-intro reveal">HAWS is built around the shirt. One mark, each piece worn the same way: plainly, and for a long time.</p>
     </div>
@@ -134,5 +136,27 @@
   </div>
 </footer>
 <script src="app.js"></script>
+<script>
+(function(){
+  var btn=document.querySelector('.haws-meaning'); if(!btn) return;
+  var list; try{list=JSON.parse(btn.getAttribute('data-meanings'))}catch(e){return}
+  if(!list||!list.length) return;
+  var text=btn.querySelector('.haws-meaning-text'), key='haws-meaning-last', last=-1;
+  try{last=parseInt(localStorage.getItem(key),10)}catch(e){}
+  function pick(prev){if(list.length<2)return 0;var i;do{i=Math.floor(Math.random()*list.length)}while(i===prev);return i}
+  function show(i){
+    text.textContent=list[i];
+    btn.setAttribute('aria-label','HAWS: '+list[i]+'. Select for another meaning.');
+    btn.setAttribute('data-index',i);
+    try{localStorage.setItem(key,String(i))}catch(e){}
+  }
+  show(pick(isNaN(last)?-1:last));
+  btn.addEventListener('click',function(){
+    var cur=parseInt(btn.getAttribute('data-index'),10);
+    btn.classList.add('is-swapping');
+    setTimeout(function(){show(pick(cur));btn.classList.remove('is-swapping')},160);
+  });
+})();
+</script>
 </body>
 </html>
