@@ -1,0 +1,732 @@
+/* ============================================================
+   CASA BRIGANTÈ · styles.css · v1.0
+   The building is quiet. The work is not.
+   Tokens descend from Design System v1.0. Do not add new
+   visual patterns without updating CLAUDE.md.
+   ============================================================ */
+
+:root{
+  --onyx:#070707;
+  --charcoal:#100f0d;
+  --panel:#151412;
+  --ivory:#ede7da;
+  --ivory-dim:#c6beb0;
+  --smoke:#8a8275;
+  --gold:#c9a24b;
+  --gold-soft:#dcbd72;
+  --gold-deep:#7b5b2e;
+  --border:rgba(237,231,218,.13);
+  --container:1200px;
+  --fast:160ms;--std:260ms;
+  --shadow:0 24px 60px rgba(0,0,0,.45);
+  --serif-display:"Cormorant Garamond",Georgia,serif;
+  --serif-body:"EB Garamond",Georgia,serif;
+  --sans:"Inter",Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--onyx);color:var(--ivory);font-family:var(--serif-body);font-size:1.1rem;line-height:1.7}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input{font:inherit}
+.container{width:min(calc(100% - 2.5rem),var(--container));margin-inline:auto}
+.section{padding:7rem 0}
+.section-muted{background:var(--charcoal)}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:1rem;top:1rem;background:var(--gold);color:var(--onyx);padding:.75rem 1rem;z-index:1000}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---- Type ---- */
+h1,h2,h3{font-family:var(--serif-display);font-weight:500;line-height:1.04;margin:0 0 1.25rem;letter-spacing:-.01em}
+h1{font-size:clamp(3rem,7.5vw,6.4rem)}
+h2{font-size:clamp(2.3rem,4.6vw,4.2rem)}
+h3{font-size:clamp(1.5rem,2.6vw,2.2rem)}
+.eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:600;color:var(--gold);margin:0 0 1rem}
+.lede{font-size:1.22rem;color:var(--ivory-dim);max-width:40rem}
+p{margin:0 0 1.25rem;max-width:44rem}
+
+/* ---- Header ---- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(7,7,7,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.brand{display:flex;align-items:center;gap:.85rem;text-decoration:none}
+.brand-monogram{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--gold-deep);border-radius:50%;font-family:var(--serif-display);color:var(--gold);font-size:1.05rem}
+.brand-name{font-family:var(--serif-display);font-size:1.65rem;letter-spacing:.02em}
+.desktop-nav{display:flex;gap:1.6rem}
+.desktop-nav a,.mobile-nav a,.site-footer a{font-family:var(--sans);font-size:.85rem;letter-spacing:.05em;text-decoration:none;color:var(--ivory)}
+.desktop-nav a:hover,.mobile-nav a:hover,.site-footer a:hover{color:var(--gold-soft)}
+.menu-toggle{display:none;background:none;border:0;padding:.5rem;cursor:pointer}
+.menu-toggle span:not(.sr-only){display:block;width:26px;height:1px;background:var(--ivory);margin:6px}
+.mobile-nav{display:none;padding:1rem 1.25rem 1.5rem;border-top:1px solid var(--border)}
+.mobile-nav.is-open{display:grid;gap:1rem}
+
+/* ---- Hero ---- */
+.hero{min-height:86vh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:6rem 0 4rem}
+.hero-center{max-width:58rem;margin-inline:auto;text-align:center}
+.hero-center .lede{margin-inline:auto}
+.entry-line{display:inline-block;margin-top:2.6rem;font-family:var(--serif-display);font-style:italic;font-size:1.5rem;color:var(--gold-soft);text-decoration:none;border-bottom:1px solid var(--gold-deep);padding-bottom:.35rem;transition:color var(--fast),border-color var(--fast)}
+.entry-line:hover{color:var(--gold);border-color:var(--gold)}
+.hero-rule{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(320px,52vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold-deep),transparent)}
+
+/* ---- Featured ---- */
+.section-header{max-width:46rem;margin-bottom:3.2rem}
+.featured-book{display:grid;grid-template-columns:minmax(250px,380px) 1fr;gap:4rem;align-items:center}
+.cover-frame{margin:0;padding:1.1rem;background:var(--panel);border:1px solid var(--border);box-shadow:var(--shadow)}
+.featured-book-copy p{color:var(--ivory-dim);max-width:34rem}
+.text-link{display:inline-block;font-family:var(--serif-display);font-style:italic;font-size:1.18rem;text-decoration:none;color:var(--gold-soft);border-bottom:1px solid transparent;transition:color var(--fast),border-color var(--fast)}
+.text-link:hover{color:var(--gold);border-color:var(--gold-deep)}
+
+/* ---- Manifesto rule ---- */
+.manifesto{padding:5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.manifesto blockquote{margin:0;text-align:center;font-family:var(--serif-display);font-size:clamp(1.9rem,4vw,3.2rem);font-style:italic;color:var(--ivory);letter-spacing:.01em}
+
+/* ---- Catalog ---- */
+.catalog-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1.6rem}
+.catalog-card img{width:100%;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--border);transition:transform var(--std),border-color var(--std)}
+.catalog-card:hover img{transform:translateY(-6px);border-color:rgba(201,162,75,.45)}
+.catalog-card h3{font-size:1.18rem;margin:1rem 0 .25rem}
+.catalog-card p{color:var(--smoke);font-size:.95rem;font-style:italic;margin:0}
+
+/* ---- About ---- */
+.editorial-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem}
+.editorial-copy{font-size:1.18rem;color:var(--ivory-dim)}
+.editorial-copy p:last-child{font-family:var(--serif-display);font-style:italic;font-size:1.45rem;color:var(--ivory)}
+
+/* ---- Divisions ---- */
+.division-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.division-card{background:var(--panel);border:1px solid var(--border);overflow:hidden;transition:transform var(--std),border-color var(--std),box-shadow var(--std)}
+.division-card:hover{transform:translateY(-5px);border-color:rgba(201,162,75,.4);box-shadow:var(--shadow)}
+.division-card>img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.85)}
+.division-card>div{padding:1.6rem}
+.division-card .eyebrow{margin-bottom:.4rem}
+.division-card h3{font-size:1.5rem}
+.type-tile{width:100%;aspect-ratio:4/3;display:grid;place-items:center;background:linear-gradient(160deg,#14130f,#0c0b09);border-bottom:1px solid var(--border)}
+.type-tile span{font-family:var(--sans);font-weight:600;font-size:clamp(1.6rem,2.6vw,2.3rem);letter-spacing:.34em;color:var(--ivory);padding-left:.34em}
+.division-card p{color:var(--ivory-dim);font-size:1rem}
+
+/* ---- Journal ---- */
+.journal-feature{display:grid;grid-template-columns:1fr .75fr;gap:3rem;align-items:center;border-top:1px solid var(--border);padding-top:2.4rem}
+.journal-feature p{color:var(--ivory-dim)}
+.journal-feature img{width:100%;max-height:520px;object-fit:cover;border:1px solid var(--border)}
+.plain-link{color:inherit;text-decoration:none}
+.plain-link:hover{color:var(--gold-soft)}
+
+/* ---- Correspondence ---- */
+.newsletter-section{background:linear-gradient(180deg,var(--charcoal),#0b0a09)}
+.newsletter{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
+.newsletter-note{color:var(--ivory-dim);font-style:italic;margin-top:-.5rem}
+.newsletter-form{display:grid;grid-template-columns:1fr auto;gap:.75rem}
+.newsletter-form input{min-height:50px;background:#0c0b0a;color:var(--ivory);border:1px solid var(--border);padding:0 1rem;font-family:var(--sans);font-size:.95rem}
+.newsletter-form input:focus{outline:2px solid var(--gold-soft);outline-offset:3px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 1.5rem;background:transparent;color:var(--ivory);border:1px solid var(--gold-deep);font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:600;cursor:pointer;transition:background var(--fast),color var(--fast),border-color var(--fast)}
+.button:hover{background:var(--gold);border-color:var(--gold);color:var(--onyx)}
+.form-confirm{grid-column:1/-1;color:var(--gold-soft);font-style:italic;margin:0;min-height:1.4em;font-size:1rem}
+
+/* ---- Footer ---- */
+.site-footer{padding:3.2rem 0;border-top:1px solid var(--border)}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr auto;gap:2rem;align-items:end}
+.site-footer nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+.footer-note,.copyright{font-family:var(--sans);color:var(--smoke);font-size:.85rem}
+
+/* ---- Motion ---- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.is-visible{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--gold-soft);outline-offset:4px}
+
+/* ---- Responsive ---- */
+@media (max-width:64rem){
+  .featured-book,.editorial-grid,.journal-feature,.newsletter{grid-template-columns:1fr}
+  .catalog-grid{grid-template-columns:repeat(3,1fr)}
+  .division-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:48rem){
+  .desktop-nav{display:none}
+  .menu-toggle{display:block}
+  .section{padding:4.5rem 0}
+  .container{width:min(calc(100% - 2rem),var(--container))}
+  .catalog-grid{grid-template-columns:1fr 1fr}
+  .division-grid,.newsletter-form,.footer-grid{grid-template-columns:1fr}
+  .hero{min-height:78vh}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ===== Phase 1 pages ===== */
+.brand-mark{height:40px;width:auto}
+.page-hero{padding:6.5rem 0 3rem}
+.page-hero h1{font-size:clamp(2.8rem,6vw,5rem)}
+.catalog-card .text-link{font-size:1rem}
+
+/* ===== Direction Lock round 1 ===== */
+.hero{position:relative;overflow:hidden}
+.hero-watermark{position:absolute;inset:0;background:url('assets/brand/CB_Emblem_Watermark_v1.png') center 44%/min(760px,88vw) no-repeat;opacity:.13;pointer-events:none}
+.hero-center{position:relative}
+.desktop-nav{gap:1.25rem}
+.desktop-nav a{font-size:.82rem}
+
+/* ===== Round 3: balance, scale, motif system ===== */
+.brand-mark{height:36px;width:auto;flex:none}
+.site-header{overflow:visible}
+.header-inner{min-height:82px}
+
+/* Hero emblem: stronger, precisely centered, responsive opacity */
+.hero{min-height:80vh;padding:5rem 0 3rem}
+.hero-watermark{background:url('assets/brand/CB_Emblem_Watermark_v1.png') center 40%/min(780px,90vw) no-repeat;opacity:.21}
+.hero-center{max-width:69rem}
+.hero-center .lede{max-width:44rem}
+@media (max-width:48rem){.hero-watermark{opacity:.13;background-size:min(520px,96vw)}}
+@media (min-width:100rem){.hero-watermark{background-size:min(900px,58vw)}.hero-center{max-width:72rem}}
+
+/* Featured section: the proof beneath the philosophy */
+.featured-major .featured-book{grid-template-columns:minmax(300px,470px) 1fr;gap:4.5rem}
+@media (max-width:48rem){.featured-major .featured-book{grid-template-columns:1fr}}
+.featured-major .cover-frame{padding:1.4rem}
+.featured-major h2{font-size:clamp(2.6rem,5vw,4.6rem)}
+
+/* Recurring motif: architectural fragment on selected page heroes + footer */
+.with-motif{position:relative;overflow:hidden}
+.with-motif::before{content:"";position:absolute;inset:0;background:url('assets/brand/CB_Emblem_Fragment_v1.png') right -60px top -20px/420px no-repeat;opacity:.10;pointer-events:none}
+.with-motif .container{position:relative}
+.site-footer{position:relative;overflow:hidden}
+.site-footer::after{content:"";position:absolute;right:-40px;bottom:-30px;width:340px;height:230px;background:url('assets/brand/CB_Emblem_Fragment_v1.png') center/contain no-repeat;opacity:.06;pointer-events:none}
+
+/* ===== Round 4: FINAL HOMEPAGE LOCK ===== */
+/* Header: taller, estate-icon lockup, weightier nav */
+.header-inner{min-height:90px}
+.brand-mark{height:40px}
+.desktop-nav a,.mobile-nav a{font-weight:500}
+
+/* Emblem: feathered, embedded, emerges from the charcoal like old ink */
+.hero-watermark{background:url('assets/brand/CB_Emblem_Feathered_v1.png') center 40%/min(820px,92vw) no-repeat;opacity:.26}
+@media (max-width:48rem){.hero-watermark{opacity:.16;background-size:min(540px,98vw)}}
+@media (min-width:100rem){.hero-watermark{background-size:min(950px,60vw)}.hero-center{max-width:74rem}}
+@media (min-width:150rem){.hero-center{max-width:82rem}.hero-watermark{background-size:1050px}}
+
+/* Motion: pure fade, nothing slides dramatically */
+.reveal{transform:translateY(8px)}
+
+/* Footer: richer, with social row */
+.footer-social{display:flex;gap:1.1rem;flex-wrap:wrap;margin-top:.4rem}
+.footer-social a{color:var(--smoke);font-size:.8rem}
+.footer-social a:hover{color:var(--gold-soft)}
+
+/* ===== Round 5: the first 5% (header, nav, rhythm) ===== */
+.header-inner{min-height:100px}
+.brand{gap:1rem}
+.brand-mark{height:48px}
+.brand-stack{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:1.45rem}
+.brand-tag{font-family:var(--sans);font-size:.52rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft);margin-top:.15rem}
+
+/* Navigation: all caps, letterspaced, gold diamond separators, refined hover */
+.desktop-nav{gap:0;align-items:center}
+.desktop-nav a{text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;font-weight:500;padding:.2rem 0 .35rem;border-bottom:1px solid transparent;transition:color var(--fast),border-color var(--fast);margin-left:1.05rem}
+.desktop-nav a+a::before{content:"\25C6";color:var(--gold-deep);font-size:.4rem;vertical-align:2px;margin-right:1.05rem;display:inline-block}
+.desktop-nav a:hover{color:var(--gold-soft);border-bottom-color:var(--gold-deep)}
+.mobile-nav a{text-transform:uppercase;letter-spacing:.1em;font-size:.78rem}
+
+/* Hero: charcoal ground, emblem present but subordinate */
+.hero{background:#0b0b0b}
+.hero-watermark{opacity:.23}
+
+/* CTA: gold, subtle glow on hover, ornament beneath the line */
+.entry-line{position:relative}
+.entry-line:hover{text-shadow:0 0 16px rgba(201,162,75,.45)}
+.entry-line::after{content:"\25C6";position:absolute;left:50%;transform:translateX(-50%);bottom:-1.4rem;font-size:.42rem;color:var(--gold-deep)}
+
+/* ===== Round 5.1: FINAL header emblem + hero lift ===== */
+.header-inner{min-height:108px}
+.brand{gap:.9rem}
+.brand-emblem{height:78px;width:auto;flex:none}
+.brand-name{font-size:1.55rem}
+.hero-watermark{opacity:.28}
+@media (max-width:48rem){.brand-emblem{height:60px}.brand-name{font-size:1.25rem}.hero-watermark{opacity:.18}}
+
+/* ===== FINAL LOCK ===== */
+.header-inner{min-height:116px}
+.brand-emblem{height:88px}
+.desktop-nav a{transition:color var(--fast);margin-left:.9rem}
+.desktop-nav a+a::before{margin-right:.9rem}
+.desktop-nav a:hover{border-bottom-color:var(--gold)}
+.hero{padding-bottom:1.5rem}
+.featured-major{padding-top:2.5rem}
+@media (min-width:120rem){.hero-center{max-width:78rem}}
+@media (max-width:48rem){.hero-center h1{font-size:clamp(2.5rem,10vw,3.6rem)}.hero{padding-top:3.5rem}.brand-emblem{height:64px}}
+.copyright a{color:var(--smoke);text-decoration:none}
+.copyright a:hover{color:var(--gold-soft)}
+
+/* ===== v3.0.1: dogs visible, icon in house gold ===== */
+.hero-watermark{background-position:center 16%;background-size:min(880px,94vw)}
+.hero{padding-top:6.5rem}
+@media (max-width:48rem){.hero-watermark{background-position:center 20%;background-size:min(560px,100vw)}}
+
+/* ===== HOMEPAGE VERSION 1.0 - FINAL ===== */
+.hero-watermark{background-position:center 10%}
+@media (max-width:48rem){.hero-watermark{background-position:center 14%}}
+.brand{margin-left:14px}
+body{line-height:1.8}
+.editorial-copy{line-height:1.85}
+
+/* ===== Homepage 1.0.1: the guardians take the high ground ===== */
+.hero{min-height:96vh;justify-content:flex-start;padding-top:2.2rem}
+.hero-watermark{background-position:center top;background-size:min(830px,92vw)}
+.hero-center{margin-top:clamp(330px,40vh,470px)}
+@media (max-width:48rem){
+  .hero-watermark{background-position:center top;background-size:min(580px,104vw)}
+  .hero-center{margin-top:clamp(230px,34vh,330px)}
+  .hero{min-height:92vh}
+}
+
+/* ===== Homepage 1.0.2: composition, icon confidence, nav breath ===== */
+.hero-watermark{background-position:center -45px}
+.brand-emblem{height:96px}
+.desktop-nav a{margin-left:1.15rem}
+.desktop-nav a+a::before{margin-right:1.15rem}
+@media (max-width:48rem){
+  .hero-watermark{background-position:center -20px}
+  .brand-emblem{height:70px}
+}
+
+/* ===== Homepage 1.0.3: estate up, breathing, text untouched ===== */
+.hero-watermark{background-position:center -125px;background-size:min(872px,96vw)}
+@media (max-width:48rem){
+  .hero-watermark{background-position:center -60px;background-size:min(610px,108vw)}
+}
+
+/* ===== HERO COMPOSITION LOCK: art anchored to typography ===== */
+.hero-watermark{display:none}
+.hero{min-height:88vh;justify-content:center;padding:5rem 0 3rem}
+.hero-center{margin-top:0;position:relative}
+.hero-art{
+  position:absolute;
+  left:50%;
+  top:-42px;                     /* roof peak lands behind line one */
+  transform:translateX(-50%);
+  width:min(690px,86vw);         /* ~10% smaller: the illustration supports, never competes */
+  aspect-ratio:977/679;
+  background:url('assets/brand/CB_Hero_Composition_v1.png') center/contain no-repeat;
+  opacity:.30;
+  pointer-events:none;
+  z-index:0;
+}
+.hero-center > *:not(.hero-art){position:relative;z-index:1}
+@media (max-width:64rem){.hero-art{width:min(560px,88vw);top:-30px}}
+@media (max-width:48rem){.hero-art{width:min(420px,92vw);top:-18px;opacity:.24}}
+
+/* ===== Hero composition 1.1.1: final nudge ===== */
+.hero-art{top:-67px;width:min(655px,84vw)}
+@media (max-width:64rem){.hero-art{width:min(532px,86vw);top:-48px}}
+@media (max-width:48rem){.hero-art{width:min(400px,90vw);top:-32px}}
+
+/* ===== Header 1.1.2: publisher's mark scale + optical alignment ===== */
+.brand-emblem{height:118px}
+.brand{gap:1.5rem;transform:translateY(-3px)}
+.header-inner{min-height:132px}
+@media (max-width:64rem){.brand-emblem{height:92px}.header-inner{min-height:110px}}
+@media (max-width:48rem){.brand-emblem{height:78px}.brand{gap:1rem}.header-inner{min-height:96px}}
+
+/* ===== HERO COMPOSITION: FINAL LOCK (scale first, then align to type) ===== */
+.hero-art{
+  width:min(600px,82vw);
+  aspect-ratio:977/604;
+  top:-25px;
+}
+@media (max-width:64rem){.hero-art{width:min(500px,84vw);top:-18px}}
+@media (max-width:48rem){.hero-art{width:min(380px,88vw);top:-12px;opacity:.26}}
+
+/* Header mark: publisher's device scale, house palette */
+.brand-emblem{height:140px}
+.header-inner{min-height:152px}
+@media (max-width:64rem){.brand-emblem{height:104px}.header-inner{min-height:120px}}
+@media (max-width:48rem){.brand-emblem{height:82px}.header-inner{min-height:100px}}
+
+/* ===== HERO: THREE ZONES. Headline / Guardians / Copy. Full uncropped art. ===== */
+.hero{min-height:auto;padding:4.5rem 0 5.5rem;justify-content:flex-start}
+.hero-center{margin-top:0}
+
+.hero-art-full{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  top:160px;                          /* zone 2 begins below the headline */
+  width:min(909px,94vw);
+  aspect-ratio:1320/755;              /* original proportions preserved */
+  background:url('assets/brand/CB_Hero_Full_v2.png') center/contain no-repeat;
+  opacity:.34;
+  pointer-events:none;
+  z-index:0;
+}
+/* zone 3: copy clears the guardians entirely */
+.hero-center .lede{margin-top:276px}
+
+@media (max-width:64rem){
+  .hero-art-full{top:150px;width:min(700px,94vw)}
+  .hero-center .lede{margin-top:205px}
+}
+@media (max-width:48rem){
+  .hero-art-full{top:140px;width:min(400px,96vw);opacity:.30}
+  .hero-center .lede{margin-top:110px}
+}
+
+/* ===== Hero 1.2.1: guardians up, copy fully clear of the artwork ===== */
+.hero-art-full{top:140px}
+.hero-center .lede{margin-top:325px}
+@media (max-width:64rem){
+  .hero-art-full{top:130px}
+  .hero-center .lede{margin-top:250px}
+}
+@media (max-width:48rem){
+  .hero-art-full{top:120px}
+  .hero-center .lede{margin-top:150px}
+}
+
+/* ===== Hero 1.2.2: balcony meets "transcend" ===== */
+.hero-art-full{top:110px}
+@media (max-width:64rem){.hero-art-full{top:104px}}
+@media (max-width:48rem){.hero-art-full{top:98px}}
+
+/* ===== Hero 1.3: artwork raised, faces protected by trimming headline height ===== */
+.hero-center h1{font-size:clamp(3rem,6.2vw,5.2rem)}
+.hero-art-full{top:75px}
+.hero-center .lede{margin-top:325px}
+@media (max-width:64rem){
+  .hero-art-full{top:95px}
+  .hero-center .lede{margin-top:260px}
+}
+@media (max-width:48rem){
+  .hero-center h1{font-size:clamp(2.2rem,9vw,3.2rem)}
+  .hero-art-full{top:130px}
+  .hero-center .lede{margin-top:175px}
+}
+
+/* ===== Hero 1.4: words across the estate, guardians clear beneath ===== */
+.hero-center h1{font-size:clamp(2.8rem,5.6vw,4.6rem)}
+.hero-art-full{top:45px}
+.hero-center .lede{margin-top:335px}
+@media (max-width:64rem){
+  .hero-art-full{top:70px}
+  .hero-center .lede{margin-top:265px}
+}
+@media (max-width:48rem){
+  .hero-center h1{font-size:clamp(2.1rem,8.5vw,3.1rem)}
+  .hero-art-full{top:105px}
+  .hero-center .lede{margin-top:160px}
+}
+
+/* ===== Books: The Collection ===== */
+.library-divider{display:flex;align-items:center;gap:1.5rem;margin-bottom:3rem;color:var(--gold);font-family:var(--sans);text-transform:uppercase;letter-spacing:.22em;font-size:.74rem}
+.library-divider::before,.library-divider::after{content:"";flex:1;height:1px;background:var(--border)}
+.library-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
+.library-card{display:grid;grid-template-columns:170px 1fr;gap:2.2rem;align-items:center;padding-bottom:2.5rem;border-bottom:1px solid var(--border)}
+.library-card:last-child{border-bottom:0;padding-bottom:0}
+.library-cover img{width:170px;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--border);box-shadow:var(--shadow);transition:transform var(--std)}
+.library-cover:hover img{transform:translateY(-4px)}
+.library-meta h3{font-size:1.9rem;margin:0 0 .3rem}
+.library-author{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;color:var(--gold);margin:0 0 .7rem}
+.library-line{color:var(--ivory-dim);font-style:italic;font-size:1.12rem;margin:0 0 1.3rem}
+.book-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.book-btn{display:inline-flex;align-items:center;min-height:42px;padding:0 1.4rem;font-family:var(--sans);text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;font-weight:500;text-decoration:none;transition:all var(--fast)}
+.book-btn-primary{background:transparent;border:1px solid var(--gold);color:var(--gold-soft)}
+.book-btn-primary:hover{background:var(--gold);color:var(--onyx)}
+.book-btn-ghost{border:1px solid var(--border);color:var(--ivory-dim)}
+.book-btn-ghost:hover{border-color:var(--gold-deep);color:var(--gold-soft)}
+.book-status{display:inline-flex;align-items:center;min-height:42px;font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;color:var(--smoke);font-style:normal}
+.closing-editorial{text-align:center}
+.closing-editorial h2{font-size:clamp(2rem,3.5vw,2.8rem)}
+.closing-editorial p{color:var(--ivory-dim);margin-inline:auto;line-height:1.85}
+@media (max-width:48rem){.library-card{grid-template-columns:120px 1fr;gap:1.3rem}.library-cover img{width:120px}.library-meta h3{font-size:1.4rem}}
+
+/* ===== Site-wide fixed estate watermark ===== */
+body::before{
+  content:"";
+  position:fixed;
+  left:50%;
+  bottom:4%;
+  transform:translateX(-50%);
+  width:min(820px,88vw);
+  aspect-ratio:1320/755;
+  background:url('assets/brand/CB_Watermark_Site_v1.png') center/contain no-repeat;
+  opacity:.05;
+  pointer-events:none;
+  z-index:0;
+}
+.site-footer::after{display:none}
+@media (max-width:48rem){body::before{display:none}}
+
+/* ===== Books catalog: compact horizontal rows ===== */
+.catalog{display:flex;flex-direction:column}
+.cat-row{display:grid;grid-template-columns:96px 1fr auto;gap:1.8rem;align-items:center;padding:1.8rem 0;border-bottom:1px solid var(--border);text-decoration:none;transition:padding-left var(--std)}
+.cat-row:first-child{border-top:1px solid var(--border)}
+.cat-row:hover{padding-left:.6rem}
+.cat-cover{width:96px;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--border);box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.cat-info h3{font-size:1.55rem;margin:0 0 .3rem;color:var(--ivory)}
+.cat-author{font-family:var(--sans);text-transform:uppercase;letter-spacing:.13em;font-size:.66rem;color:var(--gold);margin:0 0 .5rem}
+.cat-line{color:var(--ivory-dim);font-style:italic;margin:0;font-size:1.02rem}
+.cat-view{font-family:var(--sans);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;color:var(--gold-soft);white-space:nowrap}
+.cat-row:hover .cat-view{color:var(--gold)}
+
+/* Tightened closing editorial */
+.closing-editorial-tight{padding:3.5rem 0 4.5rem;text-align:center}
+.closing-editorial-tight h2{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:1.2rem}
+.closing-editorial-tight p{color:var(--ivory-dim);margin-inline:auto;line-height:1.8}
+.closing-fine{font-size:.9rem;color:var(--smoke);margin-top:1.4rem;font-style:italic}
+
+/* ===== Book detail page ===== */
+.detail-grid{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:3.5rem;align-items:start;margin-bottom:3rem}
+.detail-cover img{width:100%;border:1px solid var(--border);box-shadow:var(--shadow)}
+.detail-copy h1{font-size:clamp(2.4rem,4.5vw,3.6rem);margin:.3rem 0}
+.detail-author{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--gold);margin:0 0 1.4rem}
+.detail-hook{font-size:1.3rem;font-style:italic;color:var(--ivory);margin-bottom:1.8rem}
+.purchase-area{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.purchase-note{font-size:.9rem;color:var(--smoke);font-style:italic;margin:.4rem 0 0}
+.detail-pub{font-family:var(--sans);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--smoke)}
+.detail-synopsis{max-width:44rem;font-size:1.12rem;color:var(--ivory-dim);line-height:1.85}
+.related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.rel-card{text-decoration:none;text-align:center}
+.rel-card img{width:100%;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--border);transition:transform var(--std)}
+.rel-card:hover img{transform:translateY(-4px)}
+.rel-card p{margin:.7rem 0 0;font-size:.95rem;color:var(--ivory-dim)}
+@media (max-width:48rem){
+  .cat-row{grid-template-columns:70px 1fr;gap:1.1rem}
+  .cat-cover{width:70px}.cat-view{grid-column:2;justify-self:start;margin-top:.3rem}
+  .detail-grid{grid-template-columns:1fr;gap:1.8rem}
+  .related-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ===== Book detail enrichments ===== */
+/* cover larger + gentle float + gold glow on primary button */
+.detail-grid{grid-template-columns:minmax(260px,350px) 1fr}
+@media (max-width:48rem){.detail-grid{grid-template-columns:1fr}}
+.detail-cover img{animation:bookfloat 6s ease-in-out infinite}
+@keyframes bookfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){.detail-cover img{animation:none}}
+.book-btn-primary{position:relative;box-shadow:0 0 0 rgba(201,162,75,0)}
+.book-btn-primary:hover{box-shadow:0 0 22px rgba(201,162,75,.4)}
+
+/* button sublabels */
+.book-btn{flex-direction:column;line-height:1.15;min-height:52px;padding:.5rem 1.4rem;text-align:center}
+.btn-main{font-size:.74rem}
+.btn-sub{font-size:.58rem;letter-spacing:.08em;opacity:.7;font-weight:400}
+
+/* hierarchical publisher line */
+.pub-hierarchy{display:flex;gap:2.5rem;margin-top:.5rem}
+.pub-hierarchy .pub-key{display:block;font-family:var(--sans);font-size:.6rem;text-transform:uppercase;letter-spacing:.14em;color:var(--smoke);margin-bottom:.2rem}
+.pub-hierarchy .pub-val{display:block;font-family:var(--serif-display);font-size:1.05rem;color:var(--ivory-dim)}
+
+/* collectible metadata */
+.collectible-meta{list-style:none;padding:2rem 0 0;margin:2.5rem 0 0;border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(5,auto);gap:2.2rem;max-width:44rem}
+.collectible-meta li{font-family:var(--serif-display);font-size:1.05rem;color:var(--ivory)}
+.collectible-meta span{display:block;font-family:var(--sans);font-size:.58rem;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);margin-bottom:.35rem}
+
+/* collection reading order */
+.coll-list{display:flex;flex-direction:column;gap:.2rem}
+.coll-item{display:flex;align-items:center;gap:.9rem;padding:.85rem 1rem;text-decoration:none;color:var(--ivory-dim);border:1px solid transparent;transition:all var(--fast);font-size:1.05rem}
+.coll-item:hover{border-color:var(--border);color:var(--ivory)}
+.coll-mark{color:var(--gold);font-size:.8rem}
+.coll-soon{color:var(--smoke)}
+.coll-soon .coll-mark{color:var(--gold-deep)}
+.coll-current{background:rgba(201,162,75,.06);border-color:var(--gold-deep);color:var(--ivory)}
+@media (max-width:48rem){.collectible-meta{grid-template-columns:1fr 1fr;gap:1.4rem}.pub-hierarchy{gap:1.5rem}}
+
+/* ===== Book depth: pull quotes, metadata, chapter preview ===== */
+.pull-quotes{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin:3rem 0;padding:2.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.pull-q{margin:0;font-family:var(--serif-display);font-style:italic;font-size:1.5rem;line-height:1.4;color:var(--ivory);position:relative;padding-left:1.3rem}
+.pull-q::before{content:"\201C";position:absolute;left:-.2rem;top:-.4rem;font-size:2.4rem;color:var(--gold-deep);font-family:var(--serif-display)}
+.meta-fine{font-size:.78rem;color:var(--smoke);font-style:italic;margin-top:1rem}
+.chapter-preview{background:linear-gradient(180deg,var(--charcoal),#0b0a09)}
+.chapter-label{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:var(--gold);margin-bottom:1.6rem}
+.chapter-text p{font-size:1.15rem;line-height:1.9;color:var(--ivory-dim);margin-bottom:1.3rem}
+.chapter-text p:first-child::first-letter{font-family:var(--serif-display);font-size:3.6rem;float:left;line-height:.8;padding:.4rem .6rem .2rem 0;color:var(--gold-soft)}
+.chapter-note{font-style:italic;color:var(--smoke);font-size:.92rem;margin-top:1.5rem;text-align:center}
+@media (max-width:48rem){.pull-quotes{grid-template-columns:1fr;gap:1.8rem}.pull-q{font-size:1.3rem}}
+
+/* ===== Preview refinements ===== */
+.chapter-eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.66rem;color:var(--gold);margin-bottom:.4rem}
+.chapter-label{font-family:var(--serif-display);font-style:italic;font-size:1.2rem;color:var(--ivory-dim);margin-bottom:1.8rem}
+.excerpt-cta{margin-top:2.8rem;padding-top:2.2rem;border-top:1px solid var(--border);text-align:center}
+.excerpt-cta-line{font-family:var(--serif-display);font-style:italic;font-size:1.4rem;color:var(--ivory);margin-bottom:1.3rem}
+.excerpt-cta .book-actions{justify-content:center}
+
+/* ===== Music roster ===== */
+.roster-grid{display:grid;grid-template-columns:1fr;gap:2rem}
+.roster-card{display:grid;grid-template-columns:340px 1fr;gap:2.5rem;align-items:center;text-decoration:none;border:1px solid var(--border);background:var(--panel);overflow:hidden;transition:border-color var(--std),transform var(--std)}
+.roster-card:hover{border-color:rgba(201,162,75,.45);transform:translateY(-4px)}
+.roster-card img,.roster-placeholder{width:340px;height:230px;object-fit:cover}
+.roster-placeholder{display:grid;place-items:center;background:linear-gradient(150deg,#14130f,#0b0a09)}
+.roster-placeholder span{font-family:var(--sans);letter-spacing:.3em;color:var(--smoke);font-size:1rem;padding-left:.3em}
+.roster-meta{padding-right:2rem}
+.roster-meta h3{font-size:2rem;margin:0 0 .3rem}
+.roster-genre{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.66rem;color:var(--gold);margin:0 0 .7rem}
+.roster-line{font-family:var(--serif-display);font-style:italic;font-size:1.25rem;color:var(--ivory-dim);margin:0 0 1rem}
+.roster-view{font-family:var(--sans);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;color:var(--gold-soft)}
+.roster-view-muted{color:var(--smoke)}
+.roster-soon{opacity:.72}
+@media (max-width:48rem){.roster-card{grid-template-columns:1fr}.roster-card img,.roster-placeholder{width:100%}.roster-meta{padding:0 1.5rem 1.5rem}}
+
+/* artist universe cross-link parity */
+.vanta-universe,.mr-universe,.sol-universe{margin-top:2rem}
+
+/* ===== Artist hero elevation: film-poster, not press-kit ===== */
+.vanta-hero,.mr-hero,.sol-hero{min-height:92vh}
+.vanta-hero-inner,.mr-hero-inner,.sol-hero-inner{padding-bottom:5.5rem}
+/* cinematic top-and-bottom vignette on every artist hero */
+.vanta-hero::before,.mr-hero::before,.sol-hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(7,7,7,.55),transparent 22%,transparent 62%,rgba(7,7,7,.55) 92%,var(--onyx))}
+.vanta-hero-inner,.mr-hero-inner,.sol-hero-inner{position:relative;z-index:2}
+/* refined title presence */
+.vanta-title,.mr-title{text-shadow:0 4px 60px rgba(0,0,0,.7)}
+.sol-title{text-shadow:0 4px 50px rgba(0,0,0,.75)}
+/* a hairline rule under each hero sub, like a poster credit line */
+.vanta-sub::after,.mr-sub::after,.sol-sub::after{content:"";display:block;width:60px;height:1px;background:currentColor;opacity:.5;margin:1.4rem auto 0}
+.sol-hero-inner .sol-sub::after{margin-left:0}
+
+/* ===== DEPARTMENT HERO - house standard (the MOONREALM formula) ===== */
+.dept-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--onyx)}
+.dept-hero-img{position:absolute;inset:0;background:var(--dept-img) center/cover no-repeat}
+.dept-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.5),transparent 24%,transparent 60%,rgba(7,7,7,.6) 90%,var(--onyx))}
+.dept-hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(7,7,7,.4),transparent 20%,transparent 64%,rgba(7,7,7,.5) 94%,var(--onyx))}
+.dept-hero-inner{position:relative;z-index:2;padding-bottom:5rem;width:100%}
+.dept-eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.22em;font-size:.7rem;color:var(--gold);margin-bottom:1rem}
+.dept-title{font-family:var(--serif-display);font-weight:500;letter-spacing:.02em;font-size:clamp(3rem,8vw,6.5rem);margin:.2rem 0 .5rem;color:var(--ivory);text-shadow:0 4px 50px rgba(0,0,0,.7)}
+.dept-sub{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.7rem);color:var(--ivory-dim);margin:0}
+.dept-sub::after{content:"";display:block;width:60px;height:1px;background:var(--gold-deep);margin-top:1.4rem}
+@media (max-width:48rem){.dept-hero{min-height:72vh}.dept-title{font-size:clamp(2.4rem,11vw,3.6rem)}}
+
+/* VANTA member portraits from wide gold-hall shots - keep faces framed */
+.member-portrait img{object-position:center 20%}
+
+/* ===== Books hero: live clickable covers, title floating over (MOONREALM style) ===== */
+.books-hero{position:relative;min-height:84vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:var(--onyx);padding:5.5rem 0 4rem}
+.books-hero-bg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 58% 48% at 50% 44%,rgba(201,162,75,.12),transparent 70%),url('assets/brand/CB_Watermark_Site_v1.png') center 42%/min(860px,90vw) no-repeat}
+.books-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--onyx),transparent 18%,transparent 70%,var(--onyx))}
+.books-hero-covers{position:relative;z-index:1;display:flex;gap:clamp(.5rem,1.5vw,1.5rem);align-items:center;justify-content:center;width:100%;max-width:1340px;padding:0 1.25rem;flex-wrap:nowrap}
+.books-hero-covers a{line-height:0;flex:0 1 auto;transition:transform var(--std)}
+.books-hero-covers img{display:block;height:clamp(140px,34vh,300px);width:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--gold-deep);box-shadow:0 26px 60px rgba(0,0,0,.6);transition:transform var(--std),box-shadow var(--std),border-color var(--std)}
+.books-hero-covers a:hover{transform:translateY(-12px)}
+.books-hero-covers a:hover img{border-color:var(--gold);box-shadow:0 34px 74px rgba(0,0,0,.72),0 0 32px rgba(201,162,75,.28)}
+.books-hero-text{position:relative;z-index:2;text-align:center;margin:0 0 2.8rem;pointer-events:none}
+.books-hero-text .eyebrow{margin-bottom:.9rem}
+.books-hero-text .dept-title{margin:0 0 .5rem}
+.books-hero-text .dept-sub::after{margin-left:auto;margin-right:auto}
+@media (max-width:48rem){
+  .books-hero{min-height:70vh;padding-top:4rem}
+  .books-hero-covers{gap:.4rem;padding:0 1rem}
+  .books-hero-covers a{flex:1 1 0;min-width:0}
+  .books-hero-covers img{width:100%;height:auto;aspect-ratio:2/3;max-height:42vh}
+  .books-hero-text{margin:0 0 1.8rem}
+}
+
+/* ===== VANTA menu card: show all four members (padded card image) ===== */
+.roster-card img{object-position:center center}
+
+/* ===== HAWS V1: intentionally dormant brand-holding presentation ===== */
+.haws-holding{max-width:46rem;margin-inline:auto;text-align:center}
+.haws-mark{height:200px;width:auto;display:block;margin:0 auto 2.8rem}
+.haws-disciplines-label{margin-bottom:1.2rem}
+.haws-disciplines{font-family:var(--serif-display);font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;color:var(--ivory);letter-spacing:.03em;margin:0 auto;max-width:54rem}
+.haws-disciplines span{white-space:nowrap;margin:0 .25rem}
+.haws-disciplines b{font-weight:inherit;color:var(--gold-deep);margin-left:.5rem}
+.haws-rule{width:72px;height:1px;background:var(--gold-deep);margin:2.6rem auto 0}
+@media (max-width:48rem){
+  .haws-mark{height:150px;margin-bottom:2rem}
+  .haws-disciplines{font-size:clamp(1.3rem,6vw,1.9rem)}
+  .haws-disciplines span{display:inline-block;margin:0 .35rem}
+}
+
+/* ===== Direct commerce (Plug & Play + signed-book bundles) ===== */
+.pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:56rem;margin-inline:auto}
+.pp-price{font-family:var(--serif-display);font-size:1.6rem;color:var(--gold-soft);margin:1rem 0 1.2rem}
+.pp-was{text-decoration:line-through;color:var(--smoke);font-size:1.05rem;margin-right:.35rem}
+.pp-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.6rem;color:var(--smoke);margin-left:.45rem;vertical-align:middle}
+@media (max-width:48rem){.pp-grid{grid-template-columns:1fr}}
+
+/* ===== Original Productions - A Pimp's Funeral feature (neo-noir) ===== */
+.apf-feature{position:relative;max-width:56rem;margin-inline:auto;text-align:center;padding:4rem 2rem 3.4rem;border:1px solid var(--border);background:radial-gradient(130% 90% at 50% 0%, rgba(201,162,75,.09), transparent 62%), linear-gradient(180deg,#0a0a0a,#060606);overflow:hidden}
+.apf-crown{width:116px;margin:0 auto 1.9rem;transform:rotate(-6deg)}
+.apf-crown svg{width:100%;height:auto;display:block;filter:drop-shadow(0 0 18px rgba(201,162,75,.22))}
+.apf-kicker{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.66rem;color:var(--smoke);margin:0}
+.apf-kicker b{font-weight:600;color:var(--gold-soft)}
+.apf-title{font-family:var(--serif-display);font-weight:500;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;color:var(--ivory);margin:.65rem 0 .15rem;letter-spacing:.01em}
+.apf-sub{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.05rem,2.4vw,1.45rem);color:var(--gold-soft);margin:0}
+.apf-rule{width:64px;height:1px;background:var(--gold-deep);margin:1.8rem auto}
+.apf-logline{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--ivory);margin:0 auto 1.4rem;max-width:34rem;line-height:1.3}
+.apf-copy{color:var(--ivory-dim);max-width:40rem;margin:0 auto 1rem;font-size:1.05rem;line-height:1.7}
+.apf-fine{font-family:var(--sans);font-size:.76rem;color:var(--smoke);margin-top:1.9rem;letter-spacing:.03em;line-height:1.6}
+@media (max-width:48rem){.apf-feature{padding:2.6rem 1.2rem 2.4rem}}
+
+/* A Pimp's Funeral - key-art poster */
+.apf-poster{margin:0 auto 2rem;max-width:460px}
+.apf-poster img{width:100%;height:auto;display:block;border:1px solid var(--border);box-shadow:var(--shadow)}
+@media (max-width:48rem){.apf-poster{max-width:340px}}
+
+/* ===== Plug & Play V2 - closing line ===== */
+.pp-closing{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--gold-soft);margin:0}
+
+/* ===== HAWS V2 - apparel concepts ===== */
+.haws-category{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.82rem;color:var(--gold);text-align:center;margin:0}
+.haws-meaning{display:block;margin:-1.2rem auto .5rem;padding:.2rem .6rem;background:none;border:0;cursor:pointer;font-family:var(--serif-display);font-style:italic;font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.25;color:var(--gold-soft);text-align:center;transition:opacity var(--fast)}
+.haws-meaning:hover{color:var(--gold)}
+.haws-meaning:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.haws-meaning.is-swapping{opacity:0}
+.haws-meaning-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:var(--smoke);text-align:center;margin:0 auto 2.2rem}
+@media (prefers-reduced-motion:reduce){.haws-meaning{transition:none}}
+.haws-intro{max-width:40rem;margin:1.4rem auto 0;text-align:center;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
+.concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.concept-card{border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#060606);padding:1.8rem 1.4rem 2rem;text-align:center}
+.concept-tees{display:flex;justify-content:center;gap:1rem;margin-bottom:1.4rem}
+.tee-fig{flex:1;max-width:124px;margin:0}
+.tee-fig svg{width:100%;height:auto;display:block}
+.tee-label{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.58rem;color:var(--smoke);margin:.45rem 0 0}
+.concept-eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.62rem;color:var(--gold-soft);margin:0}
+.concept-name{font-family:var(--serif-display);font-size:1.5rem;color:var(--ivory);margin:.25rem 0 .55rem}
+.concept-desc{color:var(--ivory-dim);font-size:.95rem;margin:0;line-height:1.6}
+.tee-body{fill:#121110;stroke:var(--gold-deep);stroke-width:2;stroke-linejoin:round}
+.tee-neck{fill:none;stroke:var(--gold-deep);stroke-width:1.5}
+.tee-mark{fill:none;stroke:var(--gold-soft);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tee-text{fill:var(--gold-soft);font-family:"Cormorant Garamond",Georgia,serif;text-anchor:middle;font-weight:600}
+.tee-text-sans{fill:var(--gold-soft);font-family:"Inter",Arial,sans-serif;text-anchor:middle;font-weight:600}
+@media (max-width:48rem){.concept-grid{grid-template-columns:1fr;max-width:22rem;margin-inline:auto}}
+
+/* ===== HAWS V3 - The Cipher, first release (lookbook rows: model photos front + back, detail column reuses concept-eyebrow, concept-desc, pp-price, book-btn) ===== */
+.cipher-art{display:flex;justify-content:center;align-items:flex-end;gap:clamp(1.25rem,4vw,3.5rem);margin:0 auto 1rem}
+.cipher-fig{margin:0;text-align:center}
+.cipher-fig img{width:100%;height:auto;transition:transform var(--std)}
+.cipher-zoom{display:block;cursor:zoom-in}
+.cipher-zoom:hover img,.cipher-zoom:focus-visible img{transform:scale(1.015)}
+.cipher-zoom:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.cipher-fig-front{width:min(34rem,64%)}
+.cipher-fig-back{width:min(12.5rem,23.5%)}
+.cipher-zoom-note{text-align:center;font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--smoke);margin:0 auto 2.4rem}
+.cipher-subhead{text-align:center;margin:4rem auto 0}
+@media (prefers-reduced-motion:reduce){.cipher-fig img{transition:none}}
+.cipher-lookbook{max-width:64rem;margin:1.6rem auto 0}
+.cipher-look{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.6rem,4vw,3.6rem);align-items:center;padding:2.6rem 0;border-top:1px solid var(--border)}
+.cipher-look:last-child{border-bottom:1px solid var(--border)}
+.cipher-look-flip{grid-template-columns:1fr 1.4fr}
+.cipher-look-flip .cipher-photos{order:2}
+.cipher-photos{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.cipher-photo{margin:0}
+.cipher-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.cipher-photo .tee-label{text-align:center}
+.cipher-detail .concept-desc{max-width:24rem}
+.cipher-name{font-family:var(--serif-display);font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ivory);margin:.35rem 0 .7rem}
+@media (max-width:48rem){.cipher-look,.cipher-look-flip{grid-template-columns:1fr;padding:2rem 0}.cipher-look-flip .cipher-photos{order:0}.cipher-detail{text-align:center}.cipher-detail .concept-desc{margin-inline:auto}}
+.cipher-note{text-align:center;margin:2.6rem auto 0;max-width:40rem}
+
+/* ===== A Pimp's Funeral - cold pull-line ===== */
+.apf-pull{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.3rem,3vw,1.85rem);color:var(--gold-soft);margin:2rem auto 0;max-width:34rem;line-height:1.3}
+
+/* ===== Inquiries V2 — clickable cards, single address ===== */
+.inq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.inq-card{position:relative;display:flex;flex-direction:column;gap:.5rem;padding:1.7rem 1.7rem 2.7rem;border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#070707);text-decoration:none;color:var(--ivory);transition:border-color var(--fast),background var(--fast),transform var(--fast)}
+.inq-card:hover{border-color:var(--gold-deep);background:linear-gradient(180deg,#110f0b,#090807);transform:translateY(-3px)}
+.inq-card .eyebrow{margin:0 0 .2rem}
+.inq-desc{color:var(--ivory-dim);font-size:1rem;margin:0;line-height:1.55}
+.inq-arrow{position:absolute;right:1.5rem;bottom:1.3rem;color:var(--gold-soft);font-family:var(--sans);font-size:1.1rem;transition:transform var(--fast),color var(--fast)}
+.inq-card:hover .inq-arrow{transform:translateX(5px);color:var(--gold)}
+.inq-card:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
+.inq-foot{text-align:center;color:var(--smoke);font-size:.95rem;margin-top:2.2rem}
+@media (max-width:48rem){.inq-grid{grid-template-columns:1fr}}
