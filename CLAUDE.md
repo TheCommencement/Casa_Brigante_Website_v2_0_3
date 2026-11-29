@@ -1,6 +1,8 @@
 ## HAWS cleanups (founder, 29 November 2026)
 - LOGO: HAWS_Logo_Primary_v2.png = v1 with the "HORNS ASCENDENT WAR SOCIETY" tagline line cut out and the bottom flourish moved up (274x245). haws.html and index.html point to v2; v1 kept for the record. Do not reintroduce a fixed expansion anywhere.
 - TERMS: terms.html carries a HAWS/Fourthwall line before the closing paragraph.
+- ASW LOGO: ASW_Logo_Primary_v3.png = v2 with a stray "01" erased from the top-left corner of the image. index.html and original-productions.html point to v3.
+- REPO CLEANUP: a founder commit on 29 November 2026 ("nrewfinalnewwerv7") accidentally added 568 duplicate files (" - Copy" files and a nested Casa_Brigante_Website_v2_0_3 folder) from unzipping a site zip inside the repo. Removed. To update locally, Sync/Pull in VS Code; never unzip a site zip inside the repo folder.
 - FOURTHWALL: product names no longer use em dashes (THE CIPHER, then the garment name, separated by a middle dot).
 
 ## HAWS rotating meaning (founder, 29 November 2026)
