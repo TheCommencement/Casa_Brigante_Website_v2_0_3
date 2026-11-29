@@ -1,6 +1,7 @@
 ## HAWS cleanups (founder, 29 November 2026)
 - LOGO: HAWS_Logo_Primary_v2.png = v1 with the "HORNS ASCENDENT WAR SOCIETY" tagline line cut out and the bottom flourish moved up (274x245). haws.html and index.html point to v2; v1 kept for the record. Do not reintroduce a fixed expansion anywhere.
 - TERMS: terms.html carries a HAWS/Fourthwall line before the closing paragraph.
+- ASW LOGO: ASW_Logo_Primary_v3.png = v2 with a stray "01" erased from the top-left corner of the image. index.html and original-productions.html point to v3.
 - FOURTHWALL: product names no longer use em dashes (THE CIPHER, then the garment name, separated by a middle dot).
 
 ## HAWS rotating meaning (founder, 29 November 2026)
