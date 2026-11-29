@@ -1,3 +1,8 @@
+## HAWS cleanups (founder, 29 November 2026)
+- LOGO: HAWS_Logo_Primary_v2.png = v1 with the "HORNS ASCENDENT WAR SOCIETY" tagline line cut out and the bottom flourish moved up (274x245). haws.html and index.html point to v2; v1 kept for the record. Do not reintroduce a fixed expansion anywhere.
+- TERMS: terms.html carries a HAWS/Fourthwall line before the closing paragraph.
+- FOURTHWALL: product names no longer use em dashes (THE CIPHER, then the garment name, separated by a middle dot).
+
 ## HAWS rotating meaning (founder, 29 November 2026)
 Founder: HAWS should "stand for something different every time it's used." Chosen approach: on haws.html, directly under the HAWS logo, a line shows one of 20 founder-written expansions at random on each visit (never the same one twice in a row; last index kept in localStorage, wrapped in try/catch). Selecting the line shows another. No-JS fallback: "Higher Awareness Worldwide". Small caption: "HAWS means something different every time." Logo alt text is now just "HAWS" (the old "Horns Ascendent War Society" is retired). The 20 meanings live in the data-meanings attribute on .haws-meaning; edit them there.
 LEXICON EXCEPTION: three founder meanings use "Hustle" (banned word). They are the founder's own brand lines, kept verbatim as a scoped exception for this rotating line only. Title case is used for the expansions because they are acronyms.
@@ -19,7 +24,7 @@ Founder: "put it on the website cleanly in the haws section". HAWS now carries i
 - ARTWORK BLOCK (founder: "images of the cipher on the page separate from the models and shirts"): under the title, the flat front and back prints shown large (assets/images/haws-the-cipher-print-{front,back}.webp), each linking to a full-size file (-full.webp) in a new tab, captions "Front print" / "Back print", a small "Select either print to see it at full size." note; then the intro, then eyebrow "The pieces" above the lookbook. CSS .cipher-art / .cipher-fig / .cipher-zoom / .cipher-zoom-note / .cipher-subhead (tokens only, reduced-motion respected).
 - CSS: appended scoped .cipher-lookbook / .cipher-look / .cipher-photos / .cipher-photo / .cipher-detail / .cipher-name (tokens only; hairline dividers use --border). No new colors or fonts.
 - VERIFIED: no em dashes, banned-word scan clear on haws.html, renders checked at 1440 and 390 (single column on mobile, no overflow).
-- OPEN FOR FOUNDER: (1) HAWS expansion conflict. Site alt text and Concept Two read "Horns Ascendent War Society"; the founder's November 2026 apparel brief says "Higher Awareness Worldwide" (Fourthwall product descriptions use the latter). Not changed on site; founder to rule. (2) terms.html describes direct sales via Stripe; HAWS orders follow Fourthwall's checkout and policies. A terms line for HAWS needs founder approval.
+- RESOLVED (29 November 2026): (1) HAWS expansion: no single fixed expansion. The site rotates 20 founder meanings (see HAWS rotating meaning); the logo is now HAWS_Logo_Primary_v2.png with the "Horns Ascendent War Society" tagline removed; Fourthwall copy says only "HAWS". (2) terms.html now has a founder-approved line: HAWS orders are sold, fulfilled, and returned through Fourthwall under its own terms.
 
 ## ORIGINAL PRODUCTIONS revamp (Ascendant Soundworks) + A Pimp's Funeral (founder brief; local only, NOT deployed)
 Repositioned the former "Audio Dramas" section as a narrative PRODUCTION STUDIO (audio + visual), not audio-only.
@@ -177,7 +182,7 @@ CHANGES (haws.html + scoped .haws-* CSS in styles.css, tokens only):
 - Category wording per founder: Headwear (was Hats), Footwear (was Shoes).
 - Verified desktop (one line) + mobile (two balanced lines); no horizontal overflow at 320/390/768/1440; no console errors.
 - HAWS now has ZERO CTAs by design (dormant page).
-OPEN / FLAGGED (not changed, per founder): "Horns Ascendent War Society" alt text spells Ascendent with an E vs the house standard "Ascendant" — owner decision pending. Canonical HAWS hero image remains an identified asset gap; its absence no longer makes the page look unfinished.
+RESOLVED: the "Horns Ascendent War Society" wording is retired (see HAWS rotating meaning). Canonical HAWS hero image remains an identified asset gap; its absence no longer makes the page look unfinished.
 
 ## Mobile Books hero overflow FIXED (founder-approved, scoped fix only)
 Problem: the live-covers Books hero overflowed on phones (5th cover, Bury Me in Tucson, pushed off the right edge) because covers were fixed-height and could not shrink below content width.
