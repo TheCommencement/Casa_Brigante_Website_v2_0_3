@@ -650,3 +650,10 @@ body::before{
   .vault-disciplines span{display:inline-block;margin:0 .35rem}
   .vault-statement{font-size:clamp(1.3rem,5.5vw,1.7rem)}
 }
+
+/* ===== Direct commerce (Plug & Play + signed-book bundles) ===== */
+.pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:56rem;margin-inline:auto}
+.pp-price{font-family:var(--serif-display);font-size:1.6rem;color:var(--gold-soft);margin:1rem 0 1.2rem}
+.pp-was{text-decoration:line-through;color:var(--smoke);font-size:1.05rem;margin-right:.35rem}
+.pp-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.6rem;color:var(--smoke);margin-left:.45rem;vertical-align:middle}
+@media (max-width:48rem){.pp-grid{grid-template-columns:1fr}}

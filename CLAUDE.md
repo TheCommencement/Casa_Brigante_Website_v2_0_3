@@ -1,3 +1,83 @@
+# ===================================================================
+# CURRENT STATE — authoritative as of 2026-11-29 (supersedes any older log entry below that conflicts)
+# ===================================================================
+VERSION: Casa Brigante V2 — publishing-first institution + direct commerce.
+DOMAIN: casabrigante.com (owned by the company). CNAME file in repo. Served by GitHub Pages.
+REPO (production): TheCommencement/Casa_Brigante_Website_v2_0_3, branch main, path /. Pages BUILT, HTTPS enforced; custom domain NOT yet attached in Pages settings (attaches when the CNAME-containing build is deployed + DNS is pointed).
+PAYMENTS: Stripe account "The Commencement" (acct_1Ugw4oJ2OEWJCjHV), LIVE mode, charges_enabled + payouts_enabled, bank verified, payout schedule = manual. 8 live Payment Links (public buy.stripe.com URLs; NO secret keys in site). Do NOT change the URLs or prices in HTML without changing Stripe to match.
+ACTIVE PUBLIC DIVISIONS: Books (signed copies sell direct; ebooks/paperbacks -> Amazon), Plug & Play (device $120 + service $225 holiday/$250 reg), Chronicle, The House, Inquiries, Privacy, Terms.
+COMING SOON (no live inventory): HAWS, Vault 12, Audio Dramas, Bury Me in Tucson.
+DORMANT/ARCHIVED: The Commencement Music -> _archive/music/ + redirect stubs. Do NOT reactivate.
+NAV (header, all pages): Books / Audio Dramas / HAWS / Vault 12 / Plug & Play / The House / Inquiries. (Music removed.)
+DEPLOY STATUS: NOT deployed. Site finalized + QA-passed locally. Go-live = deploy build (keep CNAME) + point DNS. Do nothing to DNS/hosting/GitHub without founder approval.
+
+## FINAL PRE-LAUNCH CORRECTION PASS (founder-approved; local only, NOT deployed)
+Targeted copy/legal corrections — no redesign, no Stripe changes:
+- index.html #about: removed "music" from institutional line -> "books, audio productions, and original brands".
+- index.html correspondence section: eyebrow "The newsletter" -> "Correspondence" (no mailing list exists).
+- book-bury-me-in-tucson.html: "Join the release list on the Inquiries page" -> "To hear when it releases, contact the house through the Inquiries page."
+- books.html Any-2 bundle: added "After checkout, reply to your emailed receipt with the two titles you'd like."
+- privacy.html: added Stripe payment-processor disclosure (handles checkout + payment + shipping info; we never see full card number); changed "nothing is passed to anyone else" -> "We do not run a mailing list"; date -> November 2026.
+- terms.html: added direct-sales provisions (sold by The Commencement LLC; payment via Stripe; USD; S&H included; US fulfillment by the house; signed/personalized prepared to order; damaged/non-arrival -> replacement or refund via Inquiries); date -> November 2026.
+- 404.html: added meta description (SEO).
+- README.md: rewritten to current state.
+QA: 18 pages x {320,390,768,1440} = 72 renders, 0 overflow, 0 console/page errors; 0 broken links; 8 Stripe URLs intact; legacy redirects all OK; CNAME present; all live-page images have alt; lang on all pages. Residual "music" strings are NOVEL prose only (A Song She Wrote / Bury Me banda music) — correct to keep.
+FOUNDER DECISIONS STILL OPEN: (1) $225 Setup&Support holiday special end date (then revert Stripe price to $250 + update page); (2) RESOLVED: founder chose NO returns/refunds. Terms now: all sales final, no returns/refunds; damaged/undelivered -> REPLACEMENT only (not a cash refund, protects Stripe standing); shipping expectation 'most orders ship within about a week' (founder can tighten); (3) go-live: deploy + DNS (A records to 185.199.108-111.153; CNAME www -> thecommencement.github.io).
+
+## FINAL QA PASS — commerce build (ready to deploy)
+Full-site sweep after the commerce + coming-soon work: 18 full pages x {320,390,768,1440} = 72 renders, ZERO overflow, ZERO console/page errors. 0 broken links/assets. Stale-language scan CLEAR (no music, no "programmed"/"watch everything"/"fire stick", no href="#", no dead CTAs). Coming Soon present on HAWS, Vault 12, Audio Dramas, Bury Me in Tucson. 8 live Stripe buttons placed (PP x2, books bundles x2, 4 published book pages x2 each via 2 purchase areas; Bury Me = 0). Nav uniform (7 header links, Music absent) on all pages.
+STATUS: CASA BRIGANTE V2 (publishing + direct commerce) — QA PASSED / READY TO DEPLOY. Not yet deployed.
+GO-LIVE CHECKLIST (needs founder): (1) deploy updated build (manual ritual OR connect GitHub for assisted deploy); (2) live Stripe test purchase then refund; (3) custom domain DNS (domain name still unknown to me — ask founder).
+## Audio Dramas -> "Coming Soon" (founder: "audio drama needs to be coming soon")
+audio-dramas.html: kept hero + ASW "The practice" / "Precision in every frequency." + production-philosophy paragraphs. After the closing paragraph, added the same understated .book-status "Coming Soon" badge + italic note "The first productions are on the way. Hear first through the Inquiries page." (links inquiries.html; inline sans/smoke styles so it isn't picked up by the editorial-copy last-child serif rule). Verified no overflow 320/390/768/1440, no errors.
+VAULT 12: founder asked whether to add shoe/hat inventory now — advised LEAVE as Coming Soon (only sell what ships today; don't split focus before PP/books stores are tested+deployed; Vault's scarcity/"collector's room" identity is stronger as a deliberate drop). No change made; Vault stays Coming Soon. Revisit as a real "Vault drop" (photos + payment links) when pieces are in hand.
+
+## DIRECT COMMERCE BUILT — Stripe Payment Links live (founder-approved; Stripe account connected)
+Stripe account: "The Commencement" (acct_1Ugw4oJ2OEWJCjHV), US, live mode. Connected via Composio OAuth. 8 LIVE payment links created (livemode:true), buttons wired into the site. NO secret keys in site code (payment links are public buy.stripe.com URLs). Shipping address collected on all physical items (US).
+PLUG & PLAY (plug-and-play.html) — reversed Oct "between availability" dormancy into a 2-product storefront (founder: "plug and play should have inventory... the actual firestick... and the actual service"). Kept hero "Entertainment, simplified." Brand-neutral framing held (NO programmed/watch-everything/unlocked/free-content; "Fire Stick" trademark avoided):
+  - Configured Streaming Device $120 (S&H incl) -> https://buy.stripe.com/3cI00kdY6eL65NlfZL5gc00
+  - Setup & Support Service $250->$225 holiday -> https://buy.stripe.com/14AbJ25rA5awdfN28V5gc03
+BOOKS — signed copies DIRECT (Option A: signed-only direct; ebooks + standard paperbacks stay on Amazon). Signed button is now the gold PRIMARY on each book page; Amazon Paperback demoted to ghost; Kindle ghost. Per-title single signed $29.99 (adjustable qty 1-4), on each of the 4 published book pages (both purchase areas):
+  - October's Change -> https://buy.stripe.com/7sY3cwaLUeL64JhbJv5gc02
+  - When Love Was Enough -> https://buy.stripe.com/5kQbJ24nw32o5Nl5l75gc01
+  - A Song She Wrote -> https://buy.stripe.com/8x2eVeg6eeL63Fd00N5gc04
+  - Loyal 2 the Lie -> https://buy.stripe.com/7sYdRa6vEgTedfN7tf5gc06
+BOOKS bundles (books.html new "Signed editions / Direct from the author." section):
+  - Any 2 Signed Copies $54 (confirmation msg asks buyer to reply with their 2 titles — payment links can't capture a title picker; refine via Dashboard custom field later) -> https://buy.stripe.com/aFa00k7zIfPaejRcNz5gc05
+  - Complete Signed Set (all 4) $99 -> https://buy.stripe.com/3cI5kE07gcCY1x57tf5gc07
+  - Bury Me in Tucson: NO link (Coming Soon), correct.
+CSS: added scoped .pp-grid/.pp-price/.pp-was/.pp-note (tokens only, responsive: 2-up desktop, 1-up <=48rem).
+VERIFIED: no overflow (320/390/768/1440) on plug-and-play/books/book pages; no console errors; stripe buttons present (PP=2, books bundles=2, each published book=2, Bury=0).
+NOT YET DONE / FOUNDER ACTION (per brief — do NOT claim payments are live until a real production test):
+  1. Live test purchase (buy one, confirm money + order + shipping-address capture, then refund in Dashboard).
+  2. Site DEPLOYMENT — the buttons are live but the updated SITE isn't deployed yet (GitHub not connected; custom-domain DNS still pending). Customer-facing go-live needs deploy + domain.
+  3. Fulfillment: orders land in Stripe Dashboard > Payments (with shipping address). Author signs + ships manually.
+
+## HAWS + Vault 12 -> "Coming Soon" posture (founder-approved: "these can be like bury me in tucson coming soon")
+Founder re-opened the Oct dormant lock for these two: shoes/hats (Vault 12) and shirts/apparel (HAWS) have no inventory yet, so present them like the Bury Me in Tucson book-status "Coming Soon" treatment (NOT payment links).
+- HAWS (haws.html): after the disciplines line, added understated `.book-status` "Coming Soon" badge (reused the book pattern — smoke, uppercase, letter-spaced) + soft note "The first HAWS pieces are on the way. Hear first through the Inquiries page." (links inquiries.html). Kept hero, logo, disciplines, rule.
+- VAULT 12 (vault-12.html): replaced the dormant "The vault is quiet between releases." line with a `.book-status` "Coming Soon" badge + "The next release is on its way. Hear first through the Inquiries page." Kept hero, disciplines, the "finite...gone" statement, rule.
+- Reused existing .book-status / .purchase-note classes (no new CSS). Verified: no overflow (320/390/768/1440), no console/page errors on both pages.
+NOTE: this intentionally reverses the Oct "intentionally dormant, NOT coming-soon" decision for HAWS/Vault, per founder's explicit direction this session.
+
+## PLUG & PLAY -> becoming a real storefront (founder: "plug and play should have inventory... the actual firestick... and the actual service")
+PENDING (blocked on founder input + Stripe): two offerings to sell via Stripe Payment Links — (1) the configured streaming device, (2) the setup service. NOT yet built. Need: real price for each, shipping terms for the device, and Stripe connection.
+RISK FLAG (carry forward): the Oct QA deliberately removed "Programmed Fire Sticks / Watch everything / programmed streaming devices" for platform/IP risk (implies unauthorized content access) + Amazon "Fire Stick" trademark. When building the storefront, keep brand-neutral honest framing ("configured streaming device" + "setup & support service"); do NOT reintroduce watch-everything/programmed/unlocked/free-content language. Flag trademark use of "Fire Stick" to founder.
+
+## RESTRUCTURE: The Commencement Music set to DORMANT, removed from public site (founder-approved: "remove music for now")
+Scope per founder: MUSIC ONLY. Audio Dramas, HAWS, Vault 12, Plug & Play, Chronicle, Books, legal/contact all LEFT AS-IS.
+ARCHIVED (moved, NOT deleted) to /_archive/music/ — creative work preserved:
+- Pages: music.html, artist-vanta.html, artist-moon-realm.html, artist-solana-reyes.html
+- CSS: vanta.css, moonrealm.css, solana.css
+- Assets: images/{vanta,moonrealm,solana}.jpg; brand/{VANTA_Logo_Gothic_v1,VANTA_Logo_Modern_v1,MOONREALM_Logo_Wordmark_v1,SOLANA_Logo_Primary_v1}.png
+REDIRECT STUBS at original paths (old/external links don't 404): music.html + 3 artist pages -> meta-refresh to index.html.
+NAV: removed "Music" from header (desktop+mobile) and footer across ALL pages. New header nav: Books / Audio Dramas / HAWS / Vault 12 / Plug & Play / The House / Inquiries.
+HOMEPAGE: removed section 4 (#music, the "Made after midnight" 3-artist roster). Reflows Books -> Audio Dramas cleanly.
+INSTITUTIONAL COPY: dropped "music" as active division — index og:description ("fiction, audio drama, and apparel") and about.html ("books, audio productions, and original brands").
+NOT TOUCHED (deliberate): A Song She Wrote book page — "Solana" there is the NOVEL'S PROTAGONIST (character/excerpt), not the artist label. Book stays. Solana may return as a future INDEPENDENT project; not presented as an active artist now.
+VERIFIED: 0 broken links, 0 live refs to archived assets, 0 remaining ">Music<" nav, 0 horizontal overflow (320/390/768/1440 on index/about/books), 0 console errors. Redirect stubs confirmed.
+PENDING (founder): Stripe Payment Links for direct sales — blocked on Stripe connection + real product/price/fulfillment details (no invented prices). Deployment/custom-domain verification still needs GitHub connection.
+
 ## V1 FINAL BLOCKER-FIX PASS — B1–B4 (founder-approved, scoped; build frozen after this)
 Implemented ONLY the four QA blockers; no non-blocking polish touched (footer PP parity, Vault 12 homepage parity, Bury-Me release-list wording, CTA polish, asset gaps all deliberately left).
 - B1 (styles.css): homepage featured-book mobile overflow. Added `@media (max-width:48rem){.featured-major .featured-book{grid-template-columns:1fr}}` right after the `.featured-major .featured-book` rule (matching specificity) so it collapses to one column on phones. Desktop unchanged (still minmax(300,470)+1fr → measured 470px+658px at 1440).
