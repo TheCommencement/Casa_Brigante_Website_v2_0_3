@@ -1,3 +1,12 @@
+## HAWS V3, The Cipher first release (founder-approved 29 November 2026; deployed to main)
+Founder: "put it on the website cleanly in the haws section". HAWS now carries its first live release, sold through Fourthwall (store haws-shop.fourthwall.com, LIVE).
+- haws.html: new section #the-cipher between the holding block and the concepts. Eyebrow "The first release", italic title, front + back artwork (assets/images/haws-the-cipher-front.webp, haws-the-cipher-back.webp; transparent, from the production print files), editorial intro, three cards reusing .concept-card + .pp-price + .book-btn: Women's Oversized tee $40, Unisex Box tee $42, Box hoodie $58 (2XL and up priced higher on Fourthwall). CTAs "Order the tee" / "Order the hoodie" follow the Plug & Play "Order the device" precedent. Closing note names Fourthwall as checkout, shipping, and order-questions partner.
+- Product URLs: https://haws-shop.fourthwall.com/products/the-cipher-womens-oversized-heavyweight-tee, /products/the-cipher-unisex-heavyweight-box-tee, /products/the-cipher-heavyweight-box-hoodie. Collection: /collections/the-cipher. Prices live in Fourthwall; if they change there, update haws.html to match.
+- Concepts section kept, eyebrow now "In development", moved to section-muted; Coming Soon badge applies to the concepts only. Removed "The first HAWS pieces are on the way." Holding intro and meta descriptions reworded for the release.
+- CSS: appended scoped .cipher-* (artwork layout only, tokens only). No new colors, fonts, or spacing values.
+- VERIFIED: no em dashes, banned-word scan clear on haws.html, renders checked at 1440 and 390 (single column on mobile, no overflow).
+- OPEN FOR FOUNDER: (1) HAWS expansion conflict. Site alt text and Concept Two read "Horns Ascendent War Society"; the founder's November 2026 apparel brief says "Higher Awareness Worldwide" (Fourthwall product descriptions use the latter). Not changed on site; founder to rule. (2) terms.html describes direct sales via Stripe; HAWS orders follow Fourthwall's checkout and policies. A terms line for HAWS needs founder approval.
+
 ## ORIGINAL PRODUCTIONS revamp (Ascendant Soundworks) + A Pimp's Funeral (founder brief; local only, NOT deployed)
 Repositioned the former "Audio Dramas" section as a narrative PRODUCTION STUDIO (audio + visual), not audio-only.
 - NAV LABEL: "Audio Dramas" -> "Original Productions" on all pages. FILE RENAMED audio-dramas.html -> original-productions.html (founder-approved); all hrefs updated; audio-dramas.html left as a redirect stub -> original-productions.html (old links safe).
@@ -20,7 +29,7 @@ DOMAIN: casabrigante.com (owned by the company). CNAME file in repo. Served by G
 REPO (production): TheCommencement/Casa_Brigante_Website_v2_0_3, branch main, path /. Pages BUILT, HTTPS enforced; custom domain NOT yet attached in Pages settings (attaches when the CNAME-containing build is deployed + DNS is pointed).
 PAYMENTS: Stripe account "The Commencement" (acct_1Ugw4oJ2OEWJCjHV), LIVE mode, charges_enabled + payouts_enabled, bank verified, payout schedule = manual. 8 live Payment Links (public buy.stripe.com URLs; NO secret keys in site). Do NOT change the URLs or prices in HTML without changing Stripe to match.
 ACTIVE PUBLIC DIVISIONS: Books (signed copies sell direct; ebooks/paperbacks -> Amazon), Plug & Play (device $120 + service $225 holiday/$250 reg), Chronicle, The House, Inquiries, Privacy, Terms.
-COMING SOON (no live inventory): HAWS, Vault 12, Audio Dramas, Bury Me in Tucson.
+COMING SOON (no live inventory): Vault 12, Audio Dramas, Bury Me in Tucson. HAWS first release (The Cipher) is LIVE via Fourthwall; the three HAWS concepts remain Coming Soon. See the HAWS V3 entry.
 DORMANT/ARCHIVED: The Commencement Music -> _archive/music/ + redirect stubs. Do NOT reactivate.
 NAV (header, all pages): Books / Audio Dramas / HAWS / Vault 12 / Plug & Play / The House / Inquiries. (Music removed.)
 DEPLOY STATUS: NOT deployed. Site finalized + QA-passed locally. Go-live = deploy build (keep CNAME) + point DNS. Do nothing to DNS/hosting/GitHub without founder approval.
