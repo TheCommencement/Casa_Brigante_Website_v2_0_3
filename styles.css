@@ -636,21 +636,6 @@ body::before{
   .haws-disciplines span{display:inline-block;margin:0 .35rem}
 }
 
-/* ===== Vault 12 V1: established collector operation, quiet between releases ===== */
-.vault-holding{max-width:48rem;margin-inline:auto;text-align:center}
-.vault-disc-label{margin-bottom:1.2rem}
-.vault-disciplines{font-family:var(--serif-display);font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;color:var(--ivory);letter-spacing:.03em;margin:0 auto;max-width:54rem}
-.vault-disciplines span{white-space:nowrap;margin:0 .25rem}
-.vault-disciplines b{font-weight:inherit;color:var(--gold-deep);margin-left:.5rem}
-.vault-statement{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.4;color:var(--ivory);max-width:34rem;margin:3.2rem auto 0}
-.vault-status{font-family:var(--sans);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;color:var(--smoke);margin:1.6rem auto 0}
-.vault-rule{width:72px;height:1px;background:var(--gold-deep);margin:2.6rem auto 0}
-@media (max-width:48rem){
-  .vault-disciplines{font-size:clamp(1.3rem,6vw,1.9rem)}
-  .vault-disciplines span{display:inline-block;margin:0 .35rem}
-  .vault-statement{font-size:clamp(1.3rem,5.5vw,1.7rem)}
-}
-
 /* ===== Direct commerce (Plug & Play + signed-book bundles) ===== */
 .pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:56rem;margin-inline:auto}
 .pp-price{font-family:var(--serif-display);font-size:1.6rem;color:var(--gold-soft);margin:1rem 0 1.2rem}
@@ -724,20 +709,6 @@ body::before{
 .cipher-name{font-family:var(--serif-display);font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ivory);margin:.35rem 0 .7rem}
 @media (max-width:48rem){.cipher-look,.cipher-look-flip{grid-template-columns:1fr;padding:2rem 0}.cipher-look-flip .cipher-photos{order:0}.cipher-detail{text-align:center}.cipher-detail .concept-desc{margin-inline:auto}}
 .cipher-note{text-align:center;margin:2.6rem auto 0;max-width:40rem}
-
-/* ===== Vault 12 V2 - preview gallery ===== */
-.vault-intro{max-width:44rem;margin:0 auto;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
-.vault-cat{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.78rem;color:var(--gold);text-align:center;margin:0 0 .4rem}
-.vault-cat-line{text-align:center;color:var(--smoke);font-style:italic;font-family:var(--serif-display);font-size:1.2rem;margin:0 0 1.8rem}
-.vault-gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:50rem;margin:0 auto 3.2rem}
-.vault-tile{border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#060606);padding:1.8rem 1.4rem 1.4rem;text-align:center}
-.vault-tile svg{width:100%;max-width:220px;height:auto;display:block;margin:0 auto 1rem}
-.vault-tile-name{font-family:var(--serif-display);font-size:1.3rem;color:var(--ivory);margin:0}
-.vault-tile-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.58rem;color:var(--smoke);margin:.4rem 0 0}
-.vault-silhouette{fill:none;stroke:var(--gold-soft);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
-.vault-sole{stroke:var(--gold-deep)}
-.vault-fine{font-family:var(--sans);font-size:.74rem;color:var(--smoke);line-height:1.6}
-@media (max-width:48rem){.vault-gallery{grid-template-columns:1fr;max-width:22rem}}
 
 /* ===== A Pimp's Funeral - cold pull-line ===== */
 .apf-pull{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.3rem,3vw,1.85rem);color:var(--gold-soft);margin:2rem auto 0;max-width:34rem;line-height:1.3}
