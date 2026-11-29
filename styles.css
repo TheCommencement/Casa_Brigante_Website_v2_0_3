@@ -263,7 +263,7 @@ p{margin:0 0 1.25rem;max-width:44rem}
 .hero{padding-top:6.5rem}
 @media (max-width:48rem){.hero-watermark{background-position:center 20%;background-size:min(560px,100vw)}}
 
-/* ===== HOMEPAGE VERSION 1.0 — FINAL ===== */
+/* ===== HOMEPAGE VERSION 1.0 - FINAL ===== */
 .hero-watermark{background-position:center 10%}
 @media (max-width:48rem){.hero-watermark{background-position:center 14%}}
 .brand{margin-left:14px}
@@ -583,7 +583,7 @@ body::before{
 .vanta-sub::after,.mr-sub::after,.sol-sub::after{content:"";display:block;width:60px;height:1px;background:currentColor;opacity:.5;margin:1.4rem auto 0}
 .sol-hero-inner .sol-sub::after{margin-left:0}
 
-/* ===== DEPARTMENT HERO — house standard (the MOONREALM formula) ===== */
+/* ===== DEPARTMENT HERO - house standard (the MOONREALM formula) ===== */
 .dept-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--onyx)}
 .dept-hero-img{position:absolute;inset:0;background:var(--dept-img) center/cover no-repeat}
 .dept-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.5),transparent 24%,transparent 60%,rgba(7,7,7,.6) 90%,var(--onyx))}
@@ -595,7 +595,7 @@ body::before{
 .dept-sub::after{content:"";display:block;width:60px;height:1px;background:var(--gold-deep);margin-top:1.4rem}
 @media (max-width:48rem){.dept-hero{min-height:72vh}.dept-title{font-size:clamp(2.4rem,11vw,3.6rem)}}
 
-/* VANTA member portraits from wide gold-hall shots — keep faces framed */
+/* VANTA member portraits from wide gold-hall shots - keep faces framed */
 .member-portrait img{object-position:center 20%}
 
 /* ===== Books hero: live clickable covers, title floating over (MOONREALM style) ===== */
@@ -658,7 +658,7 @@ body::before{
 .pp-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em;font-size:.6rem;color:var(--smoke);margin-left:.45rem;vertical-align:middle}
 @media (max-width:48rem){.pp-grid{grid-template-columns:1fr}}
 
-/* ===== Original Productions — A Pimp's Funeral feature (neo-noir) ===== */
+/* ===== Original Productions - A Pimp's Funeral feature (neo-noir) ===== */
 .apf-feature{position:relative;max-width:56rem;margin-inline:auto;text-align:center;padding:4rem 2rem 3.4rem;border:1px solid var(--border);background:radial-gradient(130% 90% at 50% 0%, rgba(201,162,75,.09), transparent 62%), linear-gradient(180deg,#0a0a0a,#060606);overflow:hidden}
 .apf-crown{width:116px;margin:0 auto 1.9rem;transform:rotate(-6deg)}
 .apf-crown svg{width:100%;height:auto;display:block;filter:drop-shadow(0 0 18px rgba(201,162,75,.22))}
@@ -672,7 +672,46 @@ body::before{
 .apf-fine{font-family:var(--sans);font-size:.76rem;color:var(--smoke);margin-top:1.9rem;letter-spacing:.03em;line-height:1.6}
 @media (max-width:48rem){.apf-feature{padding:2.6rem 1.2rem 2.4rem}}
 
-/* A Pimp's Funeral — key-art poster */
+/* A Pimp's Funeral - key-art poster */
 .apf-poster{margin:0 auto 2rem;max-width:460px}
 .apf-poster img{width:100%;height:auto;display:block;border:1px solid var(--border);box-shadow:var(--shadow)}
 @media (max-width:48rem){.apf-poster{max-width:340px}}
+
+/* ===== Plug & Play V2 - closing line ===== */
+.pp-closing{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);color:var(--gold-soft);margin:0}
+
+/* ===== HAWS V2 - apparel concepts ===== */
+.haws-category{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.82rem;color:var(--gold);text-align:center;margin:0}
+.haws-intro{max-width:40rem;margin:1.4rem auto 0;text-align:center;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
+.concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.concept-card{border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#060606);padding:1.8rem 1.4rem 2rem;text-align:center}
+.concept-tees{display:flex;justify-content:center;gap:1rem;margin-bottom:1.4rem}
+.tee-fig{flex:1;max-width:124px;margin:0}
+.tee-fig svg{width:100%;height:auto;display:block}
+.tee-label{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.58rem;color:var(--smoke);margin:.45rem 0 0}
+.concept-eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.62rem;color:var(--gold-soft);margin:0}
+.concept-name{font-family:var(--serif-display);font-size:1.5rem;color:var(--ivory);margin:.25rem 0 .55rem}
+.concept-desc{color:var(--ivory-dim);font-size:.95rem;margin:0;line-height:1.6}
+.tee-body{fill:#121110;stroke:var(--gold-deep);stroke-width:2;stroke-linejoin:round}
+.tee-neck{fill:none;stroke:var(--gold-deep);stroke-width:1.5}
+.tee-mark{fill:none;stroke:var(--gold-soft);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tee-text{fill:var(--gold-soft);font-family:"Cormorant Garamond",Georgia,serif;text-anchor:middle;font-weight:600}
+.tee-text-sans{fill:var(--gold-soft);font-family:"Inter",Arial,sans-serif;text-anchor:middle;font-weight:600}
+@media (max-width:48rem){.concept-grid{grid-template-columns:1fr;max-width:22rem;margin-inline:auto}}
+
+/* ===== Vault 12 V2 - preview gallery ===== */
+.vault-intro{max-width:44rem;margin:0 auto;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
+.vault-cat{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.78rem;color:var(--gold);text-align:center;margin:0 0 .4rem}
+.vault-cat-line{text-align:center;color:var(--smoke);font-style:italic;font-family:var(--serif-display);font-size:1.2rem;margin:0 0 1.8rem}
+.vault-gallery{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;max-width:50rem;margin:0 auto 3.2rem}
+.vault-tile{border:1px solid var(--border);background:linear-gradient(180deg,#0b0a09,#060606);padding:1.8rem 1.4rem 1.4rem;text-align:center}
+.vault-tile svg{width:100%;max-width:220px;height:auto;display:block;margin:0 auto 1rem}
+.vault-tile-name{font-family:var(--serif-display);font-size:1.3rem;color:var(--ivory);margin:0}
+.vault-tile-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:.58rem;color:var(--smoke);margin:.4rem 0 0}
+.vault-silhouette{fill:none;stroke:var(--gold-soft);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.vault-sole{stroke:var(--gold-deep)}
+.vault-fine{font-family:var(--sans);font-size:.74rem;color:var(--smoke);line-height:1.6}
+@media (max-width:48rem){.vault-gallery{grid-template-columns:1fr;max-width:22rem}}
+
+/* ===== A Pimp's Funeral - cold pull-line ===== */
+.apf-pull{font-family:var(--serif-display);font-style:italic;font-size:clamp(1.3rem,3vw,1.85rem);color:var(--gold-soft);margin:2rem auto 0;max-width:34rem;line-height:1.3}
