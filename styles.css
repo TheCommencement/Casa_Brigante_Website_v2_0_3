@@ -699,12 +699,19 @@ body::before{
 .tee-text-sans{fill:var(--gold-soft);font-family:"Inter",Arial,sans-serif;text-anchor:middle;font-weight:600}
 @media (max-width:48rem){.concept-grid{grid-template-columns:1fr;max-width:22rem;margin-inline:auto}}
 
-/* ===== HAWS V3 - The Cipher, first release (artwork anchor; cards reuse concept-card + pp-price + book-btn) ===== */
-.cipher-art{display:flex;justify-content:center;align-items:flex-end;gap:clamp(1.25rem,4vw,3.5rem);margin:0 auto 2.6rem}
-.cipher-fig{margin:0;text-align:center}
-.cipher-fig img{width:100%;height:auto}
-.cipher-fig-front{width:min(30rem,62%)}
-.cipher-fig-back{width:min(11rem,22.7%)}
+/* ===== HAWS V3 - The Cipher, first release (lookbook rows: model photos front + back, detail column reuses concept-eyebrow, concept-desc, pp-price, book-btn) ===== */
+.cipher-lookbook{max-width:64rem;margin:3.2rem auto 0}
+.cipher-look{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.6rem,4vw,3.6rem);align-items:center;padding:2.6rem 0;border-top:1px solid var(--border)}
+.cipher-look:last-child{border-bottom:1px solid var(--border)}
+.cipher-look-flip{grid-template-columns:1fr 1.4fr}
+.cipher-look-flip .cipher-photos{order:2}
+.cipher-photos{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.cipher-photo{margin:0}
+.cipher-photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.cipher-photo .tee-label{text-align:center}
+.cipher-detail .concept-desc{max-width:24rem}
+.cipher-name{font-family:var(--serif-display);font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ivory);margin:.35rem 0 .7rem}
+@media (max-width:48rem){.cipher-look,.cipher-look-flip{grid-template-columns:1fr;padding:2rem 0}.cipher-look-flip .cipher-photos{order:0}.cipher-detail{text-align:center}.cipher-detail .concept-desc{margin-inline:auto}}
 .cipher-note{text-align:center;margin:2.6rem auto 0;max-width:40rem}
 
 /* ===== Vault 12 V2 - preview gallery ===== */
