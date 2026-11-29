@@ -699,6 +699,14 @@ body::before{
 .tee-text-sans{fill:var(--gold-soft);font-family:"Inter",Arial,sans-serif;text-anchor:middle;font-weight:600}
 @media (max-width:48rem){.concept-grid{grid-template-columns:1fr;max-width:22rem;margin-inline:auto}}
 
+/* ===== HAWS V3 - The Cipher, first release (artwork anchor; cards reuse concept-card + pp-price + book-btn) ===== */
+.cipher-art{display:flex;justify-content:center;align-items:flex-end;gap:clamp(1.25rem,4vw,3.5rem);margin:0 auto 2.6rem}
+.cipher-fig{margin:0;text-align:center}
+.cipher-fig img{width:100%;height:auto}
+.cipher-fig-front{width:min(30rem,62%)}
+.cipher-fig-back{width:min(11rem,22.7%)}
+.cipher-note{text-align:center;margin:2.6rem auto 0;max-width:40rem}
+
 /* ===== Vault 12 V2 - preview gallery ===== */
 .vault-intro{max-width:44rem;margin:0 auto;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
 .vault-cat{font-family:var(--sans);text-transform:uppercase;letter-spacing:.3em;font-size:.78rem;color:var(--gold);text-align:center;margin:0 0 .4rem}
