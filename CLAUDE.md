@@ -1,3 +1,6 @@
+## CACHE BUSTING (30 November 2026)
+GitHub Pages serves CSS and JS with a 10-minute browser cache, so after a deploy a visitor could get new HTML with old styles (the HAWS wordmark showed as tiny unstyled text). Every page now links styles.css?v=20261130b and app.js?v=20261130b. RULE: whenever styles.css or app.js changes, bump the ?v= value on every page in the same commit.
+
 ## HAWS wordmark (founder, 30 November 2026: "maybe just the words HAWS for now")
 - The horned "A" logo (HAWS_Logo_Primary_v2.png) is retired from the site for now; the founder is working on a softer, more universal mark. In its place: the word HAWS typeset in Cormorant Garamond 500, tracked wide (.34em), ivory, with a short gold-deep rule beneath (.haws-wordmark). Used on haws.html (holding block) and index.html (HAWS section, .haws-wordmark-sm). Live text, so it is crisp at any size and reads to screen readers. The PNG logo files stay in assets/brand/ for the record.
 - haws.html body now carries class page-haws; the site-wide estate watermark (body::before) is hidden on that page only so the garments carry it. Every other page keeps the watermark.
