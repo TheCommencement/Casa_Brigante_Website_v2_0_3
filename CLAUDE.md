@@ -1,3 +1,12 @@
+## HAWS Release IV, The Ram Sports Bra (founder, 30 November 2026: "connect the stripe ... sends it straight to printiful", full control)
+- PRODUCT: Printful All-Over Print Sports Bra (catalog 282), black, XS to 2XL, variants XS 9104, S 9105, M 9106, L 9107, XL 9108, 2XL 9109. Front: small antique-gold ram at center front. Back: the founder's goddess "Heaven Awaits Within Souls" emblem, 4 in wide, centered on the racerback. Inside label: HAWS. Print files live at assets/printful/ram-bra-{front,back}.png and haws-label.png (positions checked against Printful's cut templates). Printful store: HAWS (id 19156365, manual/API).
+- PRICE: $58, free US shipping (founder gave full control; assumption stated). Printful cost $24.92 ($26.92 2XL).
+- CHECKOUT: Stripe (The Commencement LLC, live). Product prod_VixS0InikNvpOT. One Stripe Payment Link per size, US shipping address and phone collected, promotion codes allowed (used for $0 test orders). The size buttons on haws.html link straight to those payment links.
+- FULFILLMENT: Cloudflare Worker "haws-orders" (source: workers/haws-orders.js) receives Stripe checkout.session.completed, maps the payment link to the Printful variant, creates a Printful v2 order with the print files, and confirms it when AUTO_CONFIRM=true and the session was actually paid. $0 test sessions stay as Printful drafts. Secrets: STRIPE_WEBHOOK_SECRET, PRINTFUL_TOKEN. Vars: PRINTFUL_STORE_ID=19156365, AUTO_CONFIRM.
+- To add a piece: new Stripe payment links, add them to PRODUCTS and the item to ITEMS in the worker, redeploy, then add a .drop-piece with .drop-sizes on haws.html.
+- Sales tax: Stripe Tax not yet enabled (founder to set up registrations); then turn on automatic tax on each payment link.
+- haws.html: section #the-ram (IV, muted), release index gains IV, closing note names both checkouts, hero lede now says "tees, fleece, and activewear". CSS: .drop-sizes/.drop-size/.drop-price-note/.drop-size-label/.drop-checkout-note. Cache-bust bumped to ?v=20261130c on every page.
+
 ## CACHE BUSTING (30 November 2026)
 GitHub Pages serves CSS and JS with a 10-minute browser cache, so after a deploy a visitor could get new HTML with old styles (the HAWS wordmark showed as tiny unstyled text). Every page now links styles.css?v=20261130b and app.js?v=20261130b. RULE: whenever styles.css or app.js changes, bump the ?v= value on every page in the same commit.
 
