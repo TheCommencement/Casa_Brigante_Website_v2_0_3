@@ -1,3 +1,8 @@
+## HAWS: Heaven Awaits Within Souls (founder, 29 November 2026)
+- Third HAWS release. Goddess emblem front, crowned ram crest back. Founder art had a painted-in fake checkerboard; it was cut out before printing.
+- Fourthwall: "HEAVEN AWAITS WITHIN SOULS · Women's Oversized Tee" (Comfort Colors 3023CL, black or white, S to 2XL, $40 / $42 2XL, cost $20.90 / $22.90) and "HEAVEN AWAITS WITHIN SOULS · Men's Classic Tee" (Bella+Canvas 3001, black or white, XS to 5XL, $35 S to XL rising to $43 at 5XL, cost $17.70 up). Links: /products/heaven-awaits-within-souls-womens-oversized-tee and /products/heaven-awaits-within-souls-mens-classic-tee on haws-shop.fourthwall.com.
+- haws.html: section #heaven-awaits-within-souls after #the-twelfth-order, same pattern, two lookbook rows. Images: assets/images/haws-heaven-awaits-print-{front,back}{,-full}.webp, haws-heaven-awaits-{womens,mens}-model-{front,back}.webp. CSS: .cipher-art-heaven (front print wider than the back crest; tokens only).
+
 ## HAWS: The Twelfth Order (founder, 29 November 2026)
 - Second HAWS release. Founder asked for a women's sports bra; Fourthwall's catalog has none, so it is the Next Level 1533 women's racerback tank in black (founder gave full control). Ram emblem front, eye emblem back. The founder's art misspelled "THE TWELFTITH ORDER"; corrected to "THE TWELFTH ORDER" in the print file.
 - Fourthwall: "THE TWELFTH ORDER · Women's Racerback Tank", $35 (XS to XL), $37 (2XL), Fourthwall cost $17.40 / $19.40. Link: https://haws-shop.fourthwall.com/products/the-twelfth-order-womens-racerback-tank
