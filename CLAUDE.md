@@ -1,3 +1,9 @@
+## HAWS refresh (founder, 29 November 2026, "approach this as a real fashion designer")
+- THE CIPHER tees are now WHITE (women's oversized $40, unisex box tee $42). Founder disliked them on black. Same print placement; same Fourthwall links. The Cipher hoodie stays black. Site photos: haws-the-cipher-{womens,unisex}-white-model-{front,back}.webp.
+- THE TWELFTH ORDER is now a black heavyweight box hoodie ($58, S to 3XL), replacing the racerback tank (archived). Ram large across the back, eye emblem small at the left chest. Link: /products/the-twelfth-order-heavyweight-box-hoodie. On the page, the ram is captioned "Back print" and the eye "Chest emblem". Photos: haws-the-twelfth-order-hoodie-model-{front,back}.webp.
+- HEAVEN AWAITS WITHIN SOULS men's classic tee: Fourthwall only has women models for that blank, so the Men's row uses flat-lay product shots on the studio backdrop (haws-heaven-awaits-mens-flat-{front,back}.webp). Never show a "Men's" product on a woman.
+- CSS: .cipher-art-pair and .cipher-art-heaven replaced by one modifier, .cipher-art-lead (first print larger, second smaller). Meta description lists all three releases.
+
 ## HAWS: Heaven Awaits Within Souls (founder, 29 November 2026)
 - Third HAWS release. Goddess emblem front, crowned ram crest back. Founder art had a painted-in fake checkerboard; it was cut out before printing.
 - Fourthwall: "HEAVEN AWAITS WITHIN SOULS · Women's Oversized Tee" (Comfort Colors 3023CL, black or white, S to 2XL, $40 / $42 2XL, cost $20.90 / $22.90) and "HEAVEN AWAITS WITHIN SOULS · Men's Classic Tee" (Bella+Canvas 3001, black or white, XS to 5XL, $35 S to XL rising to $43 at 5XL, cost $17.70 up). Links: /products/heaven-awaits-within-souls-womens-oversized-tee and /products/heaven-awaits-within-souls-mens-classic-tee on haws-shop.fourthwall.com.
