@@ -1,3 +1,8 @@
+## HAWS wordmark (founder, 30 November 2026: "maybe just the words HAWS for now")
+- The horned "A" logo (HAWS_Logo_Primary_v2.png) is retired from the site for now; the founder is working on a softer, more universal mark. In its place: the word HAWS typeset in Cormorant Garamond 500, tracked wide (.34em), ivory, with a short gold-deep rule beneath (.haws-wordmark). Used on haws.html (holding block) and index.html (HAWS section, .haws-wordmark-sm). Live text, so it is crisp at any size and reads to screen readers. The PNG logo files stay in assets/brand/ for the record.
+- haws.html body now carries class page-haws; the site-wide estate watermark (body::before) is hidden on that page only so the garments carry it. Every other page keeps the watermark.
+- When the founder's new mark exists, swap .haws-wordmark for it in those two places.
+
 ## HAWS drops lookbook redesign (founder brief "HAWS WEBSITE REDESIGN", 30 November 2026; LIVE, founder authorized: "go ahead with everything")
 - POSITION: contemporary women's streetwear, restrained. The AI fantasy illustrations (goddess, serpents, all-seeing eye, violet stars) are retired from the page. New marks are typographic and geometric, drawn in code (Cormorant Garamond + tracked Inter, the site's own faces) in antique gold, ivory, ink, and one burgundy point.
 - MARKS: the ram (two log-spiral horns, short stem, small ring: reads as Aries and the cipher), the circumpunct (the cipher), the Supreme Mathematics dial (0 Cipher, then Knowledge through Born), the numeral XII, and the HEAVEN / AWAITS / WITHIN / SOULS acrostic with gold initials. Fronts are small; backs carry the larger statement.
