@@ -1,4 +1,4 @@
-## HAWS drops lookbook redesign (founder brief "HAWS WEBSITE REDESIGN", 30 November 2026; branch haws-lookbook, NOT merged)
+## HAWS drops lookbook redesign (founder brief "HAWS WEBSITE REDESIGN", 30 November 2026; LIVE, founder authorized: "go ahead with everything")
 - POSITION: contemporary women's streetwear, restrained. The AI fantasy illustrations (goddess, serpents, all-seeing eye, violet stars) are retired from the page. New marks are typographic and geometric, drawn in code (Cormorant Garamond + tracked Inter, the site's own faces) in antique gold, ivory, ink, and one burgundy point.
 - MARKS: the ram (two log-spiral horns, short stem, small ring: reads as Aries and the cipher), the circumpunct (the cipher), the Supreme Mathematics dial (0 Cipher, then Knowledge through Born), the numeral XII, and the HEAVEN / AWAITS / WITHIN / SOULS acrostic with gold initials. Fronts are small; backs carry the larger statement.
 - PRODUCTION ART: assets/haws-artwork/HAWS_{I1,I2,II1,II2,III1}_*_{front,back}.png (300 dpi, transparent). Uploaded to the Fourthwall media library.
@@ -8,11 +8,11 @@
   Release II No. 1 The Twelfth Order Crop Hoodie (Bella+Canvas 7502, Black, S to 2XL) slug the-twelfth-order-crop-hoodie, id c8ae5b5d.
   Release II No. 2 The Twelfth Order Tee (3023CL, Pepper/Black, S to 2XL) slug the-twelfth-order-tee, id f1ac7822.
   Release III No. 1 Heaven Awaits Within Souls Tee (3023CL, Black, S to 2XL) slug heaven-awaits-within-souls-tee, id 8c6f6eae.
-  Created at a $19 margin: $39.90 / $41.90 2XL (tees), $44 (crop tee), $58.10 / $60.10 2XL (hoodie). The page shows $40, $44, $58 and assumes the founder approves rounding to $40/$42, $44, $58/$60. If not, change .pp-price to match.
+  Prices (founder approved): tees $40 ($42 in 2XL), crop tee $44, crop hoodie $58 ($60 in 2XL). About $19 margin each. All five PUBLIC on 30 November 2026.
 - haws.html: new hero ("Marked, then left alone."), holding block kept (logo, rotating meaning) with a new intro and a release index (I, II, III). Each release is a .drop section: gold numeral, eyebrow ("The first release" etc.), italic title, release note, then pieces. Each piece: a four-view gallery (model front and back, flat front and back) and a sticky detail column with release number, name, front and back artwork plates, description, a Garment / Colors / Sizes list, price, and the order button. Mobile: one column, gallery becomes a horizontal swipe row. One closing Fourthwall note.
 - Images: assets/images/haws-{r1-cipher-tee,r1-cipher-crop,r2-twelfth-hoodie,r2-twelfth-tee,r3-heaven-tee}-{model-front,model-back,flat-front,flat-back,art-front,art-back}.webp. Every model is a woman.
 - CSS: appended .drop-* block (tokens only, reduced motion respected). The old .cipher-* lookbook styles and the haws-the-cipher-*, haws-the-twelfth-order-*, haws-heaven-awaits-* images are now unused; kept until the old products are archived.
-- GO-LIVE ORDER (needs founder authorization): publish the five new products, set rounded prices, merge this branch, then archive the six previous HAWS products. Merging before publishing would send the order buttons to hidden products.
+- GO-LIVE (done 30 November 2026): five new products published at rounded prices, this branch merged, the six previous HAWS products archived (The Cipher women's oversized, unisex box tee, and hoodie; The Twelfth Order box hoodie; Heaven Awaits Within Souls women's and men's tees). Their old URLs no longer sell.
 - VERIFIED: no em dashes, banned-word scan clear, renders checked at 1440 and 390.
 
 ## HAWS refresh (founder, 29 November 2026, "approach this as a real fashion designer")
