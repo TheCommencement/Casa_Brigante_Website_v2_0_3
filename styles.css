@@ -733,3 +733,50 @@ body::before{
 .inq-card:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
 .inq-foot{text-align:center;color:var(--smoke);font-size:.95rem;margin-top:2.2rem}
 @media (max-width:48rem){.inq-grid{grid-template-columns:1fr}}
+
+/* ===== HAWS drops lookbook (30 November 2026). Release sections (.drop) with a numeral header, pieces as gallery + detail rows. Tokens only. ===== */
+.drop-index{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem 2.4rem;margin:2.6rem auto 0;padding-top:2rem;border-top:1px solid var(--border);max-width:46rem}
+.drop-index a{display:flex;align-items:baseline;gap:.6rem;text-decoration:none;color:var(--ivory-dim);transition:color var(--fast)}
+.drop-index a:hover,.drop-index a:focus-visible{color:var(--gold-soft)}
+.drop-index a:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.drop-index-no{font-family:var(--serif-display);font-size:1.3rem;color:var(--gold)}
+.drop-index-title{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.66rem}
+.drop{scroll-margin-top:78px}
+.drop-head{text-align:center;max-width:44rem;margin:0 auto 3.2rem}
+.drop-numeral{font-family:var(--serif-display);font-size:clamp(4.5rem,11vw,8rem);line-height:.9;color:var(--gold-deep);margin:0 auto .6rem;max-width:none}
+.drop-head h2{margin-bottom:1.4rem}
+.drop-note{color:var(--ivory-dim);font-size:1.12rem;line-height:1.75;margin:0 auto}
+.drop-pieces{max-width:72rem;margin:0 auto}
+.drop-piece{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(1.8rem,4.5vw,4.4rem);align-items:start;padding:3.2rem 0;border-top:1px solid var(--border)}
+.drop-piece:last-child{border-bottom:1px solid var(--border)}
+.drop-piece-flip{grid-template-columns:1fr 1.35fr}
+.drop-piece-flip .drop-gallery{order:2}
+.drop-gallery{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.drop-gallery:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
+.drop-shot{margin:0}
+.drop-shot img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--panel)}
+.drop-shot .tee-label{text-align:center}
+.drop-detail{position:sticky;top:110px}
+.drop-release{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.62rem;color:var(--gold-soft);margin:0}
+.drop-name{font-family:var(--serif-display);font-size:clamp(1.9rem,3.2vw,2.6rem);color:var(--ivory);margin:.4rem 0 1.4rem}
+.drop-art{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;max-width:22rem;margin:0 0 1.4rem}
+.drop-art figure{margin:0}
+.drop-art img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--border)}
+.drop-desc{color:var(--ivory-dim);font-size:1rem;line-height:1.65;max-width:26rem;margin:0 0 1.4rem}
+.drop-specs{margin:0 0 .4rem;max-width:26rem;border-top:1px solid var(--border)}
+.drop-specs div{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--border)}
+.drop-specs dt{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.6rem;color:var(--smoke);padding-top:.3rem}
+.drop-specs dd{margin:0;color:var(--ivory);font-size:.95rem;line-height:1.5}
+.drop-close{padding:4rem 0}
+.drop-close-note{text-align:center;margin:0 auto;max-width:40rem}
+@media (prefers-reduced-motion:reduce){.drop-index a{transition:none}}
+@media (max-width:52rem){
+  .drop-piece,.drop-piece-flip{grid-template-columns:1fr;padding:2.4rem 0}
+  .drop-piece-flip .drop-gallery{order:0}
+  .drop-gallery{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.25rem;padding:0 1.25rem .4rem;scrollbar-width:thin}
+  .drop-shot{flex:0 0 78%;scroll-snap-align:center}
+  .drop-detail{position:static;text-align:center}
+  .drop-art,.drop-desc,.drop-specs{margin-inline:auto}
+  .drop-specs div{text-align:left}
+  .drop-index{gap:.8rem 1.6rem}
+}
