@@ -699,6 +699,8 @@ body::before{
 .cipher-zoom:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
 .cipher-fig-front{width:min(34rem,64%)}
 .cipher-fig-back{width:min(12.5rem,23.5%)}
+.cipher-art-pair{align-items:flex-start}
+.cipher-art-pair .cipher-fig{width:min(20rem,44%)}
 .cipher-zoom-note{text-align:center;font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--smoke);margin:0 auto 2.4rem}
 .cipher-subhead{text-align:center;margin:4rem auto 0}
 @media (prefers-reduced-motion:reduce){.cipher-fig img{transition:none}}

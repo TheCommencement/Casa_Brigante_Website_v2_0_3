@@ -1,3 +1,8 @@
+## HAWS: The Twelfth Order (founder, 29 November 2026)
+- Second HAWS release. Founder asked for a women's sports bra; Fourthwall's catalog has none, so it is the Next Level 1533 women's racerback tank in black (founder gave full control). Ram emblem front, eye emblem back. The founder's art misspelled "THE TWELFTITH ORDER"; corrected to "THE TWELFTH ORDER" in the print file.
+- Fourthwall: "THE TWELFTH ORDER · Women's Racerback Tank", $35 (XS to XL), $37 (2XL), Fourthwall cost $17.40 / $19.40. Link: https://haws-shop.fourthwall.com/products/the-twelfth-order-womens-racerback-tank
+- haws.html: new section #the-twelfth-order after #the-cipher, same pattern (print pair with full-size links, intro, one lookbook row with model front/back and the order button). Images: assets/images/haws-the-twelfth-order-print-{front,back}{,-full}.webp and haws-the-twelfth-order-tank-model-{front,back}.webp (Fourthwall renders, 720x960). CSS: .cipher-art-pair modifier for two equal portrait prints (tokens only).
+
 ## HAWS cleanups (founder, 29 November 2026)
 - LOGO: HAWS_Logo_Primary_v2.png = v1 with the "HORNS ASCENDENT WAR SOCIETY" tagline line cut out and the bottom flourish moved up (274x245). haws.html and index.html point to v2; v1 kept for the record. Do not reintroduce a fixed expansion anywhere.
 - TERMS: terms.html carries a HAWS/Fourthwall line before the closing paragraph.
