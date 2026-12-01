@@ -1,3 +1,6 @@
+## HAWS: Hidden Angels Walk Silently
+Replace the first boxy tee with ivory and black front print studies. The crop tee keeps its Fourthwall listing. Checkout for the new tee awaits approved pricing and verified order links.
+
 ## CACHE BUSTING (30 November 2026)
 GitHub Pages serves CSS and JS with a 10-minute browser cache, so after a deploy a visitor could get new HTML with old styles (the HAWS wordmark showed as tiny unstyled text). Every page now links styles.css?v=20261130b and app.js?v=20261130b. RULE: whenever styles.css or app.js changes, bump the ?v= value on every page in the same commit.
 
