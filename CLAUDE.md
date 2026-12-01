@@ -1,3 +1,6 @@
+## Apparel product accuracy
+Use the supplier’s exact blank, fabric, garment dimensions, color, and print placement for every HAWS listing and mockup. Hidden Angels uses the Comfort Colors 3023CL Women’s Heavyweight Boxy T-Shirt. Use a different model for each color and show the fit, flat garment, and everyday styling.
+
 ## HAWS apparel catalog
 Remove release navigation and numbering. Feature Hidden Angels Walk Silently first at $32 plus shipping.
 
