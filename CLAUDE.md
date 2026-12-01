@@ -1,3 +1,6 @@
+## HAWS apparel catalog
+Remove release navigation and numbering. Feature Hidden Angels Walk Silently first at $32 plus shipping.
+
 ## HAWS: Hidden Angels Walk Silently
 Replace the first boxy tee with ivory and black front print studies. The crop tee keeps its Fourthwall listing. Checkout for the new tee awaits approved pricing and verified order links.
 
