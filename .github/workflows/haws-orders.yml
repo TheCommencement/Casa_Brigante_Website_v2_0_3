@@ -1,0 +1,32 @@
+name: HAWS orders (Stripe to Printful)
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: haws-orders
+  cancel-in-progress: false
+
+jobs:
+  forward:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: workers
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Forward paid HAWS checkouts to Printful
+        env:
+          STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          PRINTFUL_STORE_ID: "19156365"
+          AUTO_CONFIRM: ${{ vars.AUTO_CONFIRM || 'false' }}
+        run: python workers/haws_orders.py
