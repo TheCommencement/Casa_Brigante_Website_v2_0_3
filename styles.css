@@ -672,6 +672,8 @@ body::before{
 .haws-meaning:focus-visible{outline:1px solid var(--gold);outline-offset:6px}
 .haws-meaning.is-swapping{opacity:0}
 .haws-meaning-note{font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:.62rem;color:var(--smoke);text-align:center;margin:0 auto 2.2rem}
+.haws-meaning-note .note-pointer{display:none}
+@media (hover:hover) and (pointer:fine){.haws-meaning-note .note-touch{display:none}.haws-meaning-note .note-pointer{display:inline}}
 @media (prefers-reduced-motion:reduce){.haws-meaning{transition:none}}
 .haws-intro{max-width:40rem;margin:1.4rem auto 0;text-align:center;color:var(--ivory-dim);font-size:1.12rem;line-height:1.7}
 .concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
