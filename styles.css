@@ -788,3 +788,6 @@ body::before{
 .haws-wordmark-sm::after{margin-top:1.2rem}
 /* HAWS page only: the estate watermark is hidden so the garments carry the page (founder, 30 November 2026). */
 .page-haws::before{display:none}
+
+/* HAWS piece meaning line (1 December 2026) */
+.drop-meaning{font-family:var(--serif-display);font-style:italic;font-size:1.15rem;color:var(--gold);margin:-.2rem 0 .9rem;letter-spacing:.01em}

@@ -1,3 +1,16 @@
+## HAWS rebuilt on Printful Quick Store (founder directive "HAWS PRODUCT DEVELOPMENT & PRODUCTION DIRECTIVE", 1 December 2026; LIVE, founder authorized: "full control to put everything on the site and go live")
+- Founder and COO: Shop buttons send buyers straight to Printful. Store: https://haws.printful.me/ (Printful Quick Store id 19166003, US shipping only, Printful is seller of record and handles tax, checkout, shipping, returns; earnings land in the Printful wallet).
+- haws.html rebuilt from scratch: hero kept, holding block kept (wordmark, rotating meaning), new intro, index of four parts, an "Enter the HAWS store" line, then four .drop sections, each piece with a four-view gallery, a gold italic meaning line (.drop-meaning, new CSS), specs, price, and a Shop button to its Printful product page. The Fourthwall releases (The Cipher, The Twelfth Order, Heaven Awaits Within Souls, Hidden Angels) are no longer on the page; their images stay in assets/images for now.
+- Pieces, product slugs on haws.printful.me/product/, prices:
+  I The Alchemy of Her: sports bra (the-alchemy-of-her-sports-bra-her-ambition-wears-silk, $48, 2XL $50, XS to 2XL) and leggings (the-alchemy-of-her-leggings-her-ambition-wears-silk, $50, XS to XL). Her Ambition Wears Silk.
+  II Sovereign and Golden: The Heretic Baby Tee (the-heretic-baby-tee-her-ambition-wields-sovereignty, Her Ambition Wields Sovereignty) and The Golden Wild Soul Baby Tee (the-golden-wild-soul-baby-tee). True all-over-print crop tees, $39 to $43, XS to 3XL.
+  III The Higher Self Tee: Forest Ink on Watermelon or Ivory (the-higher-self-tee-forest-ink) and Cream Ink on Blue Spruce or Pepper (the-higher-self-tee-cream-ink), garment dyed heavyweight tee, from $39, S to 4XL. Page copy does not print the founder line Healing Ain't Weak Shit; the garment does.
+  IV The Ambition Hoodie (the-ambition-hoodie-her-ambition-always-wins, Her Ambition Always Wins, Black or White, from $65, S to 3XL) and The Wild Souls Snapback (the-wild-souls-snapback-heaven-answers-wild-souls, Heaven Answers Wild Souls, Spruce or Black, white embroidery, $42). The snapback is headwear by founder direction, superseding the 29 November note against headwear.
+- Earnings per sale about $17 to $22; prices live in Printful (Quick Store pricing). If they change there, update haws.html.
+- Images: assets/images/haws-{alchemy-bra,alchemy-leggings,heretic,golden-wild-soul,higher-self-forest,higher-self-cream,ambition-hoodie}-{model-front,model-back,flat-front,flat-back}.webp and haws-wild-souls-snapback-{front,back,three-quarter,side}.webp, 720x960, from Printful mockups (models chosen for range).
+- index.html HAWS teaser and terms.html HAWS line now name Printful instead of Fourthwall. Cache version bumped to 20261201a on every page.
+- STILL OPEN (founder to decide): archive the Fourthwall HAWS products and close haws-shop.fourthwall.com; close PR #15; disable the haws-orders GitHub Action and the old ram-bra Stripe payment links (that bridge is replaced by Quick Store checkout).
+
 ## HAWS: Hidden Angels Walk Silently
 Replace the first boxy tee with ivory and black front print studies. The crop tee keeps its Fourthwall listing. Checkout for the new tee awaits approved pricing and verified order links.
 
