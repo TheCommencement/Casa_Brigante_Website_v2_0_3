@@ -9,6 +9,13 @@
 - No sitemap.xml existed; none added.
 - UPDATE (founder, 2 Dec 2026): every published title now has four buttons, in this order, on its book page and its row on brigante-originals.html: Paperback (Amazon), Paperback $19.99 direct from the author (new Stripe links, US shipping, live mode: OC 00w28s07gbyU3Fd9Bn5gc0e, WLWE 00weVedY6gTeejR8xj5gc0f, L2TL 4gM00kaLU5aw5NlfZL5gc0g, ASSW 4gM5kE2fo7iE3FdaFr5gc0h), Signed Copy $29.99, Kindle. Catalog rows are no longer whole-row links (.cat-row-buy). Hero title gets a soft dark scrim over the estate watermark. A Pimp's Funeral art replaced with the founder's new rainy noir poster, assets/images/a-pimps-funeral-poster.webp (420x630 webp from his 1024x1536 PNG; the poster's own top line names Ascendant Soundworks, left as supplied). Founder: no date on the Bury Me in Tucson book page. Cache 20261202d. (author paperback)
 
+## HAWS cleanup (founder, 2 Dec 2026, "fix whatever's left"; LIVE)
+- Healing Ain't Weak Shit tees (Forest and Cream Ink): back crest moved about 1.4 in lower in Quick Store (empty bottom cropped, same size). Site back photos (haws-higher-self-{forest,cream}-{model,flat}-back.webp) regenerated via the Printful mockup API with the lower placement.
+- Heretic baby tee Quick Store listing: mockups republished with one woman model only (front, back, both sides). Male model removed.
+- Store titles without em dashes: "The Order Varsity Jacket | High Awareness, Wild Spirit" (URL unchanged, /product/haws-the-order-varsity-jacket) and the hidden original sherpa "Her Authority Wears Silence | Sherpa Jacket".
+- PR #17 (old Fourthwall Hidden Angels gallery) closed as superseded; branch kept.
+- Still open: L and XL back on the sherpa when the maker restocks.
+
 ## HAWS identity refinement (founder directive "HAWS Brand Identity, Website Refinement & Product Integration", 2 December 2026; LIVE)
 - HERO: permanent headline "High Above What's Standard." (keep the contraction; exact acronym). Under it, #haws-tagline picks one of three at random per page load and holds it (inline script, no animation): Here Art Wears Souls. / Here Art Wears Skin. / High Art. Wild Souls. The old intro lede is removed. The headline is a statement, not the fixed definition of HAWS.
 - MEANING BUTTON: data-meanings now holds the founder's 80-entry library (every entry exactly four words, initials H A W S; entry 16 replaced with "Heaven Ain't Without Sin"). Shuffle bag: random on load, no immediate repeat, full pass before repeats, last shown kept in localStorage (try/catch). No-JS text: Hidden Angels Walk Silently. Profanity in the library is founder approved; do not censor.
