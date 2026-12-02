@@ -684,3 +684,6 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - 010 hoodie repriced to $59.99 (profit about $18 to $20) in Printful and on site.
 - All HAWS prices moved to .99 in Printful and on the site (bra from 47.99, leggings 49.99, baby tees from 38.99, snapback 41.99, Ambition hoodie from 64.99, Healing tees from 38.99). Larger sizes keep their step-ups, each ending in .99.
 - Print review: 006 Ambition hoodie back and 008 varsity back reviewed and kept (limited-palette art that prints clean).
+- Store titles renamed to HAWS line + garment (sherpa, varsity, both baby tees, sports bra, snapback, Ambition hoodie, both Healing tees). Leggings left as 'The Alchemy of Her Leggings | Her Ambition Wears Silk' because the site calls 002 'Hold Ambition Without Shame'; needs Aries to confirm the printed line.
+- Model photos: Printful offers none usable for varsity or sherpa; beanie model shots hide the embroidered cuff, so not used.
+- Open pricing flags: varsity profit about $43 to $47, sherpa about $55 to $59 (above the $15 to $22 target).
