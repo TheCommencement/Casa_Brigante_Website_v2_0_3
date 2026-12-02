@@ -676,3 +676,10 @@ Links were provided in this order and wired to the catalog in publication order.
 
 ## Working style
 The founder directs; Claude executes and flags options rather than deciding unilaterally on brand or creative matters. Words first, code second. Protect execution momentum: prefer shipping a small correct change over expanding scope.
+
+
+## 2026-12-02 follow-ups (round 2)
+- Brigantè Originals: per-book buy buttons removed; each title now shows a single View the book link. Purchase options live on the book pages. Signed bundle offers (2 for $54, set of 4 for $99) kept on the Originals page.
+- Healing Ain't Weak Shit (Forest and Cream Ink): back print reset in Printful to 11.5 in wide, bottom-aligned in the 12x16 back area, which puts the top of the art about 4 in below the collar (industry full-back standard). Site back mockups regenerated.
+- 001 sports bra model replaced with Printful's Women's studio set (Black woman, front and back).
+- Image cache string for these files: ?v=20261202e.
