@@ -7,6 +7,7 @@
 - GENDER: baby tees, bra and leggings shown only on women. Heretic and Golden baby tee model shots regenerated through the Printful mockup generator with women models (the Quick Store default included a male model). Hoodie, Higher Self, varsity and sherpa are unisex.
 - SHUT DOWN 2 Dec 2026 (founder approved): five Fourthwall HAWS products archived; six ram-bra Stripe payment links deactivated (books and Plug & Play links untouched); haws-orders GitHub Action disabled; PR #15 closed. PR #17 (old Hidden Angels gallery) left open for the founder.
 - CAPTION under the rotating meaning (founder, 2 Dec 2026): "HAWS means something different every time." replaced with "Tap for another truth." on touch screens and "Click for another truth." on mouse/trackpad (spans .note-touch / .note-pointer, switched by @media (hover:hover) and (pointer:fine); no JS).
+- REMOVED (founder, 2 Dec 2026, "no presentation just do the sales listing"): the "Apparel" category line and the drop-index nav (I to V) under the holding block. The page goes straight from the store link into the pieces.
 - Cache version 20261202b on every page (was 20261202a). index.html HAWS teaser now reads High Above What's Standard.
 
 ## HAWS rebuilt on Printful Quick Store (founder directive "HAWS PRODUCT DEVELOPMENT & PRODUCTION DIRECTIVE", 1 December 2026; LIVE, founder authorized: "full control to put everything on the site and go live")
