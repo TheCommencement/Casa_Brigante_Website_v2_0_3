@@ -680,3 +680,4 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - Healing Ain't Weak Shit merged into one site listing (007) with four colors and two Shop buttons (Forest ink store page, Cream ink store page). Pieces renumbered 001 to 011. Quick Store still holds two products; true single-product merge pending (Printful editor applies one design to all colors).
 - New piece 010 Her Arrival Wasn't Silent, women's cropped hoodie, $74.99, placed after the sherpa; beanies renumbered 011 and 012. Store photos are ghost mockups only.
 - Homepage hero lede (and meta description) now: Stories that outlast the moment. Clothing that carries meaning. Technology that simply works. One house, built to endure.
+- 010 hoodie back art recolored to single-tone HAWS gold (no purple), placed 7.25 in wide at the bottom of the back area so it clears the hood. Store photos now use Printful's Women's 2 model (Black woman) front and back.
