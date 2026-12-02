@@ -1,3 +1,13 @@
+## BRIGANTÈ ORIGINALS consolidation (founder brief "BRIGANTÈ ORIGINALS CONSOLIDATION", 2 December 2026; LIVE)
+- Books and Original Productions are now one consumer brand: Brigantè Originals (tagline "Words Are Only the Beginning."). New page brigante-originals.html, built from the old books.html (same hero, catalog rows, signed-edition Stripe links, closing note with the Excelsa Cornua line).
+- Order on the page: hero, Published Works (four available titles, "Available now" line), Signed editions, Forthcoming (dual feature: Bury Me in Tucson, Forthcoming Novel, March 2, 2027, links to its book page; A Pimp's Funeral, An Original Production, Coming Soon, approved key art a-pimps-funeral.jpg uncropped, approved copy moved over), Built to Last. Published list comes first so forthcoming never sits in front of purchase.
+- A Pimp's Funeral is never labeled audio drama, series, film or novel. No dates, trailers or preorders for it. Ascendant Soundworks no longer named on public pages (about.html entity list untouched).
+- Nav (header, mobile, footer, every page): Brigantè Originals / HAWS / Plug & Play / Inquiries. Original Productions removed.
+- Redirect stubs (meta refresh 0 + JS replace + canonical + noindex): books.html -> brigante-originals.html; original-productions.html, audio-dramas.html, studio.html -> brigante-originals.html#a-pimps-funeral. Book page URLs unchanged.
+- index.html: Books eyebrow now Brigantè Originals; section 5 (ASW logo + Original Productions) replaced by a short Brigantè Originals forthcoming teaser linking to #forthcoming.
+- CSS: .orig-* block appended. Cache 20261202c on every page.
+- No sitemap.xml existed; none added.
+
 ## HAWS identity refinement (founder directive "HAWS Brand Identity, Website Refinement & Product Integration", 2 December 2026; LIVE)
 - HERO: permanent headline "High Above What's Standard." (keep the contraction; exact acronym). Under it, #haws-tagline picks one of three at random per page load and holds it (inline script, no animation): Here Art Wears Souls. / Here Art Wears Skin. / High Art. Wild Souls. The old intro lede is removed. The headline is a statement, not the fixed definition of HAWS.
 - MEANING BUTTON: data-meanings now holds the founder's 80-entry library (every entry exactly four words, initials H A W S; entry 16 replaced with "Heaven Ain't Without Sin"). Shuffle bag: random on load, no immediate repeat, full pass before repeats, last shown kept in localStorage (try/catch). No-JS text: Hidden Angels Walk Silently. Profanity in the library is founder approved; do not censor.
