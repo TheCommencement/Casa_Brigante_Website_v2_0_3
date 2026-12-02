@@ -681,3 +681,4 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - New piece 010 Her Arrival Wasn't Silent, women's cropped hoodie, $74.99, placed after the sherpa; beanies renumbered 011 and 012. Store photos are ghost mockups only.
 - Homepage hero lede (and meta description) now: Stories that outlast the moment. Clothing that carries meaning. Technology that simply works. One house, built to endure.
 - A Pimp's Funeral copy replaced with Aries's new synopsis (logline: The world changed. He didn't. Pull line: Not every funeral requires a body. Kicker: A Brigantè Original Production).
+- 010 hoodie repriced to $59.99 (profit about $18 to $20) in Printful and on site.
