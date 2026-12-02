@@ -677,3 +677,4 @@ Links were provided in this order and wired to the catalog in publication order.
 ## Working style
 The founder directs; Claude executes and flags options rather than deciding unilaterally on brand or creative matters. Words first, code second. Protect execution momentum: prefer shipping a small correct change over expanding scope.
 - Size note row added to every piece's spec list.
+- Healing Ain't Weak Shit merged into one site listing (007) with four colors and two Shop buttons (Forest ink store page, Cream ink store page). Pieces renumbered 001 to 011. Quick Store still holds two products; true single-product merge pending (Printful editor applies one design to all colors).
