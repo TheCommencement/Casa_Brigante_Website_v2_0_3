@@ -814,3 +814,16 @@ body::before{
 .orig-pull{font-family:var(--serif-display);font-style:italic;font-size:1.25rem;color:var(--gold-soft);margin:1.4rem auto 0}
 .orig-feature .text-link{display:inline-block;margin-top:.8rem}
 @media (max-width:60rem){.orig-pair{grid-template-columns:1fr;gap:2rem}.orig-feature{padding:2.2rem 1.2rem 2rem}.orig-art{max-width:360px}.orig-art-book{max-width:260px}}
+
+/* Brigante Originals: four buy buttons per title, calmer hero title over the estate watermark */
+.cat-row-buy{grid-template-columns:96px 1fr;align-items:start}
+.cat-row-buy:hover{padding-left:0}
+.cat-cover-link{line-height:0;display:block}
+.cat-row-buy h3 .plain-link{color:inherit;text-decoration:none}
+.cat-row-buy h3 .plain-link:hover{color:var(--gold-soft)}
+.cat-buy{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.cat-buy .book-btn{min-height:46px;padding:.45rem 1rem;font-size:.66rem}
+.books-hero-text::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(940px,120%);height:250%;transform:translate(-50%,-50%);background:radial-gradient(ellipse closest-side,rgba(10,10,10,.9),rgba(10,10,10,.7) 45%,rgba(10,10,10,0));pointer-events:none}
+.books-hero-text .dept-title{text-shadow:0 2px 30px rgba(0,0,0,.9)}
+.books-hero-text .dept-sub,.books-hero-text .eyebrow{text-shadow:0 1px 14px rgba(0,0,0,.95)}
+@media (max-width:48rem){.cat-row-buy{grid-template-columns:70px 1fr}.cat-buy{gap:.45rem}.cat-buy .book-btn{flex:1 1 calc(50% - .45rem);padding:.4rem .5rem}}
