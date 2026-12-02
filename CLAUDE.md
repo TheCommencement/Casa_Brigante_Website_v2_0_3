@@ -682,3 +682,5 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - Homepage hero lede (and meta description) now: Stories that outlast the moment. Clothing that carries meaning. Technology that simply works. One house, built to endure.
 - A Pimp's Funeral copy replaced with Aries's new synopsis (logline: The world changed. He didn't. Pull line: Not every funeral requires a body. Kicker: A Brigantè Original Production).
 - 010 hoodie repriced to $59.99 (profit about $18 to $20) in Printful and on site.
+- All HAWS prices moved to .99 in Printful and on the site (bra from 47.99, leggings 49.99, baby tees from 38.99, snapback 41.99, Ambition hoodie from 64.99, Healing tees from 38.99). Larger sizes keep their step-ups, each ending in .99.
+- Print review: 006 Ambition hoodie back and 008 varsity back reviewed and kept (limited-palette art that prints clean).
