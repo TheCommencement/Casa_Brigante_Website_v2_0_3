@@ -687,3 +687,8 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - Store titles renamed to HAWS line + garment (sherpa, varsity, both baby tees, sports bra, snapback, Ambition hoodie, both Healing tees). Leggings left as 'The Alchemy of Her Leggings | Her Ambition Wears Silk' because the site calls 002 'Hold Ambition Without Shame'; needs Aries to confirm the printed line.
 - Model photos: Printful offers none usable for varsity or sherpa; beanie model shots hide the embroidered cuff, so not used.
 - Open pricing flags: varsity profit about $43 to $47, sherpa about $55 to $59 (above the $15 to $22 target).
+- Varsity repriced to $94.99 (profit about $18.50 to $22.44).
+- 009 sherpa replaced by Aries's revamp: Hidden Archives Whisper Secrets Sherpa Jacket, $114.99 (profit about $18 to $22), store slug hidden-archives-whisper-secrets-sherpa-jacket. Old Her Authority Wears Silence sherpa hidden in the Quick Store (not deleted). A stray copy was also published to the API store 19156365 (not public).
+- 002 leggings renamed on site to Her Ambition Wears Silk (matches the set and the store). Aries wants a leggings redesign so the acronym is spelled out.
+- 006 white photos added (model front/back, flat front/back). 010 side photo replaced with a ghost back view.
+- Beanie spec kept: Printful's own description for the blank is a fisherman-style wide rib, 100% acrylic.
