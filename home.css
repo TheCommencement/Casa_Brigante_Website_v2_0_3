@@ -1,4 +1,4 @@
-.home-catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-catalog{grid-template-columns:repeat(4,minmax(0,1fr))}
 .home-published{margin:0 0 1.4rem}
 .home-book-links{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:2rem}
 .home-division{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.7rem,5vw,5rem);align-items:center}
@@ -9,6 +9,7 @@
 .home-collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .home-collage img,.home-tv img{display:block;width:100%;height:auto;object-fit:cover}
 .home-collage img{aspect-ratio:3/4;object-position:right center}
+.home-collage img:first-child{clip-path:inset(0 0 0 2%)}
 .home-collage img:last-child{object-position:center}
 .home-tv img{aspect-ratio:3/2}
 .home-collage:focus-visible,.home-tv:focus-visible{outline:2px solid var(--gold-soft);outline-offset:4px}
