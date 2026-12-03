@@ -40,3 +40,10 @@
   align-items: center;
 }
 .page-haws .drop[id] { scroll-margin-top: 6rem; }
+
+@media (max-width: 48rem) {
+  .page-haws .drop-gallery {
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+}
