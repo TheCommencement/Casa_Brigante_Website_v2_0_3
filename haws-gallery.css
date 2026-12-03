@@ -25,3 +25,18 @@
   height: auto;
   aspect-ratio: auto;
 }
+
+.haws-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem 2rem;
+  padding-block: 1.25rem;
+}
+.haws-jump-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+.page-haws .drop[id] { scroll-margin-top: 6rem; }
