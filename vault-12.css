@@ -1,0 +1,32 @@
+.vault-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.vault-group {
+  scroll-margin-top: 6rem;
+}
+
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.vault-card {
+  min-width: 0;
+  align-items: flex-start;
+}
+
+.vault-photo {
+  margin: 0 0 1rem;
+}
+
+.vault-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
