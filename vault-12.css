@@ -30,3 +30,33 @@
   width: 100%;
   height: auto;
 }
+
+.vault-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.vault-filters label {
+  display: grid;
+  gap: .35rem;
+}
+
+.vault-filters input,
+.vault-filters select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: .5rem;
+  color: var(--ivory);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  font: inherit;
+}
+
+#vault-more:not([hidden]) {
+  margin-top: 1rem;
+}
+
+#vault-more[hidden] {
+  display: none;
+}
