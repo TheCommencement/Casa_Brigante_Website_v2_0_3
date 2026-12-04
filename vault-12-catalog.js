@@ -77,6 +77,10 @@ async function loadCatalog() {
     const nextIndex = shown;
     if (appendResults()) results.children[nextIndex].querySelector('a').focus();
   });
+  const requestedCategory = new URLSearchParams(window.location.search).get('collection');
+  if (Array.from(category.options).some(option => option.value === requestedCategory)) {
+    category.value = requestedCategory;
+  }
   filterResults();
 }
 
