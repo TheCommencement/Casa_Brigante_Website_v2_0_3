@@ -40,7 +40,7 @@ function listing(pair) {
 }
 
 async function loadCatalog() {
-  const response = await fetch('vault-12-catalog.json?v=jordan-expansion');
+  const response = await fetch('vault-12-catalog.json?v=jordan-archive');
   if (!response.ok) throw new Error('Catalog request failed');
   const pairs = await response.json();
   const latestAddition = pairs.reduce((latest, pair) => pair.addedOn > latest ? pair.addedOn : latest, '');
