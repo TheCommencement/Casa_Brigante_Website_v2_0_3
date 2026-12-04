@@ -40,7 +40,7 @@ function listing(pair) {
 }
 
 async function loadCatalog() {
-  const response = await fetch('vault-12-catalog.json?v=mens-collections');
+  const response = await fetch('vault-12-catalog.json?v=jordan-expansion');
   if (!response.ok) throw new Error('Catalog request failed');
   const pairs = await response.json();
   let matches = [];
