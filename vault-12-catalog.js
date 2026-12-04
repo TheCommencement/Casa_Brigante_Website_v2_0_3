@@ -40,9 +40,10 @@ function listing(pair) {
 }
 
 async function loadCatalog() {
-  const response = await fetch('vault-12-catalog.json?v=jordan-expansion');
+  const response = await fetch('vault-12-catalog.json?v=recent-jordans');
   if (!response.ok) throw new Error('Catalog request failed');
   const pairs = await response.json();
+  const latestAddition = pairs.reduce((latest, pair) => pair.addedOn > latest ? pair.addedOn : latest, '');
   let matches = [];
   let shown = 0;
 
@@ -62,9 +63,11 @@ async function loadCatalog() {
     matches = pairs.filter(pair => {
       const details = [pair.model, pair.color, pair.code, pair.sizing].join(' ').toLowerCase();
       return (category.value === 'all' || category.value === pair.category
+        || (category.value === 'recent' && pair.addedOn === latestAddition)
         || (category.value === 'jordans' && pair.category.startsWith('jordan-')))
         && terms.every(term => details.includes(term));
     });
+    if (category.value === 'recent') matches.sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
     results.replaceChildren();
     shown = 0;
     appendResults();
