@@ -40,7 +40,7 @@ function listing(pair) {
 }
 
 async function loadCatalog() {
-  const response = await fetch('vault-12-catalog.json');
+  const response = await fetch('vault-12-catalog.json?v=mens-jordans');
   if (!response.ok) throw new Error('Catalog request failed');
   const pairs = await response.json();
   let matches = [];
@@ -81,5 +81,5 @@ async function loadCatalog() {
 }
 
 loadCatalog().catch(() => {
-  status.textContent = 'The full catalog is unavailable. Browse the featured Jordans or request another pair below.';
+  status.textContent = 'The full catalog is unavailable. You can still request a pair by email below.';
 });
