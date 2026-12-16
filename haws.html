@@ -118,16 +118,16 @@
     .drop-gallery .haws-tee-detail-back img { object-position: center 38%; transform: scale(1.42); transform-origin: 50% 39%; }
   </style>
   <style>
-    [aria-labelledby="varsity-name"] .drop-gallery {
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: .75rem;
       overflow: visible;
     }
-    [aria-labelledby="varsity-name"] .drop-gallery .drop-shot { width: 100%; min-width: 0; margin: 0; }
-    [aria-labelledby="varsity-name"] .drop-gallery .tee-label { white-space: normal; }
-    [aria-labelledby="varsity-name"] .haws-varsity-detail { position: relative; aspect-ratio: 1; overflow: hidden; }
-    [aria-labelledby="varsity-name"] .haws-varsity-detail img {
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery .drop-shot { width: 100%; min-width: 0; margin: 0; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery .tee-label { white-space: normal; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .haws-varsity-detail { position: relative; aspect-ratio: 1; overflow: hidden; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .haws-varsity-detail img {
       position: absolute; width: var(--detail-zoom); max-width: none; height: auto;
       left: var(--detail-x); top: var(--detail-y);
     }
@@ -398,9 +398,11 @@
           </div>
         </article>
         <article class="drop-piece drop-piece-flip reveal" aria-labelledby="sherpa-name">
-          <div class="drop-gallery" tabindex="0" role="group" aria-label="Hidden Archives Whisper Secrets, Unisex Relaxed Fit Sherpa Jacket, 2 views">
+          <div class="drop-gallery" tabindex="0" role="group" aria-label="Hidden Archives Whisper Secrets, Unisex Relaxed Fit Sherpa Jacket, 4 views">
             <figure class="drop-shot"><div class="haws-warm-photo"><img src="assets/images/haws-sherpa-has-front.webp" width="720" height="960" loading="lazy" alt="The black sherpa jacket, front, a gold ram crest with HAWS and the line Hidden Archives Whisper Secrets at the chest."></div><figcaption class="tee-label">Front</figcaption></figure>
             <figure class="drop-shot"><div class="haws-warm-photo"><img src="assets/images/haws-sherpa-has-back.webp" width="720" height="960" loading="lazy" alt="The black sherpa jacket from behind, plain."></div><figcaption class="tee-label">Back</figcaption></figure>
+            <figure class="drop-shot"><div class="haws-warm-photo haws-varsity-detail" style="--detail-zoom:270%;--detail-x:-52%;--detail-y:-86%"><img src="assets/images/haws-sherpa-has-front.webp" width="720" height="960" loading="lazy" alt="Gold HAWS ram crest embroidered on the black sherpa chest."></div><figcaption class="tee-label">Chest crest</figcaption></figure>
+            <figure class="drop-shot"><div class="haws-warm-photo haws-varsity-detail" style="--detail-zoom:178%;--detail-x:-60%;--detail-y:-14%"><img src="assets/images/haws-sherpa-has-front.webp" width="720" height="960" loading="lazy" alt="Stand collar, front zipper and zip chest pocket on the black sherpa."></div><figcaption class="tee-label">Collar and zip pocket</figcaption></figure>
           </div>
           <div class="drop-detail">
             <p class="drop-release">009</p>
