@@ -118,16 +118,16 @@
     .drop-gallery .haws-tee-detail-back img { object-position: center 38%; transform: scale(1.42); transform-origin: 50% 39%; }
   </style>
   <style>
-    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery {
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"], [aria-labelledby="heaven-bomber-name"]) .drop-gallery {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: .75rem;
       overflow: visible;
     }
-    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery .drop-shot { width: 100%; min-width: 0; margin: 0; }
-    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .drop-gallery .tee-label { white-space: normal; }
-    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .haws-varsity-detail { position: relative; aspect-ratio: 1; overflow: hidden; }
-    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"]) .haws-varsity-detail img {
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"], [aria-labelledby="heaven-bomber-name"]) .drop-gallery .drop-shot { width: 100%; min-width: 0; margin: 0; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"], [aria-labelledby="heaven-bomber-name"]) .drop-gallery .tee-label { white-space: normal; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"], [aria-labelledby="heaven-bomber-name"]) .haws-varsity-detail { position: relative; aspect-ratio: 1; overflow: hidden; }
+    :is([aria-labelledby="varsity-name"], [aria-labelledby="sherpa-name"], [aria-labelledby="heaven-bomber-name"]) .haws-varsity-detail img {
       position: absolute; width: var(--detail-zoom); max-width: none; height: auto;
       left: var(--detail-x); top: var(--detail-y);
     }
@@ -504,9 +504,11 @@
     <div class="container">
       <div class="drop-pieces">
         <article class="drop-piece drop-piece-flip reveal" id="heaven-bomber" aria-labelledby="heaven-bomber-name" style="scroll-margin-top:10rem">
-          <div class="drop-gallery" tabindex="0" role="group" aria-label="Heaven Ain’t Without Sin bomber, front and back">
+          <div class="drop-gallery" tabindex="0" role="group" aria-label="Heaven Ain’t Without Sin bomber, four views">
             <figure class="drop-shot"><div class="haws-warm-photo haws-ready-background" style="aspect-ratio:1;background:#fff"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/206152786b11fd8d6486b__825" width="825" height="825" loading="lazy" alt="Front of the black bomber with an ivory HAWS wordmark at the left chest."></div><figcaption class="tee-label">Front</figcaption></figure>
             <figure class="drop-shot"><div class="haws-warm-photo haws-ready-background" style="aspect-ratio:1;background:#fff"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/206152786b11fd8d843e9__825" width="825" height="825" loading="lazy" alt="Back of the black bomber with ivory ram horns around Heaven Ain’t Without Sin and a small oxblood diamond."></div><figcaption class="tee-label">Back</figcaption></figure>
+            <figure class="drop-shot"><div class="haws-warm-photo haws-ready-background haws-varsity-detail" style="background:#fff;--detail-zoom:230%;--detail-x:-99%;--detail-y:-4%"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/206152786b11fd8d6486b__825" width="825" height="825" loading="lazy" alt="Ivory HAWS chest wordmark and the bomber zipper."></div><figcaption class="tee-label">Chest wordmark</figcaption></figure>
+            <figure class="drop-shot"><div class="haws-warm-photo haws-ready-background haws-varsity-detail" style="background:#fff;--detail-zoom:175%;--detail-x:-37.5%;--detail-y:-12%"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/206152786b11fd8d843e9__825" width="825" height="825" loading="lazy" alt="Ivory ram horns, oxblood diamond, and Heaven Ain’t Without Sin artwork."></div><figcaption class="tee-label">Back graphic</figcaption></figure>
           </div>
           <div class="drop-detail">
             <p class="drop-release">013</p>
