@@ -132,6 +132,14 @@
       left: var(--detail-x); top: var(--detail-y);
     }
   </style>
+  <style>
+    :is([aria-labelledby="wolves-beanie-name"], [aria-labelledby="stars-beanie-name"]) .drop-gallery {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; overflow: visible;
+    }
+    :is([aria-labelledby="wolves-beanie-name"], [aria-labelledby="stars-beanie-name"]) .drop-gallery .drop-shot {
+      width: 100%; min-width: 0; margin: 0;
+    }
+  </style>
 </head>
 <body class="page-haws">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -450,8 +458,9 @@
     <div class="container">
       <div class="drop-pieces">
         <article class="drop-piece reveal" aria-labelledby="wolves-beanie-name">
-          <div class="drop-gallery" tabindex="0" role="group" aria-label="Heaven Above, Wolves Surround, Fisherman Beanie, 1 view">
+          <div class="drop-gallery" tabindex="0" role="group" aria-label="Heaven Above, Wolves Surround, Fisherman Beanie, 2 views">
             <figure class="drop-shot"><div class="haws-warm-photo"><img src="assets/images/haws-beanie-wolves.webp" width="720" height="960" loading="lazy" alt="The black fisherman beanie, HAWS and the line Heaven Above, Wolves Surround in gold on the cuff."></div><figcaption class="tee-label">Front</figcaption></figure>
+            <figure class="drop-shot"><img src="assets/images/haws-fisherman-beanie-back.jpg" width="720" height="960" loading="lazy" alt="Rear mockup of the plain black fisherman beanie and folded rib-knit cuff."><figcaption class="tee-label">Back · Mockup</figcaption></figure>
           </div>
           <div class="drop-detail">
             <p class="drop-release">011</p>
@@ -469,8 +478,9 @@
           </div>
         </article>
         <article class="drop-piece drop-piece-flip reveal" aria-labelledby="stars-beanie-name">
-          <div class="drop-gallery" tabindex="0" role="group" aria-label="Hush And Watch Stars, Fisherman Beanie, 1 view">
+          <div class="drop-gallery" tabindex="0" role="group" aria-label="Hush And Watch Stars, Fisherman Beanie, 2 views">
             <figure class="drop-shot"><div class="haws-warm-photo"><img src="assets/images/haws-beanie-stars.webp" width="720" height="960" loading="lazy" alt="The black fisherman beanie, HAWS and the line Hush And Watch Stars in gold on the cuff."></div><figcaption class="tee-label">Front</figcaption></figure>
+            <figure class="drop-shot"><img src="assets/images/haws-fisherman-beanie-back.jpg" width="720" height="960" loading="lazy" alt="Rear mockup of the plain black fisherman beanie and folded rib-knit cuff."><figcaption class="tee-label">Back · Mockup</figcaption></figure>
           </div>
           <div class="drop-detail">
             <p class="drop-release">012</p>
