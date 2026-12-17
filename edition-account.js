@@ -25,7 +25,11 @@ let poll=0;
 const link='october-reader.html?edition=full';
 async function init(){
  const [edition]=await request('/rest/v1/casa_editions?select=slug,title,cents,checkout&slug=eq.'+slug);
- if(!edition)return;
+ if(!edition){
+  if(!host||location.hash!=='#sign-in')return;
+  host.querySelector('h2').textContent='Reader sign-in';
+  host.querySelector('p').textContent='Enter your email to receive a one-time code.';
+ }
  if(buy){buy.hidden=false;buy.style.removeProperty("display");buy.textContent='Digital edition · $'+(edition.cents/100).toFixed(2);return}host.hidden=false;
  const retry=host.querySelector('[data-retry]');
  const status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),go=host.querySelector('[data-open]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button');
@@ -34,6 +38,7 @@ async function init(){
  async function show(attempt=0){
  if(!session)return;
  form.hidden=true;out.hidden=false;
+ if(!edition){status.textContent='You’re signed in. Your saved previews stay on this device. Digital purchases are not yet available.';return}
  const active=session.user;
  const rows=await api('casa_digital_sales?select=edition&edition=eq.'+slug);
  if(session?.user!==active)return;
@@ -49,7 +54,7 @@ async function init(){
  try{const email=mail.value.trim();
  if(code.hidden){await request('/auth/v1/otp',{email,create_user:true});retry.hidden=false;mail.readOnly=true;code.hidden=false;code.required=true;submit.textContent='Verify code';status.textContent='Enter the code sent to your email.';code.focus()}
  else{persist(await request('/auth/v1/verify',{email,token:code.value.trim(),type:'email'}));code.value='';await show()}
- }catch{status.textContent='Could not sign in. Check your code or reload and try again.'}finally{submit.disabled=false}};
+ }catch{status.textContent=code.hidden?'Could not send a code. Please wait a minute and try again.':'Check your code or request a new one.'}finally{submit.disabled=false}};
  try{await show()}catch{status.textContent='Please sign out and sign in again.'}
 }
 init().catch(()=>{});
