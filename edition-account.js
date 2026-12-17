@@ -7,7 +7,7 @@ function persist(s){session=s?{access_token:s.access_token,refresh_token:s.refre
  try{if(session)sessionStorage.setItem(key,JSON.stringify(session));else sessionStorage.removeItem(key)}catch{}}
 async function request(path,data,token){
  const headers={apikey};if(token)headers.Authorization='Bearer '+token;
- if(data){headers['Content-Type']='application/json';headers.Prefer='resolution=merge-duplicates,return=minimal'}
+ if(data){headers['Content-Type']='application/json';if(!path.includes('rpc/'))headers.Prefer='resolution=merge-duplicates,return=minimal'}
  const r=await fetch(root+path,{method:data?'POST':'GET',headers,body:data?JSON.stringify(data):undefined,cache:'no-store',referrerPolicy:'no-referrer',keepalive:!!data,signal:AbortSignal.timeout(15000)});
  if(!r.ok)throw Error('Request failed');const raw=await r.text();return raw?JSON.parse(raw):null
 }
@@ -20,19 +20,11 @@ async function api(path,data){
  return request('/rest/v1/'+path,data,session.access_token)
 }
 window.casaEdition={api,slug};
-const host=document.querySelector('#digital-editions');const buy=document.querySelector('[data-casa-edition]');if(!host&&!buy)return;
+const host=document.querySelector('#digital-editions');if(!host)return;
 let poll=0;
 const link='october-reader.html?edition=full';
 async function init(){
  const catalog=request('/rest/v1/casa_editions?select=slug,title,cents,checkout&slug=eq.'+slug).then(rows=>rows[0]).catch(()=>null);
- if(buy){
-  const edition=await catalog;
-  if(!edition||edition.cents!==999||!edition.checkout?.startsWith('https://buy.stripe.com/'))return;
-  for(const el of document.querySelectorAll('[data-casa-edition]')){
-   el.href='library.html#sign-in';el.removeAttribute('aria-disabled');el.querySelector('[data-unavailable]').remove()
-  }
-  return
- }
  host.hidden=false;
  const hint=host.querySelector('[data-hint]'),send=host.querySelector('[data-request]'),status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),go=host.querySelector('[data-open]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button[type=submit]');
  const pending='casa.pending.email';
@@ -47,6 +39,7 @@ async function init(){
   }catch{if(session?.user===user)status.textContent='Download failed. Please refresh and try again.'}
   finally{download.disabled=false}
  };
+ if(new URLSearchParams(location.search).has('paid'))hint.textContent='October’s Change · Enter your checkout email to open the full book and download your Kindle-compatible EPUB. Already have a code? Enter it below.';
  function clearPending(){try{sessionStorage.removeItem(pending)}catch{}}
  try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
@@ -75,12 +68,12 @@ async function init(){
  if(edition===null){status.textContent='Your library could not load. Refresh to try again.';return}
  if(!edition){status.textContent='You’re signed in. Your saved previews stay on this device. Digital checkout is unavailable.';return}
  const active=session.user;
- const rows=await api('casa_digital_sales?select=edition&edition=eq.'+slug);
+ const rows=await api('rpc/claim_casa_books',{});
  if(session?.user!==active)return;
- if(rows.length){if(files)files.hidden=false;history.replaceState(null,'',location.pathname);go.href=link;go.textContent='Read October’s Change';status.textContent='In your library.'}
+ if(rows?.includes(slug)){if(files)files.hidden=false;history.replaceState(null,'',location.pathname);go.href=link;go.textContent='Read October’s Change';status.textContent='In your library.'}
  else if(new URLSearchParams(location.search).has('paid')){status.textContent='Checking for payment confirmation…';
  if(attempt<8)poll=setTimeout(()=>show(attempt+1).catch(()=>{status.textContent='Refresh to check your library again.'}),3000);
- else status.textContent='Your payment is still being confirmed. If you were charged, please contact Casa before making another purchase.';
+ else status.textContent='No confirmed purchase yet for this account. If you used another email at checkout, sign out and use that email. If you were charged, contact Casa before paying again.';
  return}
  else{const u=new URL(edition.checkout);if(u.origin!=='https://buy.stripe.com')return;u.searchParams.set('client_reference_id',session.user);if(session.email)u.searchParams.set('locked_prefilled_email',session.email);go.href=u.href;go.textContent='Buy October’s Change · $'+(edition.cents/100).toFixed(2);status.textContent='One purchase includes online reading and a Kindle-compatible EPUB. Both will appear here after payment.'}
  go.hidden=false;go.style.removeProperty("display")}
