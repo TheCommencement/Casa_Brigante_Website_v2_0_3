@@ -59,9 +59,9 @@
 .page-haws .sleeve img{position:absolute;max-width:none;width:450%;height:auto;aspect-ratio:auto;top:50%;left:50%;transform-origin:0 0;transform:rotate(var(--angle)) translate(var(--sx),var(--sy))}
 .sleeve span:first-child{--angle:13.8deg}
 .sleeve span:last-child{--angle:-13.8deg}
-.sleeve-HAWS span:first-child{--sx:-82.5%;--sy:-53.33%}
+.sleeve-HAWS span:first-child{--sx:-82.5%;--sy:-53.25%}
 .sleeve-HAWS span:last-child{--sx:-17.3%;--sy:-53.13%}
-.sleeve-XII span:first-child{--sx:-82.05%;--sy:-52.4%}
+.sleeve-XII span:first-child{--sx:-82.05%;--sy:-52.19%}
 .sleeve-XII span:last-child{--sx:-18.45%;--sy:-52.8%}
 .page-haws .drop-shot .haws-warm-photo:has([data-studio]){background:#b79f8b}
 .page-haws .drop-shot img[data-studio]{background:transparent;mix-blend-mode:multiply}
@@ -70,3 +70,12 @@
 
 
 .page-haws .haws-warm-photo:has(>img[width="825"][height="825"]){aspect-ratio:1}
+
+/* Match square back photos with the 3:4 studio fronts for 006. */
+.page-haws [aria-labelledby="ambition-hoodie-name"] .drop-shot .haws-warm-photo:has(img[width="825"]){
+  aspect-ratio:3/4;display:grid;align-items:center;background:#b79f8b
+}
+.page-haws [aria-labelledby="ambition-hoodie-name"] .haws-warm-photo img[width="825"]{height:auto;aspect-ratio:1}
+/* Preserve the highlight where the white hood meets the white sweep. */
+.page-haws .hood-white-back{clip-path:polygon(33% 14%,34% 8%,35% 6%,37% 4.5%,44% 3.7%,53% 3.3%,60% 3.8%,64% 4.7%,66% 7%,67% 14%,73% 17%,77% 20%,79% 24%,81% 32%,82% 40%,82.5% 50%,83% 84%,82% 89%,82% 95%,73% 94%,72% 87%,71% 82%,70% 87%,31% 87%,30% 83%,29% 89%,29% 95%,20% 96%,19% 89%,17.5% 86%,17% 61%,18% 42%,20% 28%,22% 22%,24% 19%,29% 16%)}
+.page-haws [aria-labelledby="arrival-hoodie-name"] .drop-shot img[src*="-model-"]{transform:scale(1.28);transform-origin:50% 42%}
