@@ -9,8 +9,6 @@
 .home-collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .home-collage img,.home-tv img{display:block;width:100%;height:auto;object-fit:cover}
 .home-collage img{aspect-ratio:3/4;object-position:right center}
-.home-collage img:first-child{clip-path:inset(0 0 0 2%)}
-.home-collage img:last-child{object-position:center}
 .home-tv img{aspect-ratio:3/2}
 .home-collage:focus-visible,.home-tv:focus-visible{outline:2px solid var(--gold-soft);outline-offset:4px}
 @media(max-width:48rem){
@@ -32,6 +30,3 @@
  .house-links span+span:before{display:none}
  .house-links span{gap:.55em}
 }
-
-.home-collage{isolation:isolate;background:#b79f8b}
-.home-collage img[data-studio=""]{mix-blend-mode:multiply}
