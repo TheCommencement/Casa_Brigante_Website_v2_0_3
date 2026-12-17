@@ -78,6 +78,7 @@ function display(index){
  copy.querySelectorAll('img').forEach(i=>i.loading='eager');
  stage.className=source.parentElement.className;
  stage.replaceChildren(copy);
+ copy.dispatchEvent(new CustomEvent('casa:photo',{bubbles:true}));
  dialog.querySelector('.cb-view-bar span').textContent=(current+1)+' / '+group.length;
  scale(false);
 }
