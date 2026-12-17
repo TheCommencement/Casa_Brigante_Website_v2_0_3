@@ -11,7 +11,8 @@
   height: 100%;
   object-fit: contain;
   background: transparent;
-  mix-blend-mode: multiply;
+  mix-blend-mode: normal;
+  background: #fff;
 }
 .drop-shot .haws-ready-background img {
   mix-blend-mode: normal;
@@ -41,9 +42,12 @@
 }
 .page-haws .drop[id] { scroll-margin-top: 6rem; }
 
-@media (max-width: 48rem) {
-  .page-haws .drop-gallery {
-    margin-inline: -1rem;
-    padding-inline: 1rem;
-  }
-}
+
+.page-haws .page-hero .haws-wordmark{margin:0 auto 1.1rem;font-size:clamp(3rem,12vw,6.2rem)}
+.page-haws .haws-meaning,.page-haws .haws-meaning-note{margin:0 auto .35rem}
+.page-haws nav.haws-jump-links a:first-child{flex-basis:auto}
+.page-haws #the-alchemy-of-her{padding-top:1.25rem}
+.page-haws #the-alchemy-of-her .drop-piece:first-child{padding-top:1.4rem}
+.page-haws .drop-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;overflow:visible;scroll-snap-type:none;margin:0;padding:0}
+.page-haws .drop-shot{min-width:0;width:100%}
+.page-haws .drop-shot .tee-label{white-space:normal}
