@@ -25,7 +25,7 @@
 #digital-editions input{display:block;width:100%;margin-top:.4rem}
 #digital-editions button[type=button],#digital-editions [data-out]{display:block;margin:.7rem auto;border:0;background:none;font-size:.9rem}
 #digital-editions p{margin:1em auto}
-</style></head>
+#digital-editions label{text-align:left}#digital-editions button[type=submit]{background:#e7c58b;color:#17120c;font-weight:600}#digital-editions button[data-request]{text-decoration:underline;text-underline-offset:4px;margin:0 auto}#digital-editions button:disabled{opacity:.55}#digital-editions input{box-sizing:border-box;min-width:0}#digital-editions p:empty{display:none}</style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
@@ -49,7 +49,7 @@
 <a href="haws.html">HAWS</a>
 <a href="library.html" aria-current="location">My Library</a><a href="inquiries.html">Inquiries</a></nav>
 </header>
-<main id="main"><section class="container cb-heading"><p class="eyebrow">Casa Brigantè</p><h1>My Library</h1><p>Save previews from any book page and pick up where you left off in this browser.</p><section hidden data-audio-section="library"></section><section id="digital-editions" hidden><h2>Digital editions</h2><p>Sign in with your email to buy or read October’s Change.</p><form class="cb-form"><label>Email address <input type="email" name="email" autocomplete="email" required></label> <input type="text" name="code" aria-label="Email code" placeholder="Email code" inputmode="numeric" autocomplete="one-time-code" hidden> <button>Email me a code</button><button hidden type="button" data-retry>Change email or request a new code</button></form><p role="status"></p><a class="text-link" data-open style="display:none" hidden></a> <button data-out hidden>Sign out</button></section><div id="saved-shelf"></div><p class="cb-credit">Previews are saved on this device. Clearing browser data removes preview bookmarks.</p><a class="text-link" href="literature.html">Browse Literature</a></section></main>
+<main id="main"><section class="container cb-heading"><p class="eyebrow">Casa Brigantè</p><h1>My Library</h1><p>Access your books and saved previews.</p><section hidden data-audio-section="library"></section><section id="digital-editions" hidden><h2>Reader sign-in</h2><p data-hint>Have a code? Enter it with the email address that received it.</p><form class="cb-form"><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>One-time code<input type="text" name="code" placeholder="Enter your latest code" inputmode="numeric" autocomplete="one-time-code" maxlength="16"></label><button type="submit">Verify code</button><button type="button" data-request>Email me a code</button></form><p role="status"></p><a class="text-link" data-open style="display:none" hidden></a> <button data-out hidden>Sign out</button></section><h2>Saved previews</h2><div id="saved-shelf"></div><p class="cb-credit">Previews are saved on this device. Clearing browser data removes preview bookmarks.</p><a class="text-link" href="literature.html">Browse Literature</a></section></main>
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
@@ -66,5 +66,5 @@
 </footer>
 <script src="app.js?v=20261202d"></script>
 <script src="casa.js?v=oct1"></script>
-<script src="listen.js?v=1"></script><script src="edition-account.js?v=3"></script></body>
+<script src="listen.js?v=1"></script><script src="edition-account.js?v=4"></script></body>
 </html>

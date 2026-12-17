@@ -24,20 +24,37 @@ const host=document.querySelector('#digital-editions');const buy=document.queryS
 let poll=0;
 const link='october-reader.html?edition=full';
 async function init(){
- const [edition]=await request('/rest/v1/casa_editions?select=slug,title,cents,checkout&slug=eq.'+slug);
- if(!edition){
-  if(!host||location.hash!=='#sign-in')return;
-  host.querySelector('h2').textContent='Reader sign-in';
-  host.querySelector('p').textContent='Enter your email to receive a one-time code.';
- }
- if(buy){buy.hidden=false;buy.style.removeProperty("display");buy.textContent='Digital edition · $'+(edition.cents/100).toFixed(2);return}host.hidden=false;
- const retry=host.querySelector('[data-retry]');
- const status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),go=host.querySelector('[data-open]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button');
- retry.onclick=()=>{form.reset();code.hidden=true;code.required=false;retry.hidden=true;mail.readOnly=false;submit.textContent='Email me a code';status.textContent='';mail.focus()};
- out.onclick=()=>{clearTimeout(poll);retry.hidden=true;const t=session?.access_token;persist(null);go.hidden=true;go.removeAttribute('href');out.hidden=true;form.hidden=false;form.reset();mail.readOnly=false;code.hidden=true;code.required=false;submit.textContent='Email me a code';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
+ const catalog=request('/rest/v1/casa_editions?select=slug,title,cents,checkout&slug=eq.'+slug).then(rows=>rows[0]).catch(()=>null);
+ if(buy){const edition=await catalog;if(!edition)return;buy.hidden=false;buy.style.removeProperty('display');buy.textContent='Digital edition · $'+(edition.cents/100).toFixed(2);return}
+ host.hidden=false;
+ const hint=host.querySelector('[data-hint]'),send=host.querySelector('[data-request]'),status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),go=host.querySelector('[data-open]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button[type=submit]');
+ const pending='casa.pending.email';
+ function clearPending(){try{sessionStorage.removeItem(pending)}catch{}}
+ try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
+ function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
+ window.addEventListener('hashchange',focusLogin);focusLogin();
+ function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Digital editions':'Reader sign-in'}
+ out.onclick=()=>{clearTimeout(poll);const t=session?.access_token;persist(null);clearPending();go.hidden=true;go.removeAttribute('href');toggle(false);form.reset();mail.value='';code.value='';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
+ function busy(value){submit.disabled=send.disabled=mail.readOnly=code.readOnly=value}
+ send.onclick=async()=>{
+ if(!mail.reportValidity()||send.disabled)return;
+ const email=mail.value.trim();busy(true);status.textContent='Sending your code…';
+ try{await request('/auth/v1/otp',{email,create_user:true});try{sessionStorage.setItem(pending,JSON.stringify({email,time:Date.now()}))}catch{}
+ code.value='';status.textContent='Check your email. Enter the newest code above.';send.textContent='Send a new code';code.focus()}
+ catch{status.textContent='Could not send a code. Wait a minute and try again.'}finally{busy(false)}
+ };
+ form.onsubmit=async e=>{
+ e.preventDefault();if(submit.disabled)return;
+ const token=code.value.replace(/\s/g,'');
+ if(!/^\d{6,10}$/.test(token)){status.textContent='Enter the numbers from your latest email, or select “Email me a code”.';code.focus();return}
+ busy(true);status.textContent='Verifying…';
+ try{persist(await request('/auth/v1/verify',{email:mail.value.trim(),token,type:'email'}));clearPending();code.value='';await show()}
+ catch{status.textContent=session?'Signed in. Refresh to reload your library.':'Check the email and newest code. If it expired, request a new one.'}finally{busy(false)}
+ };
  async function show(attempt=0){
  if(!session)return;
- form.hidden=true;out.hidden=false;
+ toggle(true);const edition=await catalog;if(!session)return;
+ if(edition===null){status.textContent='Your library could not load. Refresh to try again.';return}
  if(!edition){status.textContent='You’re signed in. Your saved previews stay on this device. Digital purchases are not yet available.';return}
  const active=session.user;
  const rows=await api('casa_digital_sales?select=edition&edition=eq.'+slug);
@@ -49,12 +66,6 @@ async function init(){
  return}
  else{const u=new URL(edition.checkout);if(u.origin!=='https://buy.stripe.com')return;u.searchParams.set('client_reference_id',session.user);if(session.email)u.searchParams.set('prefilled_email',session.email);go.href=u.href;go.textContent='Buy October’s Change · $'+(edition.cents/100).toFixed(2);status.textContent='One-time purchase. Use your sign-in email at checkout. Your book will appear here.'}
  go.hidden=false;go.style.removeProperty("display")}
- form.onsubmit=async e=>{
- e.preventDefault();submit.disabled=true;
- try{const email=mail.value.trim();
- if(code.hidden){await request('/auth/v1/otp',{email,create_user:true});retry.hidden=false;mail.readOnly=true;code.hidden=false;code.required=true;submit.textContent='Verify code';status.textContent='Enter the code sent to your email.';code.focus()}
- else{persist(await request('/auth/v1/verify',{email,token:code.value.trim(),type:'email'}));code.value='';await show()}
- }catch{status.textContent=code.hidden?'Could not send a code. Please wait a minute and try again.':'Check your code or request a new one.'}finally{submit.disabled=false}};
  try{await show()}catch{status.textContent='Please sign out and sign in again.'}
 }
 init().catch(()=>{});
