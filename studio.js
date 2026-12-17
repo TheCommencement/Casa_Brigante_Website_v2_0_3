@@ -51,6 +51,23 @@
       }
     }
     if(end>w*h*.96) return '';
+    // Feather just the outer edge of dark garments. Avoid the enclosed
+    // print, the white colorways and the fine contours of on-body photos.
+    if(threshold===213 && !/wearing|model|on the body/i.test(img.alt)){
+      const alpha = new Uint8Array(w*h);
+      for(let i=0;i<w*h;i++)alpha[i]=pixels[i*4+3];
+      for(let y=1;y<h-1;y++) for(let x=1;x<w-1;x++){
+        const i=y*w+x;
+        if(!alpha[i])continue;
+        if(!alpha[i-1]||!alpha[i+1]||!alpha[i-w]||!alpha[i+w]){
+          const k=i*4;
+          const light=Math.min(pixels[k],pixels[k+1],pixels[k+2]);
+          pixels[k+3]=light>135?0:Math.round(alpha[i]*.34);
+        }else if(!alpha[i-w-1]||!alpha[i-w+1]||!alpha[i+w-1]||!alpha[i+w+1]){
+          pixels[i*4+3]=Math.round(alpha[i]*.72);
+        }
+      }
+    }
     for(let k=0;k<pixels.length;k+=4) pixels[k]=pixels[k+1]=pixels[k+2]=255;
     ctx.putImageData(frame,0,0);
     return canvas.toDataURL();
