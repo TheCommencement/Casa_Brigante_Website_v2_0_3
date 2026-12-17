@@ -22,10 +22,16 @@
 .house-links span{display:flex;align-items:center;gap:.85em}
 .house-links i,.house-links span+span:before{content:"";width:.22em;height:.22em;transform:rotate(45deg);background:var(--gold)}
 .house-links a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
-.house-links a:last-child{color:var(--gold-soft);font-style:italic}
+.hero-center .house-links a{font-family:var(--serif-body);font-style:normal;color:var(--gold-soft)}
+.hero-center .house-links{margin-top:clamp(350px,30vw,395px)}
+@media(max-width:64rem){.hero-center .house-links{margin-top:300px}}
+@media(max-width:48rem){.hero-center .house-links{margin-top:clamp(178px,54vw,226px);font-size:clamp(1.1rem,5.8vw,2rem)}}
 .house-links a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:64rem){
- .hero-center .house-links{flex-direction:column;font-size:clamp(1.19rem,6.1vw,2rem)}
+ .hero-center .house-links{flex-direction:column;font-size:clamp(1.1rem,5.8vw,2rem)}
  .house-links span+span:before{display:none}
  .house-links span{gap:.55em}
 }
+
+.home-collage{isolation:isolate;background:#b79f8b}
+.home-collage img[data-studio=""]{mix-blend-mode:multiply}

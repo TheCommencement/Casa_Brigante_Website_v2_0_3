@@ -67,3 +67,16 @@ body:has(.cb-reader[open]){overflow:hidden}
 .cb-tools{gap:.25rem}.cb-tools button{font-size:.75rem;padding:.35rem .5rem}
 }
 @media(max-width:360px){.site-header .brand-emblem{display:none}}
+
+/* A tighter grave accent in the house name. */
+.site-header .brand-name,.house-title,.hero-center .entry-line,.text-link[href="about.html"],.text-link[href="brigante-originals.html"]{font-family:var(--serif-body)}
+.books-hero{min-height:auto;padding:clamp(3rem,6vw,6rem) 0 clamp(3rem,7vw,7rem);background:#080808}
+.books-hero-text::before{display:none}
+.books-hero .books-hero-covers img{height:auto;width:min(16vw,195px);max-height:none}
+@media(max-width:48rem){
+ .books-hero .books-hero-covers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1rem .8rem;width:min(100%,30rem)}
+ .books-hero .books-hero-covers a{grid-column:span 2}
+ .books-hero .books-hero-covers a:nth-child(4){grid-column:2/span 2}
+ .books-hero .books-hero-covers img{width:100%}
+ .books-hero .dept-sub{font-size:clamp(1rem,4.6vw,1.35rem)}
+}
