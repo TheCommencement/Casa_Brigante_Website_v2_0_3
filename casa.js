@@ -16,7 +16,7 @@ function render(){
  const grid=document.createElement('div');grid.className='cb-grid';shelf.append(grid);
  for(const book of saved){
  const card=document.createElement('div');
- const link=document.createElement('a');link.href=book.path+'#read';
+ const link=document.createElement('a');link.href=book.path==='book-octobers-change.html'?'october-reader.html':book.path+'#read';
  const img=new Image();img.src=book.art;img.alt='';
  const title=document.createElement('strong');title.textContent=book.title;
  const status=document.createElement('span');status.textContent=get(book.path).progress>0?'Resume preview':'Read preview';
@@ -34,6 +34,7 @@ function label(){save.textContent=get(current.path).saved?'Remove from library':
 label();save.hidden=false;
 save.onclick=()=>{const ok=get(current.path).saved?put(current.path,null):update(current,{saved:true});if(ok)label();else save.textContent='Browser storage unavailable'};
 window.addEventListener('pageshow',label);
+if(current.path==='book-octobers-change.html'){if(location.hash==='#read')location.replace('october-reader.html');return}
 if(!window.HTMLDialogElement)return;
 const dlg=document.createElement('dialog');dlg.className='cb-reader';dlg.setAttribute('aria-label',current.title+' preview');
 dlg.innerHTML='<div class="cb-tools"><button aria-label="Smaller text">A−</button><button aria-label="Larger text">A+</button><button>Font</button><button>Light</button><button>Close</button></div><div class="cb-scroll" tabindex="0"><article><h2></h2></article></div>';

@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{--bg:#151310;--fg:#efe4d0;--gold:#dcb576;--line:#54452f;--font:Georgia,'Times New Roman',serif;--size:21px;color-scheme:dark}
+:root[data-tone=linen]{--bg:#f5e8d0;--fg:#392919;--gold:#744410;--line:#cebb99;color-scheme:light}
+:root[data-tone=paper]{--bg:#fffefa;--fg:#181716;--gold:#724415;--line:#d7d1c8;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--fg);height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto;font:15px system-ui}
+a,button{color:var(--gold);font:inherit;cursor:pointer;text-decoration:none;background:none;border:0;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:6px 10px;border-radius:6px}
+button:hover,a:hover,button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:6px max(5px,calc(50% - 410px));border-bottom:1px solid var(--line);gap:3px;font-size:clamp(13px,3.5vw,15px)}
+header strong{font:normal clamp(17px,4.7vw,22px) Georgia;text-align:center}
+footer{border-top:1px solid var(--line);border-bottom:none;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+main{overflow:auto;min-height:0;outline-offset:-3px;overscroll-behavior:contain}
+article{max-width:36em;padding:clamp(32px,8vh,96px) 6% 12vh;margin:auto;box-sizing:content-box;font:var(--size)/1.7 var(--font);overflow-wrap:anywhere}
+#part,legend,h3{color:var(--gold);font:600 .74rem/1.6 system-ui;letter-spacing:.17em;text-transform:uppercase}
+#part,h1,#end{text-align:center}
+h1{margin:.42em auto 1.2em;font:normal clamp(30px,7vw,50px)/1.1 Georgia;text-wrap:balance}
+p{margin:0 0 .86em}
+#pages>p:first-child:first-letter{font:1.8em/1 Georgia;color:var(--gold)}
+hr{border:0;text-align:center;color:var(--gold);margin:1.5em 0;height:1.5em}
+hr:after{content:'◆';font-size:.6em}
+#end{margin-top:3em;padding:2em 0;border-top:1px solid var(--line);font:15px system-ui}
+#end a,#end button,fieldset button{border:1px solid var(--line);margin:4px}
+dialog{color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:16px;width:min(94vw,455px);max-height:82dvh;padding:20px}
+dialog::backdrop{background:#0009}form{float:right}h2{font:normal 26px Georgia;margin:.4em 0 1em}
+fieldset{border:0;padding:0;margin:18px 0}output{margin:0 .6em}
+nav button{display:block;width:100%;text-align:left;border-bottom:1px solid var(--line);border-radius:0}
+#notice:not(:empty){position:fixed;bottom:78px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;background:var(--fg);color:var(--bg);padding:10px 18px;border-radius:6px}
+[hidden]{display:none!important}
