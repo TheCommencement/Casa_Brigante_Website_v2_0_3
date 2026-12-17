@@ -18,6 +18,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Literature","description":"Novels by Aries Brigantè. Read an excerpt or order direct from the author.","url":"https://thecasabrigante.com/literature.html","isPartOf":{"@type":"WebSite","name":"Casa Brigantè","url":"https://thecasabrigante.com/"},"hasPart":[{"@type":"Book","name":"October's Change","author":"Aries Brigantè","url":"https://thecasabrigante.com/book-octobers-change.html"},{"@type":"Book","name":"When Love Was Enough","author":"Aries Brigantè","url":"https://thecasabrigante.com/book-when-love-was-enough.html"},{"@type":"Book","name":"Loyal 2 the Lie","author":"Aries Brigantè","url":"https://thecasabrigante.com/book-loyal-2-the-lie.html"},{"@type":"Book","name":"A Song She Wrote","author":"Aries Brigantè","url":"https://thecasabrigante.com/book-a-song-she-wrote.html"},{"@type":"Book","name":"Bury Me in Tucson","author":"Aries Brigantè","url":"https://thecasabrigante.com/book-bury-me-in-tucson.html"}]}</script>
   <link rel="stylesheet" href="styles.css?v=20261202d">
 <link rel="stylesheet" href="casa.css?v=house27">
+<link rel="stylesheet" href="readers.css?v=1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -61,7 +62,10 @@
     <div class="container">
       <div class="library-divider reveal"><span>Published Works</span></div>
       <p class="orig-avail reveal">Available now in paperback, Kindle, and signed editions.</p>
-      <div class="catalog">
+      <div class="cb-pick" id="start-here"><label for="mood">What are you in the mood for?</label>
+<select id="mood"><option value="">Find your first read</option><option value="0">Music & ambition</option><option value="1">Loyalty & betrayal</option><option value="2">Love & self-worth</option><option value="3">Second chances</option></select>
+<div aria-live="polite"><div class="cb-choice" hidden><img src="assets/images/a-song-she-wrote.jpg" alt=""><div><h3>A Song She Wrote</h3><p>Solana wants the music to speak for itself. Ahmad wants the world to hear him. Start here for a story about the price of being heard.</p><a class="text-link" href="book-a-song-she-wrote.html#read">Read the preview</a></div></div><div class="cb-choice" hidden><img src="assets/images/loyal-2-the-lie.jpg" alt=""><div><h3>Loyal 2 the Lie</h3><p>Tariq Harris Jr. has the talent to get out. The people closest to him could cost him everything. Start here for urban fiction with high stakes.</p><a class="text-link" href="book-loyal-2-the-lie.html#read">Read the preview</a></div></div><div class="cb-choice" hidden><img src="assets/images/when-love-was-enough.jpg" alt=""><div><h3>When Love Was Enough</h3><p>Kimberly has spent years settling for what feels safe. Start here if you’ve ever wondered whether being loved is enough.</p><a class="text-link" href="book-when-love-was-enough.html#read">Read the preview</a></div></div><div class="cb-choice" hidden><img src="assets/images/octobers-change.jpg" alt=""><div><h3>October's Change</h3><p>October goes back to school and faces the past she left behind. Start here for a story about starting over later in life.</p><a class="text-link" href="book-octobers-change.html#read">Read the preview</a></div></div></div></div>
+<div class="catalog">
         <div class="cat-row reveal">
           <a class="cat-cover-link" href="book-loyal-2-the-lie.html"><img class="cat-cover" src="assets/images/loyal-2-the-lie.jpg" alt="Loyal 2 the Lie cover"></a>
           <div class="cat-info">
@@ -108,9 +112,9 @@
         <article class="division-card reveal"><div>
           <p class="eyebrow">Reader's deal</p>
           <h3>Any 2 Signed Copies</h3>
-          <p>Choose any two titles, signed by Aries Brigantè. Shipping and handling included. After checkout, reply to your emailed receipt with the two titles you'd like.</p>
+          <p>Signed by Aries Brigantè. Shipping and handling included. Your choices travel with your Stripe order.</p>
           <p class="pp-price"><span class="pp-was">$59.98</span> $54</p>
-          <a class="book-btn book-btn-primary" href="https://buy.stripe.com/aFa00k7zIfPaejRcNz5gc05" target="_blank" rel="noopener"><span class="btn-main">Order 2 signed</span><span class="btn-sub">$54 &middot; you pick the titles</span></a>
+          <fieldset class="cb-pair"><legend>Choose two different books</legend><label><input type="checkbox" value="a-song-she-wrote"> A Song She Wrote</label><label><input type="checkbox" value="loyal-2-the-lie"> Loyal 2 the Lie</label><label><input type="checkbox" value="when-love-was-enough"> When Love Was Enough</label><label><input type="checkbox" value="octobers-change"> October's Change</label><p class="cb-note" role="status">Select two titles to continue.</p></fieldset><a class="book-btn book-btn-primary cb-checkout" data-payment="https://buy.stripe.com/aFa00k7zIfPaejRcNz5gc05" aria-disabled="true" rel="noopener" target="_blank"><span class="btn-main">Continue to Stripe · $54</span></a><noscript><a href="https://buy.stripe.com/aFa00k7zIfPaejRcNz5gc05">Order two signed books and reply to your receipt with your titles</a></noscript>
         </div></article>
         <article class="division-card reveal"><div>
           <p class="eyebrow">The complete set</p>
@@ -164,5 +168,6 @@
 </footer>
 <script src="app.js?v=20261202d"></script>
 <script src="casa.js?v=261217a"></script>
+<script src="readers.js?v=1"></script>
 </body>
 </html>
