@@ -1,7 +1,7 @@
 (async()=>{
 'use strict';
 const $=s=>document.querySelector(s),{api,slug}=window.casaEdition,full=new URLSearchParams(location.search).get('edition')==='full',main=$('main'),pages=$('#pages'),end=$('#end'),panel=$('#panel'),mark=$('#mark'),nav=$('#chapters'),pref=$('#preferences');
-const song=slug==='a-song-she-wrote',love=slug==='when-love-was-enough',local=song?'casa.song.sample':love?'casa.love.sample':'casa.october.sample',shelf='casa.preview.1.book-'+slug+'.html';
+const loyal=slug==='loyal-2-the-lie',song=slug==='a-song-she-wrote',love=slug==='when-love-was-enough',local=loyal?'casa.loyal.sample':song?'casa.song.sample':love?'casa.love.sample':'casa.october.sample',shelf='casa.preview.1.book-'+slug+'.html';
 function get(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch{return {}}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{tell('Storage unavailable on this device.')}}
 let initial=true,timer,toast,busy=false,ready=false,chain=Promise.resolve(),seq=1,marks=[],rows=[],settings=get('casa.october.type');
@@ -21,7 +21,7 @@ function type(){const root=document.documentElement;settings.size=Math.min(34,Ma
 pref.onclick=e=>{const b=e.target.closest('button');if(!b)return;const pos=current();if(b.dataset.tone)settings.tone=b.dataset.tone;else if(['sans','serif'].includes(b.id))settings.sans=b.id==='sans';else settings.size+=b.id==='bigger'?2:-2;type();put('casa.october.type',settings);jump(pos)};
 function button(parent,label,action){const b=document.createElement('button');b.textContent=label;b.onclick=action;parent.append(b)}
 function link(label,url){const a=document.createElement('a');a.textContent=label;a.href=url;end.append(a)}
-function chapter(n){if(song)return n===0?'Opening pages':n>13?'Back matter':'Chapter '+n;if(love)return n===0?'Opening pages':n>29?'Back matter':'Chapter '+n;return n===0?'Opening pages':n===29?'Five years later':'Chapter '+n}
+function chapter(n){if(loyal)return n===0?'Opening pages':n>30?'Back matter':'Chapter '+n;if(song)return n===0?'Opening pages':n>13?'Back matter':'Chapter '+n;if(love)return n===0?'Opening pages':n>29?'Back matter':'Chapter '+n;return n===0?'Opening pages':n===29?'Five years later':'Chapter '+n}
 async function open(n,pos=0){
  if(busy)return;busy=true;clearTimeout(timer);if(panel.open)panel.close();
  try{
@@ -43,7 +43,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
 window.addEventListener('pagehide',()=>{save();if(full){pages.replaceChildren();ready=false}});window.addEventListener('pageshow',e=>{if(full&&e.persisted)location.reload()});
 type();let state=full?{}:get(local);
 if(full){try{rows=await api('casa_chapters?select=seq,title&edition=eq.'+slug+'&order=seq.asc');state=(await api('casa_reading?select=seq,para,marks&edition=eq.'+slug))[0]||{}}catch{rows=[]}}
-else rows=[{seq:1,title:song?'Pizza Time':love?'Ain’t Nobody Savin’ Me':'Reclamation Mode'}];
+else rows=[{seq:1,title:loyal?'Ugly Florida Boy':song?'Pizza Time':love?'Ain’t Nobody Savin’ Me':'Reclamation Mode'}];
 marks=Array.isArray(state.marks)?state.marks.filter(m=>Array.isArray(m)&&m.every(Number.isInteger)):[];
 await open(state.seq??(full?0:1),state.para||0)
 })();
