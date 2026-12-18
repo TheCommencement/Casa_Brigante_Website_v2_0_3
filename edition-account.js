@@ -22,14 +22,14 @@ async function api(path,data){
 window.casaEdition={api,slug};
 const host=document.querySelector('#digital-editions');if(!host)return;
 let poll=0;
-const readers={'octobers-change':'october-reader.html','when-love-was-enough':'when-love-reader.html'};
-const params=new URLSearchParams(location.search),paid=params.has('paid')?(params.get('paid')==='when-love-was-enough'?'when-love-was-enough':'octobers-change'):null;
+const readers={'a-song-she-wrote':'song-reader.html','octobers-change':'october-reader.html','when-love-was-enough':'when-love-reader.html'};
+const params=new URLSearchParams(location.search),paid=params.has('paid')?(Object.hasOwn(readers,params.get('paid'))?params.get('paid'):null):null;
 async function init(){
  const catalog=request('/rest/v1/casa_editions?select=slug,title,cents,checkout&order=slug.asc').catch(()=>null);
  host.hidden=false;
  const hint=host.querySelector('[data-hint]'),send=host.querySelector('[data-request]'),status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),list=host.querySelector('[data-books]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button[type=submit]');
  const pending='casa.pending.email';
- if(paid)hint.textContent=(paid==='octobers-change'?'October’s Change':'When Love Was Enough')+' · Enter your checkout email to open the full book and download your Kindle-compatible EPUB.';
+ if(paid)hint.textContent=(paid==='a-song-she-wrote'?'A Song She Wrote':paid==='octobers-change'?'October’s Change':'When Love Was Enough')+' · Enter your checkout email to open the full book and download your Kindle-compatible EPUB.';
  function clearPending(){try{sessionStorage.removeItem(pending)}catch{}}
  try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
@@ -64,7 +64,7 @@ async function init(){
    if(!card.isConnected||session?.user!==user)return;
    download.disabled=true;message.textContent='Preparing your EPUB…';
    try{
-    const {downloadBook}=await import('./casa-epub.js?v=2');
+    const {downloadBook}=await import('./casa-epub.js?v=3');
     await downloadBook(api,book.slug,()=>session?.user===user&&card.isConnected);
     message.textContent='Check your downloads for the EPUB. To read on Kindle, upload it using Send to Kindle.'
    }catch{message.textContent='Download failed. Refresh and try again.'}finally{download.disabled=false}

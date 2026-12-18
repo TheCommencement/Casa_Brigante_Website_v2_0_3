@@ -1,7 +1,7 @@
 // Build the EPUB only from the signed-in buyer's RLS-protected chapters.
 function makeBook(rows,cover,slug){
- const love=slug==='when-love-was-enough';
- if(rows.length!==(love?34:30)||rows.some((r,i)=>r.seq!==i||!Array.isArray(r.paragraphs)||!r.paragraphs.length))throw Error('Incomplete edition');
+ const song=slug==='a-song-she-wrote',love=slug==='when-love-was-enough';
+ if(rows.length!==(song?18:love?34:30)||rows.some((r,i)=>r.seq!==i||!Array.isArray(r.paragraphs)||!r.paragraphs.length))throw Error('Incomplete edition');
  const enc=new TextEncoder(),parts=[],central=[];
  let offset=0;
  function header(...fields){
@@ -22,7 +22,7 @@ function makeBook(rows,cover,slug){
  add('mimetype','application/epub+zip');
  add('META-INF/container.xml','<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="book.opf" media-type="application/oebps-package+xml"/></rootfiles></container>');
  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
- const title=love?'When Love Was Enough':'October’s Change';
+ const title=song?'A Song She Wrote':love?'When Love Was Enough':'October’s Change';
  const page=(name,body)=>'<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="en" lang="en"><head><title>'+name+'</title><style>p{margin:0;text-indent:1.2em}h1+p,hr+p{text-indent:0}h1{font-size:1.45em;margin:2em 0 1em}hr{width:20%;margin:1.5em auto}img{max-width:100%}</style></head><body>'+body+'</body></html>';
  if(cover[0]!==255||cover[1]!==216)throw Error('Cover unavailable');
  add('cover.jpg',cover);
