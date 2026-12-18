@@ -23,13 +23,13 @@ window.casaEdition={api,slug};
 const host=document.querySelector('#digital-editions');if(!host)return;
 let poll=0;
 const readers={'loyal-2-the-lie':'loyal-reader.html','a-song-she-wrote':'song-reader.html','octobers-change':'october-reader.html','when-love-was-enough':'when-love-reader.html'};
-const params=new URLSearchParams(location.search),paid=params.has('paid')?(Object.hasOwn(readers,params.get('paid'))?params.get('paid'):null):null;
+const params=new URLSearchParams(location.search),paid=params.get('paid')==='digital-collection'?'digital-collection':params.has('paid')?(Object.hasOwn(readers,params.get('paid'))?params.get('paid'):null):null;
 async function init(){
  const catalog=request('/rest/v1/casa_editions?select=slug,title,cents,checkout&order=slug.asc').catch(()=>null);
  host.hidden=false;
  const hint=host.querySelector('[data-hint]'),send=host.querySelector('[data-request]'),status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),list=host.querySelector('[data-books]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button[type=submit]');
  const pending='casa.pending.email';
- if(paid)hint.textContent=(paid==='loyal-2-the-lie'?'Loyal 2 the Lie':paid==='a-song-she-wrote'?'A Song She Wrote':paid==='octobers-change'?'October’s Change':'When Love Was Enough')+' · Enter your checkout email to open the full book and download your Kindle-compatible EPUB.';
+ if(paid)hint.textContent=(paid==='digital-collection'?'Casa Digital Collection':paid==='loyal-2-the-lie'?'Loyal 2 the Lie':paid==='a-song-she-wrote'?'A Song She Wrote':paid==='octobers-change'?'October’s Change':'When Love Was Enough')+(paid==='digital-collection'?' · Enter your checkout email to unlock all four novels.':' · Enter your checkout email to read online or download your EPUB.');
  function clearPending(){try{sessionStorage.removeItem(pending)}catch{}}
  try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
@@ -53,8 +53,8 @@ async function init(){
  catch{status.textContent=session?'Signed in. Refresh to reload your library.':'Check the email and newest code. If it expired, request a new one.'}finally{busy(false)}
  };
  function renderBook(book,owned,user){
- const card=document.createElement('article'),title=document.createElement('h3'),action=document.createElement('a');
- title.textContent=book.title;card.append(title,action);action.className='text-link';
+ const card=document.createElement('article'),title=document.createElement('h4'),action=document.createElement('a');
+ title.className='shelf-title';title.textContent=book.title;card.append(title,action);action.className='text-link';
  if(owned){
   action.href=readers[book.slug]+'?edition=full';action.textContent='Read online';
   const download=document.createElement('button'),message=document.createElement('p'),kindle=document.createElement('a');
@@ -84,11 +84,15 @@ async function init(){
  if(!books){status.textContent='Refresh to load your library.';return}
  const owned=await api('rpc/claim_casa_books',{});
  if(session?.user!==user||!Array.isArray(owned))return;
- const waiting=paid&&!owned.includes(paid);
+ const waiting=paid==='digital-collection'?["octobers-change","when-love-was-enough","a-song-she-wrote","loyal-2-the-lie"].some(s=>!owned.includes(s)):paid&&!owned.includes(paid);
  if(!attempt||!waiting){
   list.replaceChildren();
-  for(const book of books.filter(b=>Object.hasOwn(readers,b.slug)).sort((a,b)=>Number(owned.includes(b.slug))-Number(owned.includes(a.slug)))){
-   if(!waiting||owned.includes(book.slug))renderBook(book,owned.includes(book.slug),user)
+  for(const mine of [true,false]){
+   if(waiting&&!mine)continue;
+   const group=books.filter(b=>Object.hasOwn(readers,b.slug)&&owned.includes(b.slug)===mine);
+   if(!group.length)continue;
+   const heading=document.createElement('h3');heading.className='eyebrow';heading.textContent=mine?'Purchased books':'Available to buy';list.append(heading);
+   for(const book of group)renderBook(book,mine,user);
   }
  }
  if(waiting){
@@ -97,7 +101,7 @@ async function init(){
   else status.textContent='If you used another email at checkout, sign out and use that email. If you were charged, contact Casa before paying again.';
   return
  }
- if(paid)history.replaceState(null,'',location.pathname);
+ if(paid){history.replaceState(null,'',location.pathname);hint.textContent='Use your checkout email to access your books.'}
  status.textContent=owned.length?'Your books are saved here.':'Each purchase includes online reading and a Kindle-compatible EPUB.'
  }
  try{await show()}catch{status.textContent='Please sign out and sign in again.'}

@@ -2,6 +2,7 @@
 'use strict';
 const books=[{"path":"book-a-song-she-wrote.html","title":"A Song She Wrote","art":"assets/images/a-song-she-wrote.jpg"},{"path":"book-loyal-2-the-lie.html","title":"Loyal 2 the Lie","art":"assets/images/loyal-2-the-lie.jpg"},{"path":"book-when-love-was-enough.html","title":"When Love Was Enough","art":"assets/images/when-love-was-enough.jpg"},{"path":"book-octobers-change.html","title":"October's Change","art":"assets/images/octobers-change.jpg"},{"path":"book-bury-me-in-tucson.html","title":"Bury Me in Tucson","art":"assets/images/bury-me-in-tucson.jpg"}];
 const $=s=>document.querySelector(s);
+const previews={"book-octobers-change.html":"october-reader.html","book-when-love-was-enough.html":"when-love-reader.html","book-a-song-she-wrote.html":"song-reader.html","book-loyal-2-the-lie.html":"loyal-reader.html"};
 const current=books.find(b=>location.pathname.endsWith('/'+b.path));
 const key=p=>'casa.preview.1.'+p;
 function get(p){try{return JSON.parse(localStorage.getItem(key(p)))||{}}catch{return {}}}
@@ -12,11 +13,11 @@ function render(){
  if(!shelf)return;
  const saved=books.filter(b=>get(b.path).saved).sort((a,b)=>get(b.path).date-get(a.path).date);
  shelf.replaceChildren();
- if(!saved.length){shelf.innerHTML='<p>No saved previews yet. Choose a title in Literature and select “Save to library.”</p>';return}
+ if(!saved.length){shelf.innerHTML='<p>No saved previews yet. Choose a title in Literature and select “Save preview.”</p>';return}
  const grid=document.createElement('div');grid.className='cb-grid';shelf.append(grid);
  for(const book of saved){
  const card=document.createElement('div');
- const link=document.createElement('a');link.href=book.path==='book-loyal-2-the-lie.html'?'loyal-reader.html':book.path==='book-octobers-change.html'?'october-reader.html':book.path+'#read';
+ const link=document.createElement('a');link.href=previews[book.path]||book.path+'#read';
  const img=new Image();img.src=book.art;img.alt='';
  const title=document.createElement('strong');title.textContent=book.title;
  const status=document.createElement('span');status.textContent=get(book.path).progress>0?'Resume preview':'Read preview';
@@ -30,12 +31,11 @@ render();
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.menu-toggle[aria-expanded="true"]')){$('.menu-toggle').click();$('.menu-toggle').focus()}});
 if(!current){window.addEventListener('pageshow',render);window.addEventListener('storage',render);return}
 const save=$('[data-save]'),read=$('[data-read]');
-function label(){save.textContent=get(current.path).saved?'Remove from library':'Save to library';save.setAttribute('aria-pressed',String(!!get(current.path).saved))}
+function label(){save.textContent=get(current.path).saved?'Remove preview':'Save preview';save.setAttribute('aria-pressed',String(!!get(current.path).saved))}
 label();save.hidden=false;
 save.onclick=()=>{const ok=get(current.path).saved?put(current.path,null):update(current,{saved:true});if(ok)label();else save.textContent='Browser storage unavailable'};
 window.addEventListener('pageshow',label);
-if(current.path==='book-loyal-2-the-lie.html'){if(location.hash==='#read')location.replace('loyal-reader.html');return}
-if(current.path==='book-octobers-change.html'){if(location.hash==='#read')location.replace('october-reader.html');return}
+if(previews[current.path]){if(location.hash==='#read')location.replace(previews[current.path]);return}
 if(!window.HTMLDialogElement)return;
 const dlg=document.createElement('dialog');dlg.className='cb-reader';dlg.setAttribute('aria-label',current.title+' preview');
 dlg.innerHTML='<div class="cb-tools"><button aria-label="Smaller text">A−</button><button aria-label="Larger text">A+</button><button>Font</button><button>Light</button><button>Close</button></div><div class="cb-scroll" tabindex="0"><article><h2></h2></article></div>';
