@@ -29,12 +29,12 @@ async function init(){
  host.hidden=false;
  const hint=host.querySelector('[data-hint]'),send=host.querySelector('[data-request]'),status=host.querySelector('[role=status]'),form=host.querySelector('form'),out=host.querySelector('[data-out]'),list=host.querySelector('[data-books]'),code=form.elements.code,mail=form.elements.email,submit=form.querySelector('button[type=submit]');
  const pending='casa.pending.email';
- if(paid)hint.textContent=(paid==='digital-collection'?'Casa Digital Collection':paid==='loyal-2-the-lie'?'Loyal 2 the Lie':paid==='a-song-she-wrote'?'A Song She Wrote':paid==='octobers-change'?'October’s Change':'When Love Was Enough')+(paid==='digital-collection'?' · Enter your checkout email to unlock all four novels.':' · Enter your checkout email to read online or download your EPUB.');
+ if(paid)hint.textContent=(paid==='digital-collection'?'Library Edition Collection':paid==='loyal-2-the-lie'?'Loyal 2 the Lie':paid==='a-song-she-wrote'?'A Song She Wrote':paid==='octobers-change'?'October’s Change':'When Love Was Enough')+(paid==='digital-collection'?' · Enter your checkout email to unlock all four novels.':' · Enter your checkout email to read online or download your EPUB.');
  function clearPending(){try{sessionStorage.removeItem(pending)}catch{}}
  try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
  window.addEventListener('hashchange',focusLogin);focusLogin();
- function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Digital editions':'Reader sign-in'}
+ function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Library Editions':'Reader sign-in'}
  out.onclick=()=>{clearTimeout(poll);list.replaceChildren();const t=session?.access_token;persist(null);clearPending();toggle(false);form.reset();mail.value='';code.value='';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
  function busy(value){submit.disabled=send.disabled=mail.readOnly=code.readOnly=value}
  send.onclick=async()=>{
@@ -73,7 +73,7 @@ async function init(){
  }else{
   const u=new URL(book.checkout);if(u.origin!=='https://buy.stripe.com')return;
   if(session.email)u.searchParams.set('locked_prefilled_email',session.email);
-  action.href=u.href;action.textContent='Buy digital edition · $'+(book.cents/100).toFixed(2)
+  action.href=u.href;action.textContent='Buy the Library Edition · $'+(book.cents/100).toFixed(2)
  }
  list.append(card)
  }
