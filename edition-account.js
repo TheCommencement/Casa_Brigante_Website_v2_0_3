@@ -64,7 +64,7 @@ async function init(){
    if(!card.isConnected||session?.user!==user)return;
    download.disabled=true;message.textContent='Preparing your EPUB…';
    try{
-    const {downloadBook}=await import('./casa-epub.js?v=4');
+    const {downloadBook}=await import('./casa-epub.js?v=5');
     await downloadBook(api,book.slug,()=>session?.user===user&&card.isConnected);
     message.textContent='Check your downloads for the EPUB. To read on Kindle, upload it using Send to Kindle.'
    }catch{message.textContent='Download failed. Refresh and try again.'}finally{download.disabled=false}
