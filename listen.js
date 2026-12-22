@@ -39,11 +39,11 @@ async function select(i){
  audio.src=root+'/storage/v1'+result.signedURL;
  audio.onloadedmetadata=()=>{if(ticket!==generation)return;const pos=state(track.id).seconds||0;if(pos>0&&pos<audio.duration-1)audio.currentTime=pos;audio.playbackRate=Number(speed.value);ready=true;save()};
  play.disabled=false;start();
- if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:'Aries Brigantè',album:'Casa Brigantè',artwork:[{src:new URL(art,location.href).href}]});
+ if('mediaSession' in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:'Aries Briganté',album:'Casa Briganté',artwork:[{src:new URL(art,location.href).href}]});
  }catch{if(ticket===generation)status.textContent='Recording unavailable. Select it again to retry.'}
 }
 tracks.forEach((t,i)=>{const b=document.createElement('button');const prefix=t.kind==='episode'?'S'+(t.season||1)+' · E'+(t.sequence_no||1):new Date(t.publish_at).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'America/New_York'});b.textContent=prefix+'   /   '+t.title;b.onclick=()=>select(i);items.append(b)});
-audio.onplaying=()=>{play.textContent='Pause';status.textContent='Aries Brigantè'};
+audio.onplaying=()=>{play.textContent='Pause';status.textContent='Aries Briganté'};
 audio.onpause=()=>{play.textContent='Play';save()};
 audio.onerror=()=>{status.textContent='Select the recording again to reconnect.'};
 audio.ontimeupdate=()=>{if(!ready||!Number.isFinite(audio.duration))return;seek.value=1000*audio.currentTime/audio.duration;$('.listen-controls output').textContent=time(audio.currentTime)+' / '+time(audio.duration);if(Date.now()-last>10000){last=Date.now();save()}};

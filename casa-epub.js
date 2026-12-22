@@ -27,9 +27,9 @@ function makeBook(rows,cover,slug,license){
  if(cover[0]!==255||cover[1]!==216)throw Error('Cover unavailable');
  if(!/^CB-[0-9A-F]{8}$/.test(license||''))throw Error('License unavailable');
  add('cover.jpg',cover);
- add('front.xhtml',page(title,'<img src="cover.jpg" alt="'+title+' by Aries Brigantè"/>'));
- add('title.xhtml',page(title,'<h1>'+title+'</h1><p>Aries Brigantè</p><p>TFG Publications</p>'));
- add('license.xhtml',page('Copyright','<h1>Copyright</h1><p>Copyright © Aries Brigantè. All rights reserved.</p><hr/><p>This Library Edition is licensed for the purchaser’s personal use. Unauthorized reproduction, redistribution, resale, or commercial distribution is prohibited.</p><p>Issued by Casa Brigantè.</p><p>Unique License ID: '+license+'</p>'));
+ add('front.xhtml',page(title,'<img src="cover.jpg" alt="'+title+' by Aries Briganté"/>'));
+ add('title.xhtml',page(title,'<h1>'+title+'</h1><p>Aries Briganté</p><p>TFG Publications</p>'));
+ add('license.xhtml',page('Copyright','<h1>Copyright</h1><p>Copyright © Aries Briganté. All rights reserved.</p><hr/><p>This Library Edition is licensed for the purchaser’s personal use. Unauthorized reproduction, redistribution, resale, or commercial distribution is prohibited.</p><p>Issued by Casa Briganté.</p><p>Unique License ID: '+license+'</p>'));
  const items=['front','title','license','nav'];
  let toc='';
  for(const row of rows){
@@ -38,7 +38,7 @@ function makeBook(rows,cover,slug,license){
   add(id+'.xhtml',page(name,'<h1>'+name+'</h1>'+row.paragraphs.map(p=>p==='___'?'<hr/>':'<p>'+esc(p)+'</p>').join('')))
  }
  add('nav.xhtml',page('Contents','<nav epub:type="toc"><h1>Contents</h1><ol>'+toc+'</ol></nav>'));
- add('book.opf','<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">https://thecasabrigante.com/book-'+slug+'.html</dc:identifier><dc:title>'+title+'</dc:title><dc:creator>Aries Brigantè</dc:creator><dc:language>en</dc:language><dc:publisher>TFG Publications</dc:publisher><dc:rights>Licensed for personal use. License ID '+license+'</dc:rights><meta property="dcterms:modified">2026-12-17T00:00:00Z</meta></metadata><manifest><item id="cover" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'+items.map(id=>'<item id="'+id+'" href="'+id+'.xhtml" media-type="application/xhtml+xml"'+(id==='nav'?' properties="nav"':'')+'/>').join('')+'</manifest><spine>'+items.map(id=>'<itemref idref="'+id+'"/>').join('')+'</spine></package>');
+ add('book.opf','<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">https://thecasabrigante.com/book-'+slug+'.html</dc:identifier><dc:title>'+title+'</dc:title><dc:creator>Aries Briganté</dc:creator><dc:language>en</dc:language><dc:publisher>TFG Publications</dc:publisher><dc:rights>Licensed for personal use. License ID '+license+'</dc:rights><meta property="dcterms:modified">2026-12-17T00:00:00Z</meta></metadata><manifest><item id="cover" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'+items.map(id=>'<item id="'+id+'" href="'+id+'.xhtml" media-type="application/xhtml+xml"'+(id==='nav'?' properties="nav"':'')+'/>').join('')+'</manifest><spine>'+items.map(id=>'<itemref idref="'+id+'"/>').join('')+'</spine></package>');
  const n=central.length/2;
  return new Blob([...parts,...central,header([0x06054b50,4],[0,4],[n,2],[n,2],[central.reduce((a,b)=>a+b.length,0),4],[offset,4],[0,2])],{type:'application/epub+zip'})
 }
