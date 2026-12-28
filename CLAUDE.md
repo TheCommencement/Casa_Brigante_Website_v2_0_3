@@ -703,3 +703,8 @@ The founder directs; Claude executes and flags options rather than deciding unil
 - 002 leggings renamed on site to Her Ambition Wears Silk (matches the set and the store). Aries wants a leggings redesign so the acronym is spelled out.
 - 006 white photos added (model front/back, flat front/back). 010 side photo replaced with a ghost back view.
 - Beanie spec kept: Printful's own description for the blank is a fisherman-style wide rib, 100% acrylic.
+
+
+## Dec 28, 2026: Plug & Play removed from the site (founder: "plug and play should be completely removed from the site")
+- Deleted plug-and-play.html and assets/images/casa-plug-play-living-room.jpg. No live page linked it; links stripped from _archive/music pages; README line removed. Earlier log entries above about Plug & Play are historical only.
+- Same day: HAWS featured row (015, 019, 014, 017), lead angles (014/015 back, 018 angled front), smoothed 005/006 back photos, homepage link from A Song She Wrote to HAWS 014. Printful 016 title em dash and wrong description still to fix (dashboard signed out).
