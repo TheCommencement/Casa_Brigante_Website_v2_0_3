@@ -708,3 +708,9 @@ The founder directs; Claude executes and flags options rather than deciding unil
 ## Dec 28, 2026: Plug & Play removed from the site (founder: "plug and play should be completely removed from the site")
 - Deleted plug-and-play.html and assets/images/casa-plug-play-living-room.jpg. No live page linked it; links stripped from _archive/music pages; README line removed. Earlier log entries above about Plug & Play are historical only.
 - Same day: HAWS featured row (015, 019, 014, 017), lead angles (014/015 back, 018 angled front), smoothed 005/006 back photos, homepage link from A Song She Wrote to HAWS 014. Printful 016 title em dash and wrong description still to fix (dashboard signed out).
+
+## HAWS storefront, 29 Dec 2026
+The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lead diptych pairs the forest track jacket (022) with the joggers (023). The active catalog is 23 designs and 26 Printful destinations, with 012 absent. Keep the verified jogger URL even though its slug contains 022.
+- Retain the rotating wordmark. Price cards link to the product articles by hash. Preserve the section and heading IDs for saved links, the unfiltered archive, and full detail markup for visitors without JavaScript.
+- New items need a card, gallery, product details with a direct purchase link for each color listing, and matching filter IDs, count and ItemList entry. Use supplier gallery photos without automatic masking. Keep the front artwork and garment colors accurate. Check all images, related links, sizes, prices and checkout targets on release.
+- Review visibility at 320 × 640 and 390 × 844. Support swipe, arrow controls and the readers.js zoom viewer. Keep the US delivery and Printful handoff visible. Preserve the privacy page commitment to no analytics.
