@@ -722,3 +722,10 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - 016 store: title now HAWS 016 | Hate Affection Worship Suffering | The Statement; description corrected to the actual HATE / AFFECTION / WORSHIP / SUFFERING front.
 - Numbering: the tracksuit keeps 022 (track jacket) and 023 (joggers). The oxblood sweater Hunger Answers Without Sound is renumbered 025 in Printful (still hidden, not on site). The overcoat History Always Wears Scars takes 026 if it is ever built. The developer handoff's 022/023 numbers are superseded.
 - 014 model photo checked: accurate. The real tee has a small chest wordmark on the front and the portrait on the back.
+
+## Dec 29, 2026 (late): HAWS 026 and 027 added (founder approved, emblem kept as designed)
+- 026 Her Aura Was Sacred, fitted long sleeve crop top (Printful all-over print recycled crop top 631, black ground), $52.99, 2XS to 2XL (profit $18.79 to $21.42). Store: haws-026-her-aura-was-sacred-fitted-crop-top.
+- 027 Her Allegiance Was Sworn, cropped hoodie (Bella + Canvas 7502, black, DTG front plus left sleeve), $59.99, S to 2XL (profit $18.23 to $20.23). Store: haws-027-her-allegiance-was-sworn-cropped-hoodie.
+- Art: bone (#D8C6A2) emblem, serif H (Cinzel) inside a five-point star and circle with XII, HAWS stacked down the left sleeve. Founder chose to keep the star emblem after a trademark-similarity flag (Houston Astros).
+- On-model sheet assets/images/haws-emblem-looks.svg built from the founder's concept board (shot0 crop top, shot1 hoodie). Filters, count (25 pieces) and ItemList updated. The overcoat moves to 028 if built.
+- A stray copy of 027 was pushed to the API store 19156365 by mistake (not public); delete it there when convenient.
