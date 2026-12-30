@@ -749,3 +749,7 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - 033 Hunt, Acquire, Win, Sustain (The Eclipse), Mustard: black half moon with craters and crosshair rule over HAWS / XII; back stacked line.
 - Site lead images are Printful product images (supplier-model frame). Filters: New arrivals, Tees. Count 31 pieces. Overcoat moves to 034 if built.
 - Illustrated tees from the same boards (statue, angel, serpent, skull, rose, storm, eyes, crown, vision) need the designer.
+
+## Dec 30, 2026: HAWS 029 campaign image sleeve fix
+- assets/images/haws-night-29.svg: the AI campaign image read "XI" on the sleeve. Erased (inpaint) and redrawn as XII in gold Cinzel Bold, sized to sit fully on the sleeve. Matches the real product (XII on left sleeve). Chest H left as is: the real print is a dark tonal charcoal, close to the mockup.
+- 036 campaign re-shoot pending: the image-generation wallet (Composio instant/BFL) is empty. Current 036 lead is a Printful model composited on the backdrop.
