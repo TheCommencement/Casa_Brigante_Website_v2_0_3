@@ -735,3 +735,7 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Design: black body, olive side panels, oxblood printed collar, twin gold stripes down both sleeves (two, not three, to tie to the XII tracksuit and avoid the Adidas three-stripe mark), gold compass H emblem with XII on chest and large on back, small compass star at left cuff, HAWS XII inside label. Printed, not embroidered; silver YKK zipper is fixed on this blank.
 - Site lead image uses the Printful product image in a supplier-model frame (no AI model shot, since the founder's board shows three stripes and a chest pocket the real jacket does not have). Count 26 pieces. Overcoat moves to 029 if built.
 - Only Black / Olive built. Black / Oxblood and Black / Bone from the board are possible later as separate listings.
+
+## Dec 29, 2026 (late night): HAWS 029 Hold Authority With Silence, crewneck (founder approved)
+- First crewneck on the site and first use of the horned H mark. Comfort Colors 1566 heavyweight garment-dyed crew in Pepper (no black offered on this blank), DTG front plus left sleeve. $56.99, S to 3XL (profit $16.45 to $20.45). Runs small; size note says size up. Store: haws-029-hold-authority-with-silence-crewneck.
+- Art: large tonal horned H (#22201E) with gold HAWS (Cinzel) across it, gold XII on the left sleeve. Lead image is Printful's own model mockup in a supplier-model frame. Count 27 pieces. Overcoat moves to 030 if built.
