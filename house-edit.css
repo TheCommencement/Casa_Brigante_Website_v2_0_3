@@ -16,16 +16,12 @@
 .house-campaign a:focus-visible,.house-campaign a:hover{outline:1px solid var(--gold-soft);outline-offset:-2px}
 .home-page .featured-major .cover-frame{padding:0;border:0;background:none}
 .home-page .cover-frame>a,.home-catalog .catalog-card>a:first-child,.house-books .cat-cover-link{
-  display:grid;place-items:center;aspect-ratio:1;isolation:isolate;overflow:hidden;position:relative;
-  background:#24180e url("assets/images/casa-still-life.webp") 0 0 /201% 201% no-repeat;
+  display:block;position:relative;max-width:100%;background:transparent;
 }
-:is(.home-catalog,.house-books) a[href="book-loyal-2-the-lie.html"]:first-child{background-position:100% 0}
-:is(.home-catalog,.house-books) a[href="book-when-love-was-enough.html"]:first-child{background-position:0 100%}
-:is(.home-catalog,.house-books) a[href="book-octobers-change.html"]:first-child{background-position:100% 100%}
+.home-page .cover-frame>a{width:min(100%,344px);margin-inline:auto}
 .home-page .featured-major .cover-frame>a img,.home-catalog .catalog-card>a:first-child img,.house-books .cat-cover-link img{
-  display:block;width:54%;max-width:none;height:auto;aspect-ratio:2/3;object-fit:contain;margin:0;
-  transform:rotate(-4deg);box-shadow:1px 2px 0 #c2ac89,2px 4px 0 #67543b,4px 9px 14px #000b,10px 16px 28px #0007;
-  border:1px solid #ac87574a;
+  display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;
+  border:1px solid #b48e514a;box-shadow:0 14px 30px #0009;
 }
 .house-books .cat-row{grid-template-columns:minmax(170px,26%) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem)}
 .house-books .cat-row:hover{padding-left:0}
@@ -34,7 +30,19 @@
 .books-hero .upcoming-cover:after{content:"Coming soon";position:absolute;bottom:0;inset-inline:0;color:#edd39a;text-align:center;background:#100e0bea;padding:.55em .1em;font:500 clamp(.52rem,1vw,.7rem)/1.35 var(--sans);letter-spacing:.1em;text-transform:uppercase}
 .cb-dawn{padding:clamp(2rem,4vw,4rem) 0 4rem}
 .cb-dawn .container h1{line-height:1.04;font-size:clamp(2.6rem,6vw,5rem);text-wrap:balance}
-.cb-dawn .cb-sun{margin:1.6rem auto 1.8rem}
+.cb-dawn .series-by{font:italic 400 clamp(1.25rem,2vw,1.65rem)/1.3 var(--serif-body);color:var(--gold-soft);margin:.7rem auto 2rem}
+.cb-dawn .moment-note{max-width:34rem;text-wrap:pretty}
+.cb-dawn .moments{display:grid;grid-template-columns:repeat(3,1fr);max-width:56rem;margin:2rem auto 0;border-block:1px solid var(--border);padding:1.4rem 0}
+.moments div{padding:0 1.2rem}
+.moments div+div{border-left:1px solid var(--border)}
+.moments dt{font:500 1.65rem/1.25 var(--serif-display);color:var(--gold-soft)}
+.moments dd{margin:.35rem 0 0;line-height:1.45;text-wrap:balance;color:var(--ivory-dim)}
+.cb-dawn .container .cb-form{padding-top:0;border:0}
+@media(max-width:660px){
+.cb-dawn .moments{grid-template-columns:1fr;gap:1rem}
+.moments div+div{border:0}
+.moments dd{margin-top:.1rem}
+}
 .cb-dawn .cb-form{margin:2rem auto 0;max-width:32rem;text-align:center;padding-top:1.5rem;border-top:1px solid var(--border)}
 .cb-dawn .cb-form label{display:block;text-align:left}
 .cb-dawn .cb-form .cb-note{margin:1rem auto 1.3rem;text-wrap:pretty}
@@ -60,7 +68,7 @@
 }
 @media(max-width:420px){
  .house-books .cat-row{grid-template-columns:1fr}
- .house-books .cat-cover-link{width:min(85%,285px);margin:auto}
+ .house-books .cat-cover-link{width:min(72%,228px);margin:auto}
  .house-books .cat-info{text-align:center}
  .house-books .cat-info h3{font-size:1.85rem}
 }
@@ -68,7 +76,7 @@
  .house-campaign a{transition:filter .4s ease}
  .house-campaign a:hover{filter:brightness(1.12)}
  .house-books .cat-cover-link img,.home-page .cover-frame>a img{transition:transform .4s ease}
- .house-books .cat-cover-link:hover img,.home-page .cover-frame>a:hover img,.home-catalog .catalog-card>a:first-child:hover img{transform:rotate(0) scale(1.04)}
+ .house-books .cat-cover-link:hover img,.home-page .cover-frame>a:hover img,.home-catalog .catalog-card>a:first-child:hover img{transform:translateY(-4px)}
 }
 
 .home-catalog .catalog-card p{color:#c6bcaa}
