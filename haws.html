@@ -228,6 +228,48 @@
 .shop .media:has(.photo-note) .tee-label{display:none}
 .shop .media:has(.photo-note) .drop-shot>img{max-height:24dvh}
 }
+
+/* HAWS evening campaign */
+@media(min-width:900px){.shop .styled-pairs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.page-haws .brand-intro{padding:clamp(1rem,2.1vw,2rem) 0 1.25rem}
+.page-haws .brand-intro .haws-wordmark{font-size:clamp(3rem,5.4vw,5.1rem);letter-spacing:.14em;padding-left:.14em;line-height:1}
+.page-haws .brand-intro .haws-meaning{font:400 .69rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.21em;margin:.45rem auto 0;color:var(--gold-soft)}
+.shop .campaign.evening{display:block;background:none}
+.look-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+.shop .look,.shop .tile .photo,.shop .styled-images a:first-child,.shop .styled-images:not(.set-pair) a{isolation:isolate;background:radial-gradient(ellipse at 55% 42%,#fffdf9 8%,#eee9df 66%,#d4c7b6);border:none}
+.shop .look{display:grid;place-items:center;overflow:hidden;position:relative;aspect-ratio: .72}
+.shop .look:focus-visible{outline:2px solid var(--gold-soft);outline-offset:-4px;z-index:1}
+.shop .look .still,.shop .tile .photo img,.shop .styled-images img{mix-blend-mode:multiply}
+.shop .look .still{width:96%;height:auto;object-fit:contain}
+.portrait{position:absolute;inset:0;background:url('assets/images/haws-evening-looks.svg') 15% 0% / auto 201% no-repeat}
+.look:nth-child(2) .portrait{background-position:89% 0}
+.look:nth-child(3) .portrait{background-position:11% 100%}
+.look:nth-child(4) .portrait{background-position:88% 100%}
+.studio .portrait{opacity:0}
+.look-tools,.look-switch{display:flex;align-items:center;gap:1.5rem}
+.look-tools{justify-content:space-between;padding:.65rem 0;border-bottom:1px solid var(--border)}
+.look-tools a,.look-tools button{display:inline-flex;align-items:center;background:none;border:0;padding:0;color:var(--gold-soft);min-height:44px;cursor:pointer;font:500 .68rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.look-tools button{color:var(--ivory-dim);position:relative}
+.look-tools button[aria-pressed=true]{color:var(--ivory);box-shadow:inset 0 -1px var(--gold-soft)}
+.look-switch[hidden]{display:none}
+.shop .service{border:0;padding:.9rem 0 .2rem}
+.shop #filters button{border:0;border-bottom:1px solid transparent;background:none;color:var(--ivory-dim);padding:.4rem .7rem}
+.shop #filters button[aria-pressed=true],.shop #filters button:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.shop .tile .photo span{background:#181510e8;color:#f6e3bc}
+@media(prefers-reduced-motion:no-preference){
+.portrait,.look .still{transition:opacity .5s ease,transform .85s cubic-bezier(.21,.6,.25,1)}
+.look:hover .portrait,.studio .look:hover .still{transform:scale(1.045)}
+}
+@media(max-width:760px){
+.look-grid{grid-template-columns:1fr 1fr;gap:2px}
+.shop .look{aspect-ratio:.92}
+.look-grid .look:nth-child(odd) .portrait{background-position-x:4%}
+.look-grid .look:nth-child(even) .portrait{background-position-x:96%}
+.look-tools,.look-switch{gap:.8rem}
+.look-tools button,.look-tools a{font-size:clamp(.53rem,2.4vw,.66rem);letter-spacing:.065em}
+.page-haws .brand-intro .haws-meaning{font-size:.6rem}
+.shop .service{font-size:.69rem}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "HAWS", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://thecasabrigante.com/haws.html#heavy-are-weary-saints", "name": "Heavy Are Weary Saints | Heavyweight Tee", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217695486b33e4d41373d__825"}, {"@type": "ListItem", "position": 2, "url": "https://thecasabrigante.com/haws.html#hearts-are-weapons-sometimes", "name": "Hearts Are Weapons Sometimes | Cropped Windbreaker", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217314066b32e3a5a45d4__825"}, {"@type": "ListItem", "position": 3, "url": "https://thecasabrigante.com/haws.html#high-above-whats-standard", "name": "High Above What’s Standard | Bomber Jacket", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217248266b32c9391ac74__825"}, {"@type": "ListItem", "position": 4, "url": "https://thecasabrigante.com/haws.html#hush-corduroy", "name": "Hush and Watch Stars | Vintage Corduroy Cap", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/211651386b23296ca7879__825"}, {"@type": "ListItem", "position": 5, "url": "https://thecasabrigante.com/haws.html#the-alchemy-of-her", "name": "Her Ambition Was Survival | Longline Sports Bra", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/211337016b221a59e0774__825"}, {"@type": "ListItem", "position": 6, "url": "https://thecasabrigante.com/haws.html#alchemy-leggings", "name": "Her Ambition Was Survival | High-Waisted Yoga Leggings", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205289696b227ee9bcd16__825"}, {"@type": "ListItem", "position": 7, "url": "https://thecasabrigante.com/haws.html#hustle-always-with-substance", "name": "Hustle Always With Substance | Premium Pullover Hoodie", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217350886b32f6d7e67bc__825"}, {"@type": "ListItem", "position": 8, "url": "https://thecasabrigante.com/haws.html#ambition-hoodie", "name": "Her Affection Was Suicide | Oversized Heavyweight Hoodie", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205264036b24c060237ff__825"}, {"@type": "ListItem", "position": 9, "url": "https://thecasabrigante.com/haws.html#hustle-always-with-substance-track-jacket", "name": "Hustle Always With Substance | Track Jacket", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217693536b33e38378282__825"}, {"@type": "ListItem", "position": 10, "url": "https://thecasabrigante.com/haws.html#hustle-always-with-substance-wide-leg-joggers", "name": "Hustle Always With Substance | Wide-Leg Joggers", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217693426b33e371951a5__825"}, {"@type": "ListItem", "position": 11, "url": "https://thecasabrigante.com/haws.html#outerwear", "name": "High Awareness, Wild Spirit | Heavyweight Letterman Jacket", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205355476b0f93e4a52e7__825"}, {"@type": "ListItem", "position": 12, "url": "https://thecasabrigante.com/haws.html#wild-souls", "name": "Heaven Answers Wild Souls | Baby Tee", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205294596b0f7c8126b8c__825"}, {"@type": "ListItem", "position": 13, "url": "https://thecasabrigante.com/haws.html#wild-souls-snapback", "name": "Heaven Answers Wild Souls | Embroidered Snapback", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205265776b0f6ce87da30__825"}, {"@type": "ListItem", "position": 14, "url": "https://thecasabrigante.com/haws.html#her-art-was-stolen", "name": "Her Art Was Stolen | Heavyweight Tee", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/206241316b12381c6dfda__825"}, {"@type": "ListItem", "position": 15, "url": "https://thecasabrigante.com/haws.html#her-ambition-was-savage", "name": "Her Ambition Was Savage | Heavyweight Long Sleeve", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/206402466b12e4b7bd1a4__825"}, {"@type": "ListItem", "position": 16, "url": "https://thecasabrigante.com/haws.html#her-ambition-was-savage-statement", "name": "Hate Affection Worship Suffering | Heavyweight Long Sleeve", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/207547986b22d70e73094__825"}, {"@type": "ListItem", "position": 17, "url": "https://thecasabrigante.com/haws.html#hidden-art-worn-symbolism", "name": "Hidden Art, Worn Symbolism | Weekender Duffle", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/217382006b3301622d837__825"}, {"@type": "ListItem", "position": 18, "url": "https://thecasabrigante.com/haws.html#sherpa", "name": "Hidden Archives Whisper Secrets | Relaxed Fit Sherpa Jacket", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205689876b10b2d3c3d1d__825"}, {"@type": "ListItem", "position": 19, "url": "https://thecasabrigante.com/haws.html#heaven-bomber", "name": "Heaven Ain’t Without Sin | Bomber Jacket", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/206152786b11fd8d843e9__825"}, {"@type": "ListItem", "position": 20, "url": "https://thecasabrigante.com/haws.html#arrival-hoodie", "name": "Her Arrival Wasn’t Silent | Cropped Hoodie", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205664256b10a966d6e3e__825"}, {"@type": "ListItem", "position": 21, "url": "https://thecasabrigante.com/haws.html#headwear", "name": "Heaven Above, Wolves Surround | Fisherman Beanie", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205505566b104f13b941c__825"}, {"@type": "ListItem", "position": 22, "url": "https://thecasabrigante.com/haws.html#the-higher-self", "name": "Healing Ain’t Weak Shit | Heavyweight Tee", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205252766b109a3fa47d8__825"}, {"@type": "ListItem", "position": 23, "url": "https://thecasabrigante.com/haws.html#sovereign", "name": "Haters Ain’t Worth Stress | Baby Tee", "image": "https://cdn.printful.me/t/quick-stores/variants/w339/205291686b24c07973a9c__825"}]}</script>
 </head>
@@ -268,23 +310,38 @@ M815 406 L823 429 L821 407 Z"/>
     <div class="container">
       <h1 class="haws-wordmark">HAWS</h1>
       <button type="button" class="haws-meaning" data-meanings='["High Above What&#39;s Standard", "High Art, Wild Souls", "Here Art Wears Souls", "Here Art Wears Skin", "Her Ambition Wears Silk", "Heaven Always Wins Sometimes", "Half Angel, Whole Savage", "Hustlers Always Win Somehow", "Hidden Ambitions Will Surface", "Heaven Always Watches Silently", "Hope Awakens Within Souls", "Hold Ambition Without Shame", "Honor Ain&#39;t Worth Selling", "Hardship Always Writes Stories", "Hate Ain&#39;t Worth Shit", "Heaven Ain&#39;t Without Sin", "Hell Always Welcomes Saints", "Hearts Are Weapons Sometimes", "Hiding A Whole Story", "Hidden Art, Wearable Statements", "Heritage, Attitude, Wear, Substance", "Hidden Art, Worn Symbolism", "Hustle, Art, Wisdom, Style", "Here Attitude Wears Style", "Here Art Walks Streets", "Here Authenticity Wears Symbols", "Hidden Art, Wild Spirits", "Here Ambition Wears Style", "Here Art Wears Substance", "Here Aesthetics Welcome Subversion", "Human Art, Wearable Stories", "Here Attitude Wears Silk", "Hidden Aesthetics, Worn Statements", "Here Art Wears Strength", "Heaven Awaits Worthy Souls", "History Always Writes Stories", "Hardships Are Worth Surviving", "Higher Ambitions Win Slowly", "Heart And Wisdom Speak", "Honor All Who Struggle", "Higher Awareness Within Self", "Heroes Are Written Somewhere", "Hustle Always With Substance", "History And Wisdom Survive", "Happiness Ain&#39;t Worth Sacrificing", "Higher Aspirations, Wider Skies", "Heartaches Are Worth Something", "Hope Arrives Without Sound", "Heaven Answers When Sought", "Have A Wonderful Story", "Humanity Awakens With Strength", "High Above What’s Standard", "Higher Altitudes Welcome Strivers", "Hustle And Win Strategically", "Hands Are Worth Something", "Hope And Will Survive", "Honor And Wisdom Stand", "Heaven Awaits Without Shame", "History Awakens With Stories", "Higher Awareness Wins Slowly", "Hearts Are Worth Saving", "Heaven And Wisdom Speak", "Honor Always Wins Somewhere", "Heavy Ambition Wins Slowly", "Hustle Always With Standards", "Hustle Ain&#39;t Without Sacrifice", "Hell And Worldly Splendor", "Handle Authority With Style", "Hush And Watch Stars", "How A Woman Survives", "Hunger Always Wants Something", "Heels And Wild Spirits", "Humans Are Weird Sometimes", "Heaven And Whiskey Stories", "Hypnotic And Without Shame", "Highways Are Worth Seeing", "Her Aura Writes Stories", "Happiness Ain&#39;t Worth Settling", "Heaven Above, Wolves Surround", "Hell Awaits Weak Souls"]' title="Show another meaning" aria-label="HAWS: High Above What’s Standard. Select for another meaning."><span class="haws-meaning-text" aria-live="polite">High Above What’s Standard</span></button>
-      <p class="haws-meaning-note"><span class="note-touch">Tap for another truth.</span><span class="note-pointer">Click for another truth.</span></p><p class="haws-manifesto">Clothing as a language of contradiction. Every piece carries a different meaning; none needs permission to exist.</p><a class="browse" href="#collection">Shop all 23 pieces ↓</a>
+      
     </div>
   </section>
 <div class="container shop">
-<section class="campaign" aria-labelledby="campaign-title">
-  <div class="campaign-copy">
-    <p class="kicker">The current edit &nbsp; / &nbsp; 022 + 023</p>
-    <h2 id="campaign-title">Hustle Always<br><em>With Substance</em></h2>
-    <p>Forest green. Twin copper stripes. The XII across your back.</p>
-    <div class="pair"><a href="#hustle-always-with-substance-track-jacket"><span>022 &nbsp; Track Jacket</span><span>$109.99 ↗</span></a><a href="#hustle-always-with-substance-wide-leg-joggers"><span>023 &nbsp; Wide-Leg Joggers</span><span>$74.99 ↗</span></a></div>
-    <small>$184.98 together · Sold separately, before tax and shipping</small>
-  </div>
-  <div class="campaign-art">
-    <a href="#hustle-always-with-substance-track-jacket"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/217693536b33e38378282__825" fetchpriority="high" alt="See the track jacket with its copper XII back print"></a>
-    <a href="#hustle-always-with-substance-wide-leg-joggers"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/217693426b33e371951a5__825" fetchpriority="high" alt="See the matching wide-leg joggers with copper stripes"></a>
-  </div>
+<section class="campaign evening" aria-label="Featured HAWS looks">
+<div class="look-grid"><a class="look" href="#hustle-always-with-substance-track-jacket" aria-label="Shop HAWS 022 Track Jacket"><img class="still" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/217693536b33e3833994f__825" alt=""><span class="portrait"></span></a>
+<a class="look" href="#high-above-whats-standard" aria-label="Shop HAWS 018 Bomber Jacket"><img class="still" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/217248266b32c9391ac74__825" alt=""><span class="portrait"></span></a>
+<a class="look" href="#hearts-are-weapons-sometimes" aria-label="Shop HAWS 019 Cropped Windbreaker"><img class="still" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/217314066b32e3a5a45d4__825" alt=""><span class="portrait"></span></a>
+<a class="look" href="#heavy-are-weary-saints" aria-label="Shop HAWS 024 Heavyweight Tee"><img class="still" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/217695486b33e4d41373d__825" alt=""><span class="portrait"></span></a></div>
+<div class="look-tools">
+<div class="look-switch" role="group" aria-label="Featured photo style" hidden>
+<button type="button" aria-pressed="true">On model</button>
+<button type="button" aria-pressed="false">Product only</button>
+</div>
+<a href="#collection">Shop all 23 pieces ↓</a>
+</div>
 </section>
+<script>
+(()=>{
+ const edit=document.querySelector('.evening'), group=edit.querySelector('.look-switch');
+ const modes=group.querySelectorAll('button');
+ const select=idx=>{
+   edit.classList.toggle('studio',idx===1);
+   modes.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===idx)));
+ };
+ modes.forEach((b,i)=>b.onclick=()=>select(i));
+ group.hidden=false;
+ const sheet=new Image();
+ sheet.onerror=()=>{select(1);group.hidden=true};
+ sheet.src='assets/images/haws-evening-looks.svg';
+})();
+</script>
 <div class="service"><span>Made to order · US delivery · Checkout on Printful</span><a href="#haws-buying-guide">Sizing &amp; order help ↓</a></div>
 <section id="collection" aria-labelledby="edit-title">
 <div class="catalog-head"><h2 id="edit-title">The collection</h2><span role="status" id="result-count">23 pieces</span></div>
@@ -382,7 +439,10 @@ M815 406 L823 429 L821 407 Z"/>
  <span class="card-title">Haters Ain&rsquo;t Worth Stress</span><span class="card-type">Baby Tee</span><span class="card-price">From $38.99</span>
 </a></div><section class="styled-edit" aria-labelledby="styled-edit-title">
 <h3 id="styled-edit-title">Wear them together</h3>
-<div class="styled-pairs">
+<div class="styled-pairs"><div class="styled-pair"><div class="styled-images">
+    <a href="#hustle-always-with-substance-track-jacket"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/217693536b33e38378282__825" loading="lazy" alt="See the track jacket with its copper XII back print"></a>
+    <a href="#hustle-always-with-substance-wide-leg-joggers"><img src="https://cdn.printful.me/t/quick-stores/variants/w339/217693426b33e371951a5__825" loading="lazy" alt="See the matching wide-leg joggers with copper stripes"></a>
+  </div><h4>Hustle Always With Substance</h4><p><a href="#hustle-always-with-substance-track-jacket">022 · Track jacket</a> <span aria-hidden="true">/</span> <a href="#hustle-always-with-substance-wide-leg-joggers">023 · Wide-leg joggers</a></p><p class="styled-price">$184.98 together · Sold separately</p></div>
 <div class="styled-pair"><div class="styled-images set-pair"><a href="#the-alchemy-of-her"><img loading="lazy" width="1200" height="800" src="assets/images/haws-survival-editorial.jpg" alt="Her Ambition Was Survival on the model, front and back"></a><a href="#alchemy-leggings" aria-label="View matching leggings"></a></div><h4>Her Ambition Was Survival</h4><p><a href="#the-alchemy-of-her">001 · Sports bra</a> <span aria-hidden="true">/</span> <a href="#alchemy-leggings">002 · Leggings</a></p><p class="styled-price">From $90.11 together · Sold separately</p></div>
 <div class="styled-pair"><div class="styled-images"><a href="#high-above-whats-standard"><img loading="lazy" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/217248266b32c9391ac74__825" alt="HAWS 018 black bomber"></a><a href="#hush-corduroy"><img loading="lazy" width="825" height="825" src="https://cdn.printful.me/t/quick-stores/variants/w339/211651386b23296ca7879__825" alt="HAWS 017 black corduroy cap"></a></div><h4>After dark</h4><p><a href="#high-above-whats-standard">018 · Bomber</a> <span aria-hidden="true">/</span> <a href="#hush-corduroy">017 · Cap</a></p><p class="styled-price">$129.98 together · Sold separately</p></div>
 </div><p class="styled-terms">Prices before taxes and shipping.</p>
