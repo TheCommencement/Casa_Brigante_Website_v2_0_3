@@ -753,3 +753,8 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 ## Dec 30, 2026: HAWS 029 campaign image sleeve fix
 - assets/images/haws-night-29.svg: the AI campaign image read "XI" on the sleeve. Erased (inpaint) and redrawn as XII in gold Cinzel Bold, sized to sit fully on the sleeve. Matches the real product (XII on left sleeve). Chest H left as is: the real print is a dark tonal charcoal, close to the mockup.
 - 036 campaign re-shoot pending: the image-generation wallet (Composio instant/BFL) is empty. Current 036 lead is a Printful model composited on the backdrop.
+
+## Dec 30, 2026: HAWS 036 held off the site (founder request) pending new campaign image
+- Removed the 036 tile and article from haws.html, removed 36 from every filter, count 33 to 32 pieces, 036 removed from the ItemList.
+- haws-036.html kept but marked noindex and no longer linked. The Printful listing is untouched.
+- Exact removed HTML and restore steps: _hold/haws-036-blocks.html. The 036-specific CSS in haws.html was left in place (harmless).
