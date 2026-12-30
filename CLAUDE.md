@@ -741,3 +741,11 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Art: large tonal horned H (#22201E) with gold HAWS (Cinzel) across it, gold XII on the left sleeve. Lead image is Printful's own model mockup in a supplier-model frame. Count 27 pieces. Overcoat moves to 030 if built.
 
 ## Dec 30, 2026: homepage featured book is now October's Change (founder request), replacing A Song She Wrote. Wear-the-story link now points to HAWS 010 Her Arrival Wasn't Silent.
+
+## Dec 30, 2026: HAWS 031 to 033, three type-and-geometry tees (founder approved: "whatever is doable by you")
+- All on Comfort Colors 1717 garment-dyed heavyweight tee, front + back DTG, $42.99, S to 4XL (profit $15.44 to $21.44).
+- 031 Hours Align, Worlds Shift (The Phases), Black: HAWS over a column of moon phases, XII; back stacked line on a rule.
+- 032 Horizons Are Without Shores (The Eternity), Black: bone compass star (from the 028 bomber) with HAWS through it on a gold line; back stacked line on a gold rule.
+- 033 Hunt, Acquire, Win, Sustain (The Eclipse), Mustard: black half moon with craters and crosshair rule over HAWS / XII; back stacked line.
+- Site lead images are Printful product images (supplier-model frame). Filters: New arrivals, Tees. Count 31 pieces. Overcoat moves to 034 if built.
+- Illustrated tees from the same boards (statue, angel, serpent, skull, rose, storm, eyes, crown, vision) need the designer.
