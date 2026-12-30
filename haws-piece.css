@@ -1,0 +1,308 @@
+
+/* HAWS collection, scoped to this storefront */
+.shop [hidden]{display:none!important}
+.brand-intro{padding:2rem 0 1.6rem;text-align:center}
+.brand-intro .haws-wordmark{font-size:clamp(3rem,5vw,4.8rem);margin:0 auto}
+.brand-intro .haws-wordmark:after{display:none}
+.brand-intro .haws-meaning{margin:.22rem auto;font-size:clamp(1.25rem,2vw,1.62rem);line-height:1.16}
+.brand-intro .haws-meaning-note{margin:0 auto;color:var(--ivory-dim)}
+.shop a{text-decoration:none}
+.shop a:focus-visible,.shop button:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px}
+.shop .campaign{display:grid;grid-template-columns:44% 56%;background:linear-gradient(120deg,#163429,#0b211a 48%,#0d1814);align-items:stretch}
+.campaign-copy{align-self:center;padding:clamp(1.4rem,3.4vw,3.6rem)}
+.shop h2{font:500 clamp(2.3rem,4.6vw,4.4rem)/.99 var(--serif-display);letter-spacing:-.035em;color:var(--ivory);margin:0}
+.campaign-copy em{font-weight:400}
+.campaign-copy p{margin:1rem 0;color:var(--ivory-dim);line-height:1.35;font-size:1.09rem}
+.campaign-copy .kicker,.related small{display:block;font:500 .66rem/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);margin:0 0 1.1rem}
+.campaign-art{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.campaign-art a{overflow:hidden;position:relative;background:#f2f0ec;min-height:100%}
+.campaign-art img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center}
+.pair{border-bottom:1px solid #ffffff42;margin-top:1.65rem}
+.pair a,.service,.catalog-head,.photo span,.card-type,.card-price,.terms,.back,.shop-controls{font:400 .82rem/1.5 var(--sans)}
+.pair a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px solid #ffffff42;min-height:46px;color:var(--ivory)}
+.pair a span:last-child{white-space:nowrap;color:var(--gold-soft)}
+.pair a:hover,.shop a:hover .card-title,.shop .related:hover{color:var(--gold-soft)}
+.campaign-copy small{display:block;color:var(--ivory-dim);font:400 .73rem/1.55 var(--sans);margin-top:.85rem}
+.service,.catalog-head{display:flex;align-items:center;justify-content:space-between;color:var(--ivory-dim);gap:.55rem;flex-wrap:wrap}
+.service{padding:1rem 0;border-bottom:1px solid var(--border);font-size:.76rem}
+.service a,.back,.terms a,.shop .drop-desc a{color:var(--gold-soft);text-decoration:underline;text-underline-offset:.22em}
+#collection,.shop .drop-piece{scroll-margin-top:105px}
+.catalog-head{margin:2.3rem 0 1.25rem}
+.catalog-head h2{font-size:clamp(2rem,3.6vw,3.2rem)}
+#filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1.4rem}
+#filters button,.shop-controls button{background:none;color:var(--ivory);border:1px solid #514b40;cursor:pointer;font:500 .76rem var(--sans);min-height:40px;padding:.55rem 1rem;border-radius:0}
+#filters button[aria-pressed=true],#filters button:hover,.shop-controls button:hover{background:var(--ivory);border-color:var(--ivory);color:var(--onyx)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem 1.1rem}
+.tile{display:flex;flex-direction:column;gap:.36rem;color:var(--ivory)}
+.photo{display:grid;place-items:center;position:relative;background:#f6f4f0;aspect-ratio:4/5;overflow:hidden;margin-bottom:.5rem}
+.photo img{width:100%;height:auto}
+.photo span{position:absolute;top:.6rem;left:.65rem;font-size:.66rem;letter-spacing:.12em;color:#342e24;background:#f6f4f0eb;padding:.15rem .3rem}
+.card-title{font:500 clamp(1.25rem,1.75vw,1.62rem)/1.07 var(--serif-display)}
+.card-type{font-size:.76rem;color:var(--ivory-dim)}
+.card-price{color:var(--gold-soft);margin-top:auto}
+.shop .drop-piece{grid-template-columns:1.1fr 1fr;gap:1.25rem 5%;padding:1.4rem 0 2rem;outline:none}
+.shop .back{grid-column:1/-1;justify-self:start;padding:.4rem 0}
+.shop .media{min-width:0;position:sticky;top:104px}
+.shop .media .drop-gallery{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0;padding:0}
+.shop .media .drop-shot{flex:0 0 100%;scroll-snap-align:start;min-width:0;position:relative}
+.shop .drop-shot img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;height:auto}
+.shop .media .drop-shot img{height:min(54dvh,550px)}
+.shop .tee-label{display:block;margin:0;padding:.55rem;font:400 .76rem/1.3 var(--sans);letter-spacing:.04em;color:var(--ivory-dim)}
+.shop-controls{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:.48rem}
+.shop-controls button{font-size:1.1rem;min-width:44px}
+.shop .drop-detail{position:static;text-align:left;min-width:0}
+.shop .drop-detail .drop-name{font-size:clamp(2rem,3.5vw,3.2rem);margin:.45rem 0;line-height:1.04}
+.shop .drop-garment{margin:.55rem 0;line-height:1.55;letter-spacing:.1em}
+.shop .drop-detail .pp-price{margin:0 0 .8rem;font-size:1.33rem;color:var(--gold-soft)}
+.purchase{display:flex;flex-wrap:wrap;gap:.6rem}
+.shop .purchase a{flex:1;padding:.65rem .55rem;min-width:min(100%,145px);background:var(--gold-soft);color:var(--onyx);justify-content:center}
+.shop .purchase a:hover{background:var(--ivory)}
+.shop .purchase .btn-sub{color:#322819;letter-spacing:.025em}
+.terms{color:var(--ivory-dim);margin:.65rem 0 1.25rem;font-size:.75rem}
+.shop .drop-desc,.shop .drop-specs{max-width:none}
+.shop .drop-specs dt{color:var(--ivory-dim)}
+.shop .related{display:flex;align-items:center;gap:1rem;margin-top:1.3rem;color:var(--ivory);line-height:1.3}
+.shop .related small{margin:0 0 .35rem}
+.shop .related img{background:white;width:78px;height:78px;object-fit:contain}
+@media(max-width:960px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.campaign-art{grid-template-columns:1fr}.campaign-art a+a{display:none}.shop .campaign{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+ .brand-intro{padding:1.15rem 0}
+ .brand-intro .haws-wordmark{font-size:2.65rem}
+ .shop .campaign{display:flex;flex-direction:column}
+ .campaign-art{order:-1;height:clamp(190px,59vw,315px);grid-template-columns:1fr 1fr}
+ .campaign-art a+a{display:block}
+ .campaign-copy{width:100%;padding:1.2rem}
+ .campaign-copy .kicker{font-size:.6rem;margin-bottom:.55rem}
+ .campaign-copy p{font-size:1rem;margin:.65rem 0}
+ .pair{margin-top:.9rem}
+ .pair a{font-size:.74rem}
+ .service{font-size:.7rem}
+ .catalog-head{margin:1.6rem 0 1rem}
+ #filters button{padding:.55rem .68rem;font-size:.72rem}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem .75rem}
+ .photo span{top:.24rem;left:.24rem;font-size:.57rem}
+ .card-type{font-size:.72rem}
+ .shop .drop-piece{display:block;padding:.45rem 0 1.4rem;scroll-margin-top:76px}
+ .shop .back{display:inline-block;margin-bottom:.5rem}
+ .shop .media{position:static;margin-bottom:.8rem}
+ .shop .media .drop-shot img{height:min(33dvh,83vw)}
+ .shop .media .tee-label{display:none}
+ .shop .drop-detail .drop-name{font-size:1.8rem}
+ .shop .drop-garment{font-size:.66rem}
+ .shop .drop-detail .pp-price{font-size:1.12rem;margin:0 0 .6rem}
+ .shop .drop-specs div{grid-template-columns:4.8rem 1fr}
+ .shop .purchase .btn-main{font-size:.68rem;letter-spacing:.05em}
+ .shop .cb-view-bar button{padding:.35rem .4rem;min-width:34px}
+}
+@media(prefers-reduced-motion:no-preference){.photo img,.campaign-art img{transition:transform .5s ease}.tile:hover img,.campaign-art a:hover img{transform:scale(1.035)}}
+.shop .drop-piece,#collection{scroll-margin-top:0}
+#haws-buying-guide{scroll-margin-top:0!important}
+.shop .photo{border:1px solid #e0dcd2}
+.shop .photo img{object-fit:contain}
+@media(max-width:700px){
+ html{scroll-padding-top:76px}
+ .shop .campaign-art{flex:none;width:100%}
+ .shop .campaign-copy{align-self:stretch}
+ .shop .campaign-copy h2{font-size:clamp(2rem,9vw,2.65rem)}
+}
+.shop .photo{aspect-ratio:1/1.12;background:white}
+.shop .photo span{background:#141411;color:#f2deaf;padding:.24rem .48rem}
+.shop .campaign-art a{background:white}
+.brand-intro .browse{font:500 .67rem/1.5 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--ivory);display:inline-block;padding:.6rem .75rem 0}
+.shop .media .drop-shot img{object-position:center}
+.shop .tile{scroll-margin-top:1rem}
+.shop .related{flex-wrap:wrap}
+.shop .related span{flex:1}
+@media(max-width:700px){.shop .photo span{font-size:.57rem;padding:.16rem .32rem}.shop .campaign-copy{padding:1rem}}
+@media(max-width:700px) and (max-height:700px){
+ .shop .media .drop-shot img{height:26dvh}
+ .shop .media{margin-bottom:.42rem}
+ .shop .product-price-note{margin:.24rem 0;font-size:.85rem}
+ .shop .drop-detail .drop-name{font-size:1.58rem}
+ .shop .back{margin-bottom:.12rem}
+}
+.shop .media .drop-gallery::-webkit-scrollbar{display:none}
+.shop .shop-controls{margin:.18rem 0}
+.shop .shop-controls button{border-color:transparent;color:var(--gold-soft);font-size:1.35rem}
+.shop .shop-controls button:hover{color:var(--onyx)}
+.shop .drop-piece{scroll-margin-top:-20px}
+@media(max-width:700px){.shop .drop-piece{scroll-margin-top:0}}
+
+/* Her Ambition Was Survival: original campaign crops with print references */
+.shop .drop-shot:has(.campaign-frame){background:#171411;container-type:inline-size}.shop .media .campaign-frame.survival-bra-crop{max-height:80cqw}
+.shop .campaign-frame{position:relative;overflow:hidden;margin:auto;background:#806b58;aspect-ratio:var(--ratio);height:min(54dvh,550px);max-width:100%;width:auto}
+.shop .campaign-frame img,.shop .photo.look img{position:absolute;max-width:none;height:auto;aspect-ratio:3/2;object-fit:contain;top:var(--top);left:var(--left);width:var(--wide)}
+.survival-bra-crop{--ratio:5/4;--top:-38%;--left:-48%;--wide:380%}
+.survival-bra-crop-back{--left:-240%}
+.survival-bra-crop-detail{--wide:530%;--left:-91%;--top:-87%}
+.survival-bra-crop-back-detail{--wide:530%;--left:-352%;--top:-94%}
+.survival-editorial-crop{--ratio:4/5;--top:-49%;--left:-19%;--wide:270%}
+.survival-editorial-crop-back{--left:-153%}
+.survival-full{--ratio:3/4;--top:0%;--left:0%;--wide:200%}
+.survival-full-back{--left:-100%}
+.shop .cb-view .campaign-frame{height:auto;width:100%}
+.shop .photo.look{background:#806b58;--wide:310%;--top:-7%;--left:-28%}
+.shop .photo.look.legs{--wide:267%;--left:-153%;--top:-51%}
+.shop .card-colors{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;color:#d5ccba;font:400 .72rem/1.5 var(--sans)}
+.shop .swatch{background:var(--tone);width:.85rem;height:.85rem;border:1px solid #ffffff69;border-radius:50%}
+.shop .image-options{display:flex;gap:.45rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:.5rem auto}
+.shop .image-options button{display:flex;align-items:center;gap:.42rem;padding:4px 9px 4px 4px;border:1px solid #544b3a;background:none;color:var(--ivory);font:400 .78rem var(--sans);cursor:pointer}
+.shop .image-options button[aria-pressed=true]{border-color:var(--gold-soft);color:var(--gold-soft)}
+.image-options img{height:34px;width:34px;object-fit:contain;background:white}
+.shop .photo-note{font:400 .75rem/1.45 var(--sans);color:var(--ivory-dim);margin:.45rem 0;text-align:center}
+.shop .photo-note button{font:inherit;text-decoration:underline;color:var(--gold-soft);cursor:pointer;background:none;border:0;padding:.25rem}
+@media(max-width:700px){.shop .media .campaign-frame{height:33dvh;max-height:83vw}.shop .media:has(.image-options) .drop-shot img{height:29dvh}.shop .media:has(.photo-note) .campaign-frame{height:29dvh}}
+@media(max-width:700px) and (max-height:700px){.shop .media:has(.image-options) .drop-shot img,.shop .media:has(.photo-note) .campaign-frame{height:21dvh}}
+
+/* HAWS editorial refinement: supplier imagery first, consistent framing, compact styling edit */
+.brand-intro .haws-manifesto{max-width:37rem;margin:.65rem auto .1rem;padding:0 1rem;color:var(--ivory-dim);font:400 1rem/1.45 var(--serif-display)}
+.shop .photo img{width:100%;height:100%;object-fit:contain;display:block}
+.shop .media .campaign-frame img{height:auto;max-height:none;aspect-ratio:3/2;object-fit:contain}
+.shop .media .drop-shot:has(.campaign-frame) .tee-label{display:block}
+.shop .styled-edit{border-top:1px solid var(--border);margin:3rem 0 1.5rem;padding-top:1.5rem}
+.shop .styled-edit h3{font:500 clamp(1.7rem,3vw,2.4rem)/1.1 var(--serif-display);margin:0 0 1.2rem;color:var(--ivory)}
+.shop .styled-pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.shop .styled-images{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.shop .styled-images a{display:block;aspect-ratio:1;background:#fff;overflow:hidden}
+.shop .styled-images img{width:100%;height:100%;object-fit:contain;display:block}
+.shop .styled-pair h4{font:500 1.5rem/1.1 var(--serif-display);margin:.7rem 0 .4rem;color:var(--ivory)}
+.shop .styled-pair p,.shop .styled-terms{font:400 .78rem/1.6 var(--sans);color:var(--ivory-dim);margin:.2rem 0}
+.shop .styled-pair a{color:var(--ivory);text-underline-offset:.2em}
+.shop .styled-pair a:hover{text-decoration:underline;color:var(--gold-soft)}
+.shop .styled-pair .styled-price{color:var(--gold-soft)}
+.shop .styled-terms{margin-top:1rem}
+@media(max-width:700px){
+ .brand-intro .haws-manifesto{font-size:.95rem}
+ .shop .styled-pairs{grid-template-columns:1fr;gap:1.25rem}
+ .shop .styled-edit{margin-top:2rem}
+ .shop .media .drop-shot img{height:clamp(180px,37dvh,330px)}
+ .shop .media .campaign-frame img{height:auto}
+ .shop .media .tee-label{display:block;font-size:.67rem;padding:.35rem}
+ .shop .shop-controls button{min-height:44px}
+}
+@media(max-width:700px) and (max-height:700px){.shop .media .drop-shot img{height:clamp(150px,30dvh,230px)}.shop .media .campaign-frame img{height:auto}}
+
+
+/* Crop the original campaign at garment scale, with a white studio surround. */
+.shop .photo.set-model,.shop .related .set-model,.shop .campaign-frame,.shop .drop-shot:has(.campaign-frame){background:white}
+.shop img[src$="haws-survival-editorial.jpg"]{clip-path:url(#survival-studio)}
+.shop .set-model{position:relative;overflow:hidden;display:block;--wide:500%;--left:-73%;--top:-37%}
+.shop .set-model.rear{--wide:408%;--left:-260%;--top:-74%}
+.shop .related .set-model{flex:0 0 72px;height:81px}
+.shop .set-model.set-model img,.shop .media .drop-shot .campaign-frame img,.shop .cb-view .campaign-frame img{position:absolute;inset:auto;top:var(--top);left:var(--left);width:var(--wide);max-width:none;height:auto;max-height:none;aspect-ratio:3/2;transform:none}
+.shop .studio-bra{--ratio:1/1;--wide:520%;--left:-78%;--top:-43%}
+.shop .studio-legs{--ratio:4/5;--wide:418%;--left:-53%;--top:-71%}
+.shop .media .studio-lead .campaign-frame{max-height:100cqw}
+.shop .media .studio-lead .studio-legs{max-height:125cqw}
+.shop .cb-view .campaign-frame{max-width:65vh}
+.shop .styled-images.set-pair{display:block;position:relative}
+.shop .styled-images.set-pair a{aspect-ratio:3/2}
+.shop .styled-images.set-pair a+a{position:absolute;inset:0 0 0 50%;background:transparent;aspect-ratio:auto}
+@media(max-width:700px){.shop .media .original-set img{max-height:30dvh}}
+@media(max-width:700px) and (max-height:700px){.shop .media .original-set img{max-height:22dvh}}
+.shop .media .drop-shot:has(.campaign-frame) .tee-label{color:#55493b;background:white}
+@media(max-width:700px) and (max-height:700px){
+.shop .media:has(.photo-note) .tee-label{display:none}
+.shop .media:has(.photo-note) .drop-shot>img{max-height:24dvh}
+}
+
+/* HAWS evening campaign */
+@media(min-width:900px){.shop .styled-pairs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.page-haws .brand-intro{padding:clamp(1rem,2.1vw,2rem) 0 1.25rem}
+.page-haws .brand-intro .haws-wordmark{font-size:clamp(3rem,5.4vw,5.1rem);letter-spacing:.14em;padding-left:.14em;line-height:1}
+.page-haws .brand-intro .haws-meaning{font:400 .69rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:.21em;margin:.45rem auto 0;color:var(--gold-soft)}
+.shop .campaign.evening{display:block;background:none}
+.look-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+.shop .look,.shop .tile .photo,.shop .styled-images a:first-child,.shop .styled-images:not(.set-pair) a{isolation:isolate;background:radial-gradient(ellipse at 55% 42%,#fffdf9 8%,#eee9df 66%,#d4c7b6);border:none}
+.shop .look{display:grid;place-items:center;overflow:hidden;position:relative;aspect-ratio: .72}
+.shop .look:focus-visible{outline:2px solid var(--gold-soft);outline-offset:-4px;z-index:1}
+.shop .look .still,.shop .tile .photo img,.shop .styled-images img{mix-blend-mode:multiply}
+.shop .look .still{width:96%;height:auto;object-fit:contain}
+.portrait{position:absolute;inset:0;background:url('assets/images/haws-evening-looks.svg') 15% 0% / auto 201% no-repeat}
+.look:nth-child(2) .portrait{background-position:89% 0}
+.look:nth-child(3) .portrait{background-position:11% 100%}
+.look:nth-child(4) .portrait{background-position:88% 100%}
+.studio .portrait{opacity:0}
+.look-tools,.look-switch{display:flex;align-items:center;gap:1.5rem}
+.look-tools{justify-content:space-between;padding:.65rem 0;border-bottom:1px solid var(--border)}
+.look-tools a,.look-tools button{display:inline-flex;align-items:center;background:none;border:0;padding:0;color:var(--gold-soft);min-height:44px;cursor:pointer;font:500 .68rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.look-tools button{color:var(--ivory-dim);position:relative}
+.look-tools button[aria-pressed=true]{color:var(--ivory);box-shadow:inset 0 -1px var(--gold-soft)}
+.look-switch[hidden]{display:none}
+.shop .service{border:0;padding:.9rem 0 .2rem}
+.shop #filters button{border:0;border-bottom:1px solid transparent;background:none;color:var(--ivory-dim);padding:.4rem .7rem}
+.shop #filters button[aria-pressed=true],.shop #filters button:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.shop .tile .photo span{background:#181510e8;color:#f6e3bc}
+@media(prefers-reduced-motion:no-preference){
+.portrait,.look .still{transition:opacity .5s ease,transform .85s cubic-bezier(.21,.6,.25,1)}
+.look:hover .portrait,.studio .look:hover .still{transform:scale(1.045)}
+}
+@media(max-width:760px){
+.look-grid{grid-template-columns:1fr 1fr;gap:2px}
+.shop .look{aspect-ratio:.92}
+.look-grid .look:nth-child(odd) .portrait{background-position-x:4%}
+.look-grid .look:nth-child(even) .portrait{background-position-x:96%}
+.look-tools,.look-switch{gap:.8rem}
+.look-tools button,.look-tools a{font-size:clamp(.53rem,2.4vw,.66rem);letter-spacing:.065em}
+.page-haws .brand-intro .haws-meaning{font-size:.6rem}
+.shop .service{font-size:.69rem}
+}
+
+/* Campaign photographs share a square sheet. Only one cell is visible per frame. */
+.shop .frame,.shop .photo .frame{display:block;position:relative;inset:auto;aspect-ratio:1;overflow:hidden;padding:0;margin:auto;background:#211913;isolation:isolate}
+.shop .frame.shot0 img,.shop .frame.shot1 img,.shop .frame.shot2 img,.shop .frame.shot3 img{display:block;position:absolute;width:202%;height:202%;max-width:none;max-height:none;mix-blend-mode:normal;object-fit:fill;left:-.5%;top:-.5%;transform:none;background:none}
+.shop .frame:is(.shot1,.shot3) img{left:-101.5%}
+.shop .frame:is(.shot2,.shot3) img{top:-101.5%}
+.shop .tile .photo .frame{position:absolute;top:0;left:50%;height:100%;width:auto;transform:translateX(-50%);transition:opacity .35s ease}
+.shop .tile .photo>span:last-child{z-index:2}
+.shop .tile .photo{aspect-ratio:4/5}
+.shop .tile .photo .single{opacity:0}
+.products .shop .tile .photo .single{opacity:1}
+.products .shop .tile .photo .frame{opacity:0}
+.shop .related .frame{flex:0 0 74px;margin:0}
+.shop .styled-images .frame{width:100%}
+.shop .media .drop-shot{margin:0;scroll-snap-stop:normal}
+.shop .media .drop-gallery{scroll-behavior:auto;overscroll-behavior-x:contain}
+.shop .media{--plate:min(50dvh,540px)}
+.shop .media .drop-shot>img,.shop .media .drop-shot>.frame,.shop .media .detail-zoom{height:var(--plate);max-width:100%;margin:auto}
+.shop .media .drop-shot>.frame,.shop .media .detail-zoom{height:auto;width:min(var(--plate),100%)}
+.shop .media .worn{background:linear-gradient(90deg,#120f0d,#32261d 45%,#120f0d)}
+.shop .media .drop-shot:not(.worn){isolation:isolate;background:radial-gradient(ellipse at 52% 40%,#fffdf8,#ebe3d7 67%,#cebdac)}
+.shop .media .drop-shot>img{mix-blend-mode:multiply}
+.shop .originals .media .drop-shot:not(.worn){background:#fff}
+.shop .originals .media .drop-shot>img{mix-blend-mode:normal}
+.shop .media .drop-shot .tee-label{display:block;background:var(--onyx,#090909);font-size:.69rem;padding:.45rem .1rem;text-align:center;text-transform:none;letter-spacing:.015em;color:#d2c6b4}
+.shop .detail-zoom{display:block;overflow:hidden;aspect-ratio:1;position:relative;background:#fff}
+.shop .drop-shot .detail-zoom img{height:100%;width:100%;object-fit:contain;transform:scale(1.85);transform-origin:50% 37%}
+.shop article:is([data-num="20"],[data-num="14"],[data-num="3"],[data-num="10"]) .detail-zoom img{transform-origin:66% 35%}
+.shop article:is([data-num="11"],[data-num="1"],[data-num="6"]) .detail-zoom img{transform-origin:50% 55%}
+.shop .media-modes,.shop .catalog-mode{display:flex;justify-content:center;align-items:center;gap:clamp(.7rem,2vw,1.5rem)}
+.shop .catalog-mode{justify-content:flex-start;border-top:1px solid #463c30;margin:0 0 1rem}
+.shop :is(.catalog-mode,.media-modes) button{border:0;background:none;font:500 .66rem/1.3 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:#c2b5a6;min-height:42px;cursor:pointer;padding:0}
+.shop :is(.catalog-mode,.media-modes) button[aria-pressed=true]{box-shadow:inset 0 -1px var(--gold-soft);color:var(--gold-soft)}
+.shop .image-options{margin:.5rem auto}
+.shop .media .shop-controls{margin:0}
+@media(max-width:700px){
+.shop .media{--plate:min(36dvh,85vw)}
+.shop .media .drop-shot .tee-label{font-size:.62rem}
+.shop .media-modes button{font-size:.59rem;letter-spacing:.055em}
+.shop .media-modes{justify-content:space-evenly}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.shop .tile .frame img{transition:transform .65s ease}
+.shop .tile:hover .frame img{transform:scale(1.035)}
+.shop .frame.shot0 img{transform-origin:25% 25%}
+.shop .frame.shot1 img{transform-origin:75% 25%}
+.shop .frame.shot2 img{transform-origin:25% 75%}
+.shop .frame.shot3 img{transform-origin:75% 75%}
+}
+@media(prefers-reduced-motion:reduce){.shop .tile .photo .frame{transition:none}}
+.shop article[data-num="1"] .detail-zoom img{transform:scale(1.34);transform-origin:28% 61%}
+.page-haws .entry-line+.entry-line{margin-inline-start:1rem}
+.shop .frame.supplier-model,.shop .photo .frame.supplier-model,.shop article[data-num="1"] .media .worn{background:radial-gradient(ellipse at 55% 42%,#fffdf9 8%,#eee9df 66%,#d4c7b6)}
+.shop .frame.supplier-model img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;background:transparent}
+.shop article[data-num="1"] .media .worn .supplier-model img{height:100%;width:100%;background:transparent}
+
+
+.shop .frame.night-look img,.shop .media .drop-shot .frame.night-look img,.shop .photo .frame.night-look img{display:block;position:absolute;inset:0;width:100%;height:100%;max-height:none;max-width:none;object-fit:cover;mix-blend-mode:normal;background:none}
+.shop article[data-num="1"] .media .worn:has(.night-look){background:#211913}
