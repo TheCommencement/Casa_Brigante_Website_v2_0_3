@@ -714,3 +714,11 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Retain the rotating wordmark. Price cards link to the product articles by hash. Preserve the section and heading IDs for saved links, the unfiltered archive, and full detail markup for visitors without JavaScript.
 - New items need a card, gallery, product details with a direct purchase link for each color listing, and matching filter IDs, count and ItemList entry. Use supplier gallery photos without automatic masking. Keep the front artwork and garment colors accurate. Check all images, related links, sizes, prices and checkout targets on release.
 - Review visibility at 320 × 640 and 390 × 844. Support swipe, arrow controls and the readers.js zoom viewer. Keep the US delivery and Printful handoff visible. Preserve the privacy page commitment to no analytics.
+
+
+## Dec 29, 2026 (night): pricing, titles and numbering fixes (founder approved)
+- 024 Heavy Are Weary Saints: Printful retail $64.99 -> $36.99 all sizes (cost $15.60 to $21.60, profit $15.39 to $21.39). Site card, product block and cross-link updated.
+- 002 leggings: XL $42.12 -> $42.99 so every size is $42.99. Site range and price note updated. Store title em dash removed: HAWS 002 | Her Ambition Was Survival | Leggings. Note: profit at $42.99 is only $12.87 (Printful $30.12), below the $15 to $22 target; founder to decide on $47.99 or $49.99.
+- 016 store: title now HAWS 016 | Hate Affection Worship Suffering | The Statement; description corrected to the actual HATE / AFFECTION / WORSHIP / SUFFERING front.
+- Numbering: the tracksuit keeps 022 (track jacket) and 023 (joggers). The oxblood sweater Hunger Answers Without Sound is renumbered 025 in Printful (still hidden, not on site). The overcoat History Always Wears Scars takes 026 if it is ever built. The developer handoff's 022/023 numbers are superseded.
+- 014 model photo checked: accurate. The real tee has a small chest wordmark on the front and the portrait on the back.
