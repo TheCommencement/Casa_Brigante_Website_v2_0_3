@@ -740,6 +740,4 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - First crewneck on the site and first use of the horned H mark. Comfort Colors 1566 heavyweight garment-dyed crew in Pepper (no black offered on this blank), DTG front plus left sleeve. $56.99, S to 3XL (profit $16.45 to $20.45). Runs small; size note says size up. Store: haws-029-hold-authority-with-silence-crewneck.
 - Art: large tonal horned H (#22201E) with gold HAWS (Cinzel) across it, gold XII on the left sleeve. Lead image is Printful's own model mockup in a supplier-model frame. Count 27 pieces. Overcoat moves to 030 if built.
 
-## Dec 29, 2026 (late night): HAWS 030 High Aim, Wise Steps, bucket hat (founder approved)
-- Big Accessories BX003 black cotton twill bucket hat, real embroidery: HAWS over XII in white (Cinzel). $34.99 one size (profit $18.37; Printful adds a one-time $6.50 digitization). Store: haws-030-high-aim-wise-steps-bucket-hat.
-- Wordmark plus XII only, no new symbol. Filters: New arrivals, Accessories. Count 28 pieces. Overcoat moves to 031 if built.
+## Dec 30, 2026: homepage featured book is now October's Change (founder request), replacing A Song She Wrote. Wear-the-story link now points to HAWS 010 Her Arrival Wasn't Silent.
