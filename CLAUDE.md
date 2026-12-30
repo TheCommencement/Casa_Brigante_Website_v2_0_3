@@ -729,3 +729,9 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Art: bone (#D8C6A2) emblem, serif H (Cinzel) inside a five-point star and circle with XII, HAWS stacked down the left sleeve. Founder chose to keep the star emblem after a trademark-similarity flag (Houston Astros).
 - On-model sheet assets/images/haws-emblem-looks.svg built from the founder's concept board (shot0 crop top, shot1 hoodie). Filters, count (25 pieces) and ItemList updated. The overcoat moves to 028 if built.
 - A stray copy of 027 was pushed to the API store 19156365 by mistake (not public); delete it there when convenient.
+
+## Dec 29, 2026 (night): HAWS 028 Heirs Ascend Without Surrender, the XII bomber (founder gave full creative control)
+- Printful all-over print unisex bomber (390), $69.99, XS to 3XL (profit $16.05 to $20.05). Store: haws-028-heirs-ascend-without-surrender-bomber-jacket.
+- Design: black body, olive side panels, oxblood printed collar, twin gold stripes down both sleeves (two, not three, to tie to the XII tracksuit and avoid the Adidas three-stripe mark), gold compass H emblem with XII on chest and large on back, small compass star at left cuff, HAWS XII inside label. Printed, not embroidered; silver YKK zipper is fixed on this blank.
+- Site lead image uses the Printful product image in a supplier-model frame (no AI model shot, since the founder's board shows three stripes and a chest pocket the real jacket does not have). Count 26 pieces. Overcoat moves to 029 if built.
+- Only Black / Olive built. Black / Oxblood and Black / Bone from the board are possible later as separate listings.
