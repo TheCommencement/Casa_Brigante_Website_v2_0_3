@@ -765,3 +765,12 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - 031: text on the front, moon phases on the back. 029: ram in an oxblood sun under HAWS, XII left sleeve. 015: image on the front, small HAWS under the back collar, title down the right sleeve. 009: H mark with oxblood diagonal and star at the chest, IX and XII at the cuffs, clean back. 011: HAWS in Old Gold on the cuff only (no back embroidery in Printful). 008: XII printed on the left sleeve, clean right sleeve, crest and line on the back.
 - 008 has no new campaign photo yet, so its lead image is the Printful front mockup (the old campaign shot showed HAWS down a sleeve, which is gone).
 - Old campaign files (haws-night-29.svg, haws-night-31.svg) are no longer referenced by these pieces.
+
+## Dec 30, 2026: HAWS name audit renames (founder approved)
+- 009 Hidden Archives Whisper Secrets -> Held Against Winter Storms
+- 011 Heaven Above, Wolves Surround -> Honor Above What’s Sacred
+- 020 Hustle Always With Substance -> Have Authenticity Without Shame (both White and Black listings)
+- 021 Hidden Art, Worn Symbolism -> Home Always Within Sight
+- 022 / 023 Hustle Always With Substance -> Hours Are Worth Sacrifice (matching set; the Wear them together bundle uses it too)
+- Renamed in the Printful Quick Store titles and across haws.html, the standalone pages and index.html. Printful kept the old URL slugs, so all Shop links still work. Element ids and anchors were left as they were.
+- Rule from the founder: names printed on the garment stay; unprinted names can change to fit the author voice. 034 rename on hold pending the founder's decision.
