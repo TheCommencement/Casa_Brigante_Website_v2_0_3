@@ -774,3 +774,5 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - 022 / 023 Hustle Always With Substance -> Hours Are Worth Sacrifice (matching set; the Wear them together bundle uses it too)
 - Renamed in the Printful Quick Store titles and across haws.html, the standalone pages and index.html. Printful kept the old URL slugs, so all Shop links still work. Element ids and anchors were left as they were.
 - Rule from the founder: names printed on the garment stay; unprinted names can change to fit the author voice. 034 rename on hold pending the founder's decision.
+
+- Dec 30, 2026: 034 Hidden Aesthetics Welcome Subversion -> Hoes Are Walking Stereotypes (founder's call), both Printful listings and the site.
