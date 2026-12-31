@@ -26,7 +26,8 @@ document.body.append(deck);audio.preload='metadata';
 let idx=-1,generation=0,timer,last=0,ready=false;
 const time=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0');
 function save(){if(ready&&idx>=0&&Number.isFinite(audio.duration))try{localStorage.setItem(local(tracks[idx].id),JSON.stringify({played:Date.now(),seconds:audio.ended?0:audio.currentTime}))}catch{}}
-function start(){audio.play().catch(()=>status.textContent='Tap Play to listen.')}
+document.addEventListener('casa-preview-start',()=>audio.pause());
+function start(){document.dispatchEvent(new Event('casa-library-start'));audio.play().catch(()=>status.textContent='Tap Play to listen.')}
 async function select(i){
  save();ready=false;audio.pause();const ticket=++generation;idx=i;const track=tracks[i];deck.hidden=false;document.body.classList.add('listening');
  $('.listen-top strong').textContent=track.title;status.textContent='Loading…';seek.value=0;play.disabled=true;

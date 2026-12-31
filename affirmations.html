@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="A few minutes. Just for you. Original audio affirmations by Aries Briganté, coming soon to Casa Briganté.">
+  <meta name="description" content="Listen to While I’ve Got You, a free preview of daily affirmations written and recorded by Aries Briganté.">
 <title>I’m Glad That You’re Here. | Daily Affirmations · Casa Briganté</title>
 <link rel="canonical" href="https://thecasabrigante.com/affirmations.html">
 <meta property="og:title" content="I’m Glad That You’re Here. · Casa Briganté">
-<meta property="og:description" content="A few minutes. Just for you. Original audio affirmations by Aries Briganté, coming soon to Casa Briganté.">
+<meta property="og:description" content="Listen to While I’ve Got You, a free preview of daily affirmations written and recorded by Aries Briganté.">
 <meta property="og:image" content="https://thecasabrigante.com/assets/brand/CB_Hero_Full_v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="casa.css?v=house27">
 <link rel="stylesheet" href="listen.css?v=1"><link rel="stylesheet" href="readers.css?v=1">
   <link rel="stylesheet" href="house-edit.css?v=2">
+<link rel="stylesheet" href="assets/affirmations/player.css?v=1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -44,7 +45,15 @@
 </header>
 <main id="main"><section class="cb-dawn"><div class="container"><p class="eyebrow">A Briganté Original</p>
 <h1>I’m Glad That You’re Here.</h1>
-<p class="series-by">Daily Affirmations by Aries Briganté</p><section hidden data-audio-section="affirmations"></section>
+<p class="series-by">Daily Affirmations by Aries Briganté</p><section id="casa-sample" aria-label="Free audio preview">
+<img src="assets/brand/CB_Header_Icon_v2_gold.png" alt="">
+<small>Free preview &nbsp; · &nbsp; Explicit language</small>
+<strong>While I’ve Got You</strong>
+<canvas aria-hidden="true" width="900" height="120"></canvas>
+<audio controls playsinline preload="metadata" src="assets/affirmations/preview.mp3" aria-label="Play While I’ve Got You"></audio>
+</section>
+<script src="assets/affirmations/player.js?v=1"></script>
+<section hidden data-audio-section="affirmations"></section>
 <h2>A few minutes. Just for you.</h2>
 <p class="moment-note">Aries writes and records each message himself. A little humor, some honest conversation and a moment to say something out loud for yourself.</p>
 <dl class="moments" aria-label="Upcoming affirmation tiers">
@@ -58,7 +67,7 @@
 
 <p class="cb-note">By signing up, you agree to receive Daily Affirmations release updates by email. You can unsubscribe at any time from any email we send or through <a href="inquiries.html">Inquiries</a>. <a href="privacy.html">Privacy</a></p>
 <button class="cb-gold" type="submit" disabled>Sign up for updates</button><p role="status"></p>
-<noscript><a href="inquiries.html">Contact Casa to join the list</a></noscript></form></div></section></main>
+<noscript><a href="inquiries.html">Contact Casa to join the list</a></noscript></form><p class="cb-note">Produced by Ascendant Soundworks<br>Distributed by Casa Briganté</p></div></section></main>
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
@@ -76,6 +85,6 @@
 </footer>
 <script src="app.js?v=20261202d"></script>
 <script src="casa.js?v=261217a"></script>
-<script src="listen.js?v=igt_1"></script><script src="readers.js?v=1"></script>
+<script src="listen.js?v=igt_2"></script><script src="readers.js?v=1"></script>
 </body>
 </html>
