@@ -776,3 +776,11 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Rule from the founder: names printed on the garment stay; unprinted names can change to fit the author voice. 034 rename on hold pending the founder's decision.
 
 - Dec 30, 2026: 034 Hidden Aesthetics Welcome Subversion -> Hoes Are Walking Stereotypes (founder's call), both Printful listings and the site.
+
+## Dec 31, 2026: HAWS 040 / 041 Her Ambition Wore Steel, matching set (founder gave full creative control)
+- Built from the founder's royal-blue board, redone in the house palette: oxblood, black, bone.
+- 040 crop top: Printful AOP Recycled Long Sleeve Crop Top (631). Oxblood raglan body, black curved lower panel edged with a printed bone line, H over XII at the chest, HAWS up the right sleeve, black sleeves and bands. $52.99, 2XS to 3XL, profit $16.79 to $21.42.
+- 041 flare leggings: Printful AOP Recycled Flare Leggings (737). Black, oxblood panels down the outer left leg (hip to knee, knee to flare) edged in bone, HAWS at the front hip, XII on the back waistband, pocket printed black. $49.99, 2XS to 3XL, profit $15.87 to $19.87.
+- Print files are named HAWS_040_* and HAWS_041_* in the Printful file library (pattern-piece accurate, from Printful's templates).
+- Site: tiles, articles, haws-040.html and haws-041.html, filters (Shop all, New arrivals, Women, Activewear, archive), Wear them together bundle ($102.98 together), count 34 pieces, ItemList.
+- No campaign photo yet: leads use the Printful product image. A model shot in the concrete setting would lift both tiles.
