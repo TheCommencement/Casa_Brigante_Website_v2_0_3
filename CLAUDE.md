@@ -758,3 +758,10 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Removed the 036 tile and article from haws.html, removed 36 from every filter, count 33 to 32 pieces, 036 removed from the ItemList.
 - haws-036.html kept but marked noindex and no longer linked. The Printful listing is untouched.
 - Exact removed HTML and restore steps: _hold/haws-036-blocks.html. The 036-specific CSS in haws.html was left in place (harmless).
+
+## Dec 30, 2026: Casa synced to the developer's Printful redesigns (008, 009, 011, 015, 029, 031)
+- New campaign photos from the founder: assets/images/haws{029,031,011,009,015}-campaign.webp (800px, sourced via the Printful file library). Used for tiles, lead images and every Explore next link that points at these pieces.
+- Product views now use the new Printful mockup IDs; old IDs replaced across haws.html and the standalone pages (og:image, JSON-LD).
+- 031: text on the front, moon phases on the back. 029: ram in an oxblood sun under HAWS, XII left sleeve. 015: image on the front, small HAWS under the back collar, title down the right sleeve. 009: H mark with oxblood diagonal and star at the chest, IX and XII at the cuffs, clean back. 011: HAWS in Old Gold on the cuff only (no back embroidery in Printful). 008: XII printed on the left sleeve, clean right sleeve, crest and line on the back.
+- 008 has no new campaign photo yet, so its lead image is the Printful front mockup (the old campaign shot showed HAWS down a sleeve, which is gone).
+- Old campaign files (haws-night-29.svg, haws-night-31.svg) are no longer referenced by these pieces.
