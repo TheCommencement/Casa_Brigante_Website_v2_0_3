@@ -784,3 +784,10 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Print files are named HAWS_040_* and HAWS_041_* in the Printful file library (pattern-piece accurate, from Printful's templates).
 - Site: tiles, articles, haws-040.html and haws-041.html, filters (Shop all, New arrivals, Women, Activewear, archive), Wear them together bundle ($102.98 together), count 34 pieces, ItemList.
 - No campaign photo yet: leads use the Printful product image. A model shot in the concrete setting would lift both tiles.
+
+## Dec 31, 2026: Affirmations memberships (founder: "You are taking over the technical development and launch")
+- Series title: I’m Glad That You’re Here. (keep the period). Tiers and prices from the founder: Daily $9.99, Personal $49.99, Signature $149.99, billed monthly.
+- New pattern, approved by that brief: .tiers / .tier cards in membership.css (house tokens only), used on affirmations.html.
+- My Library holds the members’ listening room (membership.js, listen.js) and the Recording desk, which shows only for the owner account. Recordings open at 6:00 Eastern on their date. Never commit subscriber recordings to this public repo.
+- Access is enforced in Supabase (row level security on casa_releases and the private casa-media bucket). Stripe invoices open it through the casa-membership function. Never gate with page code alone.
+- Each tier shows “Opening soon” until its checkout is tested end to end. Personal and Signature also wait on the founder’s capacity, message frequency, and call length.
