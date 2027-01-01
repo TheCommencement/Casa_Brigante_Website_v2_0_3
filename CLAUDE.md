@@ -798,4 +798,5 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Homepage: HAWS line now says Hours Are Worth Sacrifice (the track jacket’s current name). The affirmations section mentions memberships and links to them.
 - Large brand images and book covers now load as .webp on the pages and in styles.css. The original .png and .jpg files stay for share previews, the EPUB builder, and listen.js. New large images should be .webp too. The homepage went from about 6 MB to 1.7 MB.
 - Both old Plug & Play Stripe payment links are switched off.
-- Open: www.thecasabrigante.com needs a CNAME record (www to thecommencement.github.io, DNS only) added in Cloudflare by the founder. Vault 12 page is live but unlinked; founder to decide.
+- Open: www.thecasabrigante.com needs a CNAME record (www to thecommencement.github.io, DNS only) added in Cloudflare by the founder.
+- Vault 12 removed again (founder: “vault 12 can go”). vault-12.html redirects to the homepage; the catalog files are deleted and remain in git history.
