@@ -24,7 +24,7 @@ window.casaEdition={api,slug,signedIn:()=>!!session,token:fresh};
 const host=document.querySelector('#digital-editions');if(!host)return;
 let poll=0;
 const readers={'loyal-2-the-lie':'loyal-reader.html','a-song-she-wrote':'song-reader.html','octobers-change':'october-reader.html','when-love-was-enough':'when-love-reader.html'};
-const params=new URLSearchParams(location.search),paid=params.get('paid')==='digital-collection'?'digital-collection':params.has('paid')?(Object.hasOwn(readers,params.get('paid'))?params.get('paid'):null):null;
+const params=new URLSearchParams(location.search),paidParam=params.get('paid'),paid=paidParam==='1'?'octobers-change':paidParam==='digital-collection'?'digital-collection':paidParam&&Object.hasOwn(readers,paidParam)?paidParam:null;
 async function init(){
  const catalog=request('/rest/v1/casa_editions?select=slug,title,cents,checkout&order=slug.asc').catch(()=>null);
  host.hidden=false;
