@@ -30,7 +30,7 @@ GitHub Pages, repo `TheCommencement/Casa_Brigante_Website_v2_0_3`, branch `main`
 - `styles.css` … all design tokens at the top; never add values outside them
 - `app.js` … mobile nav + scroll reveals
 - `CNAME` … custom domain (casabrigante.com)
-- `CLAUDE.md` … working log + design/voice rules; read before changing anything
+- `CLAUDE.md` (private, not in this repo): working log and design/voice rules. Ask the founder for it and read it before changing anything
 - `assets/` … covers, brand marks
 - `_archive/` … preserved dormant work (music); not linked, not published in nav
 
