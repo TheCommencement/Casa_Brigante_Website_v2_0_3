@@ -5,19 +5,46 @@ const root='https://ukwpjydngjndtszfiktk.supabase.co',pub='sb_publishable_2uGkC3
 const $=s=>document.querySelector(s),host=$('[data-audio-section]');
 if(!host)return;
 const section=host.dataset.audioSection;
-let member=false,teardown=()=>{};
+let member=false,teardown=()=>{},revision=0,refreshTimer;
+const eastern=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',hour:'2-digit',minute:'2-digit'});
+function nextReleaseCheck(){
+ clearTimeout(refreshTimer);
+ if(!member)return;
+ const [h,m]=eastern.format(new Date()).split(':').map(Number);
+ // Recheck the Eastern clock hourly for daylight saving changes.
+ let minutes=(360-h*60-m+1440)%1440||1440;
+ refreshTimer=setTimeout(()=>{
+   if(minutes<=60)refreshLibrary();else nextReleaseCheck();
+ },Math.min(60,minutes)*60000-new Date().getSeconds()*1000+2000);
+}
+function refreshLibrary(){
+ if(!member)return;
+ if(document.body.classList.contains('listening')){
+   clearTimeout(refreshTimer);
+   refreshTimer=setTimeout(refreshLibrary,60000);
+   return;
+ }
+ mount(true);
+}
+document.addEventListener('visibilitychange',()=>{if(member&&!document.hidden)refreshLibrary()});
 async function request(route,opt={}){
  const headers=new Headers(opt.headers);headers.set('apikey',pub);
- if(member){const t=await window.casaEdition?.token();if(t)headers.set('Authorization','Bearer '+t)}
+ if(member){const t=await window.casaEdition?.token();if(!t)throw Error('Sign in again');headers.set('Authorization','Bearer '+t)}
  const r=await fetch(root+route,{...opt,headers,cache:'no-store',referrerPolicy:'no-referrer'});
  if(!r.ok)throw Error('Media unavailable');return r.json()
 }
 const filters={affirmations:'section=eq.affirmations&order=publish_at.desc',originals:'section=eq.originals&series=eq.A%20Pimp%27s%20Funeral&order=season.asc,sequence_no.asc,publish_at.asc',library:'order=publish_at.desc'};
-async function mount(){
-teardown();teardown=()=>{};
+async function mount(background=false){
+const version=++revision;
+nextReleaseCheck();
 let tracks;
 const columns='id,title,description,section,object_path,publish_at,kind,sequence_no,season'+(member?',recipient,waveform,approved':'');
-try{tracks=await request('/rest/v1/casa_releases?select='+columns+'&kind=neq.epub&'+(member?'section=eq.affirmations&approved=is.true&order=publish_at.desc':filters[section])+'&limit='+(member?400:100))}catch{if(member){host.hidden=false;host.textContent='The recordings could not load. Refresh to try again.'}return}
+try{tracks=await request('/rest/v1/casa_releases?select='+columns+'&kind=neq.epub&'+(member?'section=eq.affirmations&approved=is.true&order=publish_at.desc':filters[section])+'&limit='+(member?400:100))}catch{if(version!==revision)return;if(member){clearTimeout(refreshTimer);refreshTimer=setTimeout(refreshLibrary,60000)}if(member&&!host.querySelector('.listen-items')){host.hidden=false;host.textContent='The recordings could not load. Refresh to try again.'}return}
+if(version!==revision)return;
+if(background&&document.body.classList.contains('listening')){
+ clearTimeout(refreshTimer);refreshTimer=setTimeout(refreshLibrary,60000);return;
+}
+teardown();teardown=()=>{};
 const local=id=>'casa.audio.'+id;
 function state(id){try{return JSON.parse(localStorage.getItem(local(id)))||{}}catch{return {}}}
 if(section==='library'&&!member)tracks=tracks.filter(x=>state(x.id).played).sort((x,y)=>state(y.id).played-state(x.id).played);
@@ -37,7 +64,8 @@ function paint(){
 const time=n=>Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0');
 function save(){if(ready&&idx>=0&&Number.isFinite(audio.duration))try{localStorage.setItem(local(tracks[idx].id),JSON.stringify({played:Date.now(),seconds:audio.ended?0:audio.currentTime}))}catch{}}
 const yieldToPreview=()=>audio.pause();document.addEventListener('casa-preview-start',yieldToPreview);
-teardown=()=>{generation++;audio.pause();audio.removeAttribute('src');clearTimeout(timer);deck.remove();document.body.classList.remove('listening');document.removeEventListener('casa-preview-start',yieldToPreview)};
+teardown=()=>{generation++;save();ready=false;window.removeEventListener('pagehide',save);audio.pause();audio.removeAttribute('src');audio.load();
+if('mediaSession' in navigator)try{navigator.mediaSession.metadata=null;for(const name of ['play','pause','seekbackward','seekforward'])navigator.mediaSession.setActionHandler(name,null)}catch{}clearTimeout(timer);deck.remove();document.body.classList.remove('listening');document.removeEventListener('casa-preview-start',yieldToPreview)};
 function start(){document.dispatchEvent(new Event('casa-library-start'));audio.play().catch(()=>status.textContent='Tap Play to listen.')}
 async function select(i){
  save();ready=false;audio.pause();const ticket=++generation;idx=i;const track=tracks[i];deck.hidden=false;document.body.classList.add('listening');
@@ -71,6 +99,6 @@ window.addEventListener('pagehide',save);
 if('mediaSession' in navigator)for(const [name,fn] of Object.entries({play:start,pause:()=>audio.pause(),seekbackward:()=>skip(-15),seekforward:()=>skip(15)}))try{navigator.mediaSession.setActionHandler(name,fn)}catch{}
 }
 document.addEventListener('casa-member',()=>{member=true;mount()});
-document.addEventListener('casa-signed-out',()=>{if(member){member=false;host.hidden=true;host.replaceChildren();teardown();teardown=()=>{}}});
+document.addEventListener('casa-signed-out',()=>{if(member){revision++;clearTimeout(refreshTimer);member=false;host.hidden=true;host.replaceChildren();teardown();teardown=()=>{}}});
 mount();
 })();

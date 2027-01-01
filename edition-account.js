@@ -35,15 +35,15 @@ async function init(){
  try{const p=JSON.parse(sessionStorage.getItem(pending));if(p&&Date.now()-p.time<3600000)mail.value=p.email;else clearPending()}catch{}
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
  window.addEventListener('hashchange',focusLogin);focusLogin();
- function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Library Editions':'Reader sign-in'}
+ function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Library Editions':'Library sign-in'}
  out.onclick=()=>{document.dispatchEvent(new Event('casa-signed-out'));clearTimeout(poll);list.replaceChildren();const t=session?.access_token;persist(null);clearPending();toggle(false);form.reset();mail.value='';code.value='';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
  function busy(value){submit.disabled=send.disabled=mail.readOnly=code.readOnly=value}
  send.onclick=async()=>{
  if(!mail.reportValidity()||send.disabled)return;
  const email=mail.value.trim();busy(true);status.textContent='Sending your code…';
- try{await request('/auth/v1/otp',{email,create_user:true});try{sessionStorage.setItem(pending,JSON.stringify({email,time:Date.now()}))}catch{}
- code.value='';status.textContent='Check your email. Enter the newest code above.';send.textContent='Send a new code';code.focus()}
- catch{status.textContent='Could not send a code. Wait a minute and try again.'}finally{busy(false)}
+ let sent=false;try{await request('/auth/v1/otp',{email,create_user:true});try{sessionStorage.setItem(pending,JSON.stringify({email,time:Date.now()}))}catch{}
+ code.value='';status.textContent='Check your email. Enter the newest code above.';send.textContent='Send a new code';sent=true;}
+ catch{status.textContent='Could not send a code. Wait a minute and try again.'}finally{busy(false);if(sent)code.focus()}
  };
  form.onsubmit=async e=>{
  e.preventDefault();if(submit.disabled)return;

@@ -10,22 +10,32 @@ if(welcome&&hint)hint.textContent='Thank you. Enter the email you used at checko
 const day=v=>new Date(v).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'America/New_York'});
 const call=(name,data={})=>window.casaEdition.api('rpc/'+name,data);
 let run=0,timer;
+function retry(){
+ const btn=document.createElement('button');btn.type='button';btn.className='text-link';
+ btn.textContent='Check membership again';
+ btn.onclick=()=>{clearTimeout(timer);open(0,++run,true)};
+ links.append(btn);
+}
 function link(href,text){const a=document.createElement('a');a.className='text-link';a.href=href;a.textContent=text;if(!href.startsWith('affirmations'))a.rel='noopener noreferrer';links.append(a)}
-async function open(attempt=0,ticket=++run){
- let m;try{m=await call('claim_casa_membership')}catch{if(ticket===run){room.hidden=false;status.textContent='Your membership could not load. Refresh to try again.'}return}
+async function open(attempt=0,ticket=++run,checking=welcome){
+ let m;try{m=await call('claim_casa_membership')}catch{if(ticket===run){room.hidden=false;links.replaceChildren();status.textContent='Your membership could not load. Try again or sign out and request a new code.';retry()}return}
  if(ticket!==run)return;
- room.hidden=!(m.tier||welcome||m.owner);links.replaceChildren();
+ room.hidden=false;links.replaceChildren();
  if(m.active){
   status.textContent=(names[m.tier]||'Member')+' membership. Open through '+day(m.ends_at)+'.';link(billing,'Manage billing');
   if(welcome)history.replaceState(null,'',location.pathname);
- }else if(welcome&&attempt<10){status.textContent='Checking for payment confirmation…';timer=setTimeout(()=>open(attempt+1,ticket),3000)}
- else if(welcome){status.textContent='No payment found for this email yet. If you used another email at checkout, sign out and use that one. If you were charged, contact Casa before paying again.';link('inquiries.html#order-help','Contact Casa')}
- else if(m.tier){status.textContent='Your '+names[m.tier]+' membership has ended.';link('affirmations.html#memberships','See the memberships');link(billing,'Billing history')}
- else if(m.owner)status.textContent='You are signed in as the house. Scheduled recordings show below before members can hear them.';
- if(m.active||m.owner)document.dispatchEvent(new Event('casa-member'));
+ }else if(m.owner)status.textContent='You are signed in as the house. Scheduled recordings show below before members can hear them.';
+ else if(checking&&attempt<20){status.textContent='Checking for payment confirmation…';timer=setTimeout(()=>open(attempt+1,ticket,true),3000)}
+ else if(checking){retry();status.textContent='No payment found for this email yet. If you used another email at checkout, sign out and use that one. If you were charged, contact Casa before paying again.';link('inquiries.html#order-help','Contact Casa')}
+ else if(m.tier){retry();status.textContent='Your '+names[m.tier]+' membership has ended.';link('affirmations.html#memberships','See the memberships');link(billing,'Billing history')}
+ else {status.textContent='Already subscribed? Use your checkout email. If you just paid, check again before paying twice.';retry();link('inquiries.html#order-help','Get help')}
+ if(m.active||m.owner){
+   document.dispatchEvent(new Event('casa-member'));
+   if(welcome||document.activeElement?.closest('#digital-editions'))room.scrollIntoView({block:'start'});
+ }
  if(m.owner)openDesk();
 }
-document.addEventListener('casa-signed-in',()=>open());
+document.addEventListener('casa-signed-in',()=>{clearTimeout(timer);open()});
 document.addEventListener('casa-signed-out',()=>{run++;clearTimeout(timer);room.hidden=true;desk.hidden=true;desk.querySelector('[data-rows]').replaceChildren();desk.querySelector('[data-schedule]').replaceChildren()});
 
 /* Recording desk: shown to the owner only, and refused by the database for everyone else. */
