@@ -793,3 +793,9 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - Each tier’s button goes straight to its own Stripe payment link. To close a tier, switch its link off in Stripe and remove the button here.
 - Limits (founder approved, 31 Dec 2026): 5 Personal and 3 Signature members, Personal: everything in Daily, plus one 5-minute phone call, two voice recordings, and two written messages a week. Signature: the same, with a 30-minute call in place of the 5-minute one and 10 minutes over video. Founder wants plain, unsalesy wording: “voice notes,” “on the phone,” “face to face,” not product names. No daily texts (founder: it defeats the purpose of the site). Aries texts the written notes himself; voice notes go through the Recording desk, private to one member. Caps live in Stripe, not in page copy.
 - Live 31 Dec 2026, by founder direction. All three checkouts are on. Stripe sends every event to casa-membership, which passes book sales on to casa-edition-payment. Proved with real $0 memberships in all three tiers (opened and ended correctly) and one resent book order; no paid card purchase was tested.
+
+## Dec 31, 2026: audit fixes (founder: "can you fix")
+- Homepage: HAWS line now says Hours Are Worth Sacrifice (the track jacket’s current name). The affirmations section mentions memberships and links to them.
+- Large brand images and book covers now load as .webp on the pages and in styles.css. The original .png and .jpg files stay for share previews, the EPUB builder, and listen.js. New large images should be .webp too. The homepage went from about 6 MB to 1.7 MB.
+- Both old Plug & Play Stripe payment links are switched off.
+- Open: www.thecasabrigante.com needs a CNAME record (www to thecommencement.github.io, DNS only) added in Cloudflare by the founder. Vault 12 page is live but unlinked; founder to decide.
