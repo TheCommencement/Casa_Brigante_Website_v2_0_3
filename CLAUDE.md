@@ -791,3 +791,4 @@ The HAWS page uses the existing Casa fonts, navigation and gold accents. Its lea
 - My Library holds the members’ listening room (membership.js, listen.js) and the Recording desk, which shows only for the owner account. Recordings open at 6:00 Eastern on their date. Never commit subscriber recordings to this public repo.
 - Access is enforced in Supabase (row level security on casa_releases and the private casa-media bucket). Stripe invoices open it through the casa-membership function. Never gate with page code alone.
 - Each tier shows “Opening soon” until its checkout is tested end to end. Personal and Signature also wait on the founder’s capacity, message frequency, and call length.
+- Limits (founder approved, 31 Dec 2026): 10 Personal and 3 Signature members, two messages a month, 20-minute weekly calls. Caps live in Stripe, not in page copy.
