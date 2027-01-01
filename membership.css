@@ -7,7 +7,9 @@
 .tier-price span{font:400 .85rem var(--sans);color:var(--ivory-dim)}
 .tier ul{list-style:none;padding:1rem 0 0;margin:1.2rem 0 0;border-top:1px solid var(--border)}
 .tier li{padding:.3rem 0;line-height:1.45;color:var(--ivory-dim)}
-.cb-dawn .tier .tier-state{margin-top:auto;padding-top:1.4rem;font:500 .75rem/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+.cb-dawn .tier .tier-action{margin-top:auto;padding-top:1.4rem}
+.tier-action .cb-gold{display:block;text-align:center;text-decoration:none}
+.tier-action .cb-gold:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
 .cb-dawn .tier-note{font:400 .87rem/1.6 var(--sans);color:var(--ivory-dim);max-width:38rem}
 @media(max-width:56rem){.cb-dawn .tiers{grid-template-columns:1fr;max-width:34rem}}
 #membership,#recording-desk{max-width:48rem;margin:2rem auto;text-align:left}
