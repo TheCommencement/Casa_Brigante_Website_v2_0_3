@@ -1,0 +1,28 @@
+/* Affirmations memberships. House tokens only. */
+.cb-dawn .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:66rem;margin:2rem auto 0;text-align:left}
+.tier{display:flex;flex-direction:column;border:1px solid var(--border);background:var(--charcoal);padding:1.8rem 1.6rem}
+.tier h3{font:500 1.9rem/1.2 var(--serif-display);color:var(--gold-soft);margin:0}
+.cb-dawn .tier p{margin:.8rem 0 0;max-width:none}
+.cb-dawn .tier .tier-price{font:500 1.5rem/1.2 var(--serif-display);color:var(--ivory);margin-top:.5rem}
+.tier-price span{font:400 .85rem var(--sans);color:var(--ivory-dim)}
+.tier ul{list-style:none;padding:1rem 0 0;margin:1.2rem 0 0;border-top:1px solid var(--border)}
+.tier li{padding:.3rem 0;line-height:1.45;color:var(--ivory-dim)}
+.cb-dawn .tier .tier-state{margin-top:auto;padding-top:1.4rem;font:500 .75rem/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+.cb-dawn .tier-note{font:400 .87rem/1.6 var(--sans);color:var(--ivory-dim);max-width:38rem}
+@media(max-width:56rem){.cb-dawn .tiers{grid-template-columns:1fr;max-width:34rem}}
+#membership,#recording-desk{max-width:48rem;margin:2rem auto;text-align:left}
+#membership [data-links]{display:flex;gap:1.5rem;flex-wrap:wrap}
+#recording-desk{border-block:1px solid var(--border);padding:1.5rem 0}
+#recording-desk fieldset{border:1px solid var(--border);padding:1rem;margin:1rem 0;min-width:0}
+#recording-desk legend{overflow-wrap:anywhere;padding:0 .4rem}
+#recording-desk ul{list-style:none;padding:0;margin:0}
+#recording-desk li{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--border);padding:.5rem 0}
+#recording-desk li button{font:.85rem var(--sans);min-height:44px;background:none;border:1px solid var(--gold-deep);color:var(--ivory);padding:.4rem .9rem;cursor:pointer;flex:none}
+.listen-wave{display:block;width:100%;height:46px;margin:.4rem 0}
+.listen-wave[hidden]{display:none}
+#recording-desk label{display:block;font:400 .9rem/1.5 var(--sans);margin:.6rem 0}
+#recording-desk input{display:block;width:100%;min-height:44px;margin-top:.35rem;padding:.7rem;border:1px solid var(--gold-deep);background:var(--onyx);color:var(--ivory);color-scheme:dark;font:1rem var(--sans)}
+#recording-desk fieldset:disabled input{opacity:.6}
+#recording-desk fieldset{scroll-margin-top:7rem}
+#recording-desk .cb-gold{background:var(--gold-soft);border:1px solid var(--gold-soft);color:var(--onyx);font:500 .94rem var(--sans);min-height:46px;padding:.8rem 1.2rem;cursor:pointer}
+#recording-desk .cb-gold:disabled{opacity:.5;cursor:default}

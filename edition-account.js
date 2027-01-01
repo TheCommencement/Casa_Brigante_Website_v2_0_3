@@ -11,15 +11,16 @@ async function request(path,data,token){
  const r=await fetch(root+path,{method:data?'POST':'GET',headers,body:data?JSON.stringify(data):undefined,cache:'no-store',referrerPolicy:'no-referrer',keepalive:!!data,signal:AbortSignal.timeout(15000)});
  if(!r.ok)throw Error('Request failed');const raw=await r.text();return raw?JSON.parse(raw):null
 }
-async function api(path,data){
+async function fresh(){
  if(!session)throw Error('Login needed');
  if(session.expires_at*1000<Date.now()+60000){
  const old=session;
  refreshing??=request('/auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh_token}).then(s=>{if(session===old)persist(s)}).finally(()=>refreshing=null);
  await refreshing}
- return request('/rest/v1/'+path,data,session.access_token)
+ return session.access_token
 }
-window.casaEdition={api,slug};
+async function api(path,data){return request('/rest/v1/'+path,data,await fresh())}
+window.casaEdition={api,slug,signedIn:()=>!!session,token:fresh};
 const host=document.querySelector('#digital-editions');if(!host)return;
 let poll=0;
 const readers={'loyal-2-the-lie':'loyal-reader.html','a-song-she-wrote':'song-reader.html','octobers-change':'october-reader.html','when-love-was-enough':'when-love-reader.html'};
@@ -35,7 +36,7 @@ async function init(){
  function focusLogin(){if(!session&&['#sign-in','#digital-editions'].includes(location.hash)){host.scrollIntoView({block:'center'});(mail.value?code:mail).focus({preventScroll:true})}}
  window.addEventListener('hashchange',focusLogin);focusLogin();
  function toggle(on){form.hidden=hint.hidden=on;out.hidden=!on;host.querySelector('h2').textContent=on?'Library Editions':'Reader sign-in'}
- out.onclick=()=>{clearTimeout(poll);list.replaceChildren();const t=session?.access_token;persist(null);clearPending();toggle(false);form.reset();mail.value='';code.value='';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
+ out.onclick=()=>{document.dispatchEvent(new Event('casa-signed-out'));clearTimeout(poll);list.replaceChildren();const t=session?.access_token;persist(null);clearPending();toggle(false);form.reset();mail.value='';code.value='';status.textContent='Signed out.';if(t)request('/auth/v1/logout?scope=local',{},t).catch(()=>{})};
  function busy(value){submit.disabled=send.disabled=mail.readOnly=code.readOnly=value}
  send.onclick=async()=>{
  if(!mail.reportValidity()||send.disabled)return;
@@ -79,7 +80,7 @@ async function init(){
  }
  async function show(attempt=0){
  if(!session)return;
- const user=session.user;toggle(true);
+ const user=session.user;toggle(true);if(!attempt)document.dispatchEvent(new Event('casa-signed-in'));
  const books=await catalog;if(session?.user!==user)return;
  if(!books){status.textContent='Refresh to load your library.';return}
  const owned=await api('rpc/claim_casa_books',{});
