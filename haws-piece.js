@@ -53,18 +53,31 @@ const articles=[document.querySelector('#pieces article')];
        const source=shot.querySelector('img'), detail=gallery.querySelector('.detail-zoom img');
        if(source && detail && source.src!==detail.src){detail.src=source.src;detail.alt=source.alt;}
      }
-     for(const option of options)option.setAttribute('aria-pressed',String(mode!=='model' && Math.floor((chosen-1)/2)*2===Number(option.dataset.slide)));
+     for(const option of options)option.setAttribute('aria-pressed',String(shot.dataset.color ? shot.dataset.color===option.dataset.color : mode!=='model' && Math.floor((chosen-1)/2)*2===Number(option.dataset.slide)));
      for(const view of views)view.setAttribute('aria-pressed',String(view.dataset.view===mode));
      for(const [ix,f] of [...gallery.children].entries()){
        const b=f.querySelector('.cb-expand');if(b)b.tabIndex=ix===i?0:-1;
      }
    };
-   for(const option of options)option.onclick=()=>go(1+Number(option.dataset.slide));
+   for(const option of options)option.onclick=()=>{
+     const current=gallery.children[index()];
+     if(!option.dataset.color || !current) return go(1+Number(option.dataset.slide));
+     const frames=[...gallery.children];
+     const sameView=frames.findIndex(f=>f.dataset.color===option.dataset.color && f.dataset.angle===current.dataset.angle);
+     const first=frames.findIndex(f=>f.dataset.color===option.dataset.color);
+     if(first>=0) go(sameView>=0?sameView:first);
+   };
    for(const view of views)view.onclick=()=>{
       const mode=view.dataset.view;
       article.classList.toggle('originals',mode==='original');
       const frames=[...gallery.children];
       const supplier=frames.findIndex(f=>!f.matches('.worn,.texture'));
+      const color=frames[index()]?.dataset.color;
+      if(color){
+        const target=frames.findIndex(f=>f.dataset.color===color && f.dataset.angle===(mode==='model'?'model':'front'));
+        if(target>=0)return go(target);
+        return;
+      }
       const desired=mode==='model'?frames.findIndex(f=>f.matches('.worn')):mode==='detail'?frames.findIndex(f=>f.matches('.texture')):frames[chosen]&&!frames[chosen].matches('.worn,.texture')?chosen:supplier;
       go(Math.max(0,desired));
    };
